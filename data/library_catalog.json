@@ -1,0 +1,32 @@
+{
+  "booksCatalog": [
+    {
+      "id": "novel_blue",
+      "name": "The Sapphire Voyage",
+      "price": 5.99,
+      "image": "public/book_sapphire.png",
+      "file": "data/novel_blue.json"
+    },
+    {
+      "id": "novel_red",
+      "name": "The Golden Scarab",
+      "price": 5.99,
+      "image": "public/book_scarab.png",
+      "file": "data/novel_red.json"
+    },
+    {
+      "id": "novel_pearl",
+      "name": "The Pearl Borealis Voyage",
+      "price": 7.99,
+      "image": "public/book_pearl.png",
+      "file": "data/novel_pearl.json"
+    },
+    {
+      "id": "novel_green",
+      "name": "The Emerald Voyage",
+      "price": 9.99,
+      "image": "public/book_emerald.png",
+      "file": "data/novel_green.json"
+    }
+  ]
+}

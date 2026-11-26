@@ -1,0 +1,56 @@
+{
+  "booksCatalog": [
+    {
+      "id": "novel_blue",
+      "name": "Blue Route Chronicles",
+      "price": 5.99,
+      "image": "public/book_sapphire.png"
+    },
+    {
+      "id": "novel_red",
+      "name": "Red Route Chronicles",
+      "price": 5.99,
+      "image": "public/book_scarab.png"
+    },
+    {
+      "id": "novel_pearl",
+      "name": "Pearl Route Chronicles",
+      "price": 7.99,
+      "image": "public/book_pearl.png"
+    },
+    {
+      "id": "novel_green",
+      "name": "Green Route Chronicles",
+      "price": 9.99,
+      "image": "public/book_emerald.png"
+    }
+  ],
+  "textDatabase": {
+    "novel_blue": {
+      "title": "BLUE ROUTE CHRONICLES: VOLUME I",
+      "pages": [
+        "CHAPTER I: THE DEPARTURE GATE.\n\nClaire tightened her coat against the brisk Mediterranean wind as the Astoria hummed to life. The logbooks inherited from her grandfather sat heavily inside her satchel, their aged parchment corners whispering secrets of obsolete trading loops...",
+        "The vessel cleared the harbour gates, charting a steady course towards the Catalonian coast lines. Looking back, the city lights blurred into golden specs against the evening sky...",
+        "According to the entries dating back to the summer of 1884, the first collection milestone anomaly resides deep within the port sectors of Barcelona. Claire knew her tracking calculations had to remain absolutely flawless if she hoped to secure clearances..."
+      ]
+    },
+    "novel_red": {
+      "title": "RED ROUTE CHRONICLES: VOLUME II",
+      "pages": [
+        "CHAPTER I: PROVENCAL SECRETS.\n\nNavigating through the historic trade channels leading down into Marseille required a veteran sailor's precision eye. The maritime journals spoke of a forgotten cargo cache hidden away inside local limestone vaults..."
+      ]
+    },
+    "novel_pearl": {
+      "title": "PEARL ROUTE CHRONICLES: VOLUME III",
+      "pages": [
+        "CHAPTER I: THE CORSICAN OVERLOOK.\n\nThe ship dropped anchor outside Ajaccio as the evening fog rolled across the stone battlements..."
+      ]
+    },
+    "novel_green": {
+      "title": "GREEN ROUTE CHRONICLES: VOLUME IV",
+      "pages": [
+        "CHAPTER I: THE RUN TO OLYMPIA.\n\nThe green routes were notoriously unpredictable during the stormy shoulder season..."
+      ]
+    }
+  }
+}

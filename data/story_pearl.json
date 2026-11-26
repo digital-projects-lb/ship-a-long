@@ -1,0 +1,138 @@
+{ 
+  "vancouver": [ 
+    "Claire arrives in Vancouver, taking a flight from Barcelona to begin her northern expedition through the beautiful Pacific Northwest.", 
+    "The harbour lights reflect off the water as the vessel prepares to cast off from British Columbia.", 
+    "Claire sets up her field cabin, verifying her initial coordinate tracking layouts.", 
+    "The navigation crew clears port limits, steering toward the dense tree lines of the Inside Passage." 
+  ], 
+  "inside_passage": [
+    "Navigating through the majestic channels of the Inside Passage, surrounded by dramatic towering evergreen trees.",
+    "Claire observes the marine lanes closely, checking grandfather's navigation references.",
+    "Whispers of ancient trade lines mirror the geometric channels carved into the coast."
+  ],
+  "ketchikan": [ 
+    "Dropping anchor at Ketchikan, the salmon capital of the world, surrounded by historic native totem carvings.", 
+    "Claire explores old wooden boardwalk streets to locate old trading logs.", 
+    "Marine records indicate old shipping lines left trace markings near the local inlets.", 
+    "The expedition tracks move cleanly as the ship completes its local survey legs." 
+  ], 
+  "juneau": [ 
+    "Arriving at Juneau, Alaska's mountain-ringed capital city nestled deep along Gastineau Channel.", 
+    "Claire searches the baseline records office for mid-century gold rush transport manifests.", 
+    "Clues point toward hidden artefact caches buried near the surrounding glacial streams.", 
+    "The crew registers local findings smoothly before re-boarding for the northern push." 
+  ], 
+  "skagway": [ 
+    "Sailing into Skagway, the true gateway to the old Klondike gold fields.", 
+    "Claire traces old railway logs, matching artefact signatures to historic train records.", 
+    "The historic frontier outpost conceals valuable coordinate stamps inside its old saloons.", 
+    "Data pathways clear perfectly as the team finishes their local territory maps." 
+  ], 
+  "tracy_arm": [ 
+    "The vessel glides through Tracy Arm Fjord, watching massive ice chunks drop off glacier faces into the deep water.", 
+    "Claire notes the atmospheric changes, tracking reading loops across frozen channels.", 
+    "Scenic cruising views reveal unique geologic faults matching her grandfather's notes.", 
+    "The exploration layout remains fully verified under clear mountain sky conditions." 
+  ], 
+  "glacier_bay": [ 
+    "Navigating the protected, silent waters of Glacier Bay National Park.", 
+    "Claire documents raw ice formations, checking reference points along coastal paths.", 
+    "The grand frozen scenery offers clues to old navigation tracking coordinates.", 
+    "The ship clears the park boundary loops, shifting toward open gulf tracking zones." 
+  ], 
+  "hubbard_glacier": [ 
+    "Approaching the towering face of Hubbard Glacier, a massive wall of blue ice.", 
+    "Claire monitors the surface current data, decoding wave frequencies across the harbour.", 
+    "The deep rumble of calving ice highlights historical landscape tracking updates.", 
+    "Level parameters lock cleanly in place as the vessel clears the ice fields." 
+  ], 
+  "nome": [ 
+    "Dropping anchor at Nome along the stormy shores of the Bering Sea.", 
+    "Claire investigates old gold-panning sites to uncover regional trade markers.", 
+    "The remote coastal sector conceals rare signet coins inside its old storage lockers.", 
+    "The team completes local survey logs, getting ready for the Arctic crossing." 
+  ], 
+  "herschel_island": [ 
+    "Entering the cold waters of the Beaufort Sea, halting at the historic whaling outpost of Herschel Island.", 
+    "Claire scans old logbooks left inside abandoned sod houses and structures.", 
+    "Artefact links reveal historical trade patterns running between old Arctic explorers.", 
+    "The script engine updates cleanly as the crew registers local findings." 
+  ], 
+  "smoking_hills": [ 
+    "Sailing past the Smoking Hills, where underground lignite deposits spontaneously burn, venting smoke along the coast.", 
+    "Claire documents the sulfur-scented shores, tracking thermal anomalies across the grid.", 
+    "The coastal cliffs reveal hidden coordinate stamps matching old navigation files.", 
+    "The ship moves past the burning coastline loops, heading deeper into the passage." 
+  ], 
+  "cambridge_bay": [ 
+    "The vessel docks at Cambridge Bay, a vital research hub in the high Arctic.", 
+    "Claire explores local library archives to find old map weights and ledger items.", 
+    "The terminal port layout allows her to check her collection score benchmarks.", 
+    "The crew secures final customs clearances before the next navigation leg." 
+  ], 
+  "bellot_strait": [ 
+    "Navigating the extremely narrow, ice-choked waters of Bellot Strait.", 
+    "Claire monitors the fast-moving tidal currents, checking coordinate references along the shore.", 
+    "The dramatic passage offers clues to old high-latitude navigation codes.", 
+    "The vessel clears the narrow strait safely, moving out into Baffin Bay." 
+  ], 
+  "beechey_island": [ 
+    "Halting at the historic Beechey Island, a winter campsite for early polar expeditions.", 
+    "Claire examines old stone markers and memorial plaques for geographic references.", 
+    "The silent, windswept shores conceal hidden coordinate stamps in their gravel banks.", 
+    "The crew registers local findings smoothly before starting the eastern crossing." 
+  ], 
+   "pond_inlet": [ 
+    "Reaching Pond Inlet, an Inuit community looking out over Baffin Island.", 
+    "Claire searches local trading post files for vintage maritime records from the 1920s.", 
+    "Artefact indicators clear perfectly as she matches items to her manifest columns.", 
+    "The ship prepares for the crossing toward the Greenland coast." 
+  ], 
+  "baffin_bay": [
+    "Venturing out into the cold expanse of Baffin Bay as monolithic tabular icebergs glide past your hull rails.",
+    "Claire maps ocean vector currents, linking coordinates between the high Arctic borders.",
+    "Data links remain clean as the vessel turns south toward the entry passages of Greenland."
+  ],
+  "thule_region": [ 
+    "Crossing Baffin Bay to reach the remote, ice-covered shores of the Thule Region.", 
+    "Claire explores old tracking outposts to find hidden communication gear.", 
+    "The high Arctic outpost offers rare clues to old high-latitude shipping lines.", 
+    "Level four clearance data arrays are locked cleanly in place for this step." 
+  ], 
+  "savissik": [ 
+    "The ship drops anchor outside Savissik, a small settlement near massive meteorite impact sites.", 
+    "Claire searches local shelters for old geological tool sets and ledger sheets.", 
+    "The remote shoreline conceals rare trade tokens inside old supply caches.", 
+    "The script engine updates cleanly as the crew registers local findings." 
+  ], 
+  "kullorsuaq": [ 
+    "Arriving at the village docks of Kullorsuaq along the rugged Melville Bay coast.", 
+    "Claire coordinates with local guides to map out regional sea ice shifts.", 
+    "The small hunting community offers valuable insights into old trade paths.", 
+    "Level parameters are verified for the upcoming southern coastal run." 
+  ], 
+  "akulleq": [ 
+    "Sailing south along the Greenland coast, halting near the old base station at Akulleq.", 
+    "Claire explores abandoned weather stations for vintage data log books.", 
+    "The coastal sector conceals rare signet coins inside its old instrument cases.", 
+    "The team completes local survey logs before moving down the coast." 
+  ], 
+  "eqi_glacier": [ 
+    "Approaching the historic Paul-Emile Victor Base camp near the face of Eqi Glacier.", 
+    "Claire documents the glacial runoff channels, checking reference positions along the grid.", 
+    "The active glacier face provides unique landscape tracking updates.", 
+    "The ship clears the inner bay loops, moving toward Disko Bugt." 
+  ], 
+  "disko_bay": [ 
+    "Navigating the iceberg-filled waters of Disko Bay, surrounded by massive ice sheets.", 
+    "Claire monitors ice patterns, checking coordinate references against her charts.", 
+    "The grand coastal scenery offers clues to old navigation tracking coordinates.", 
+    "The crew registers local findings smoothly before heading to the terminal port." 
+  ], 
+  "kangerlussuaq": [ 
+    "The voyage reaches its final Arctic terminal inside the long fjord of Kangerlussuaq.", 
+    "Claire bundles her massive northern souvenir collections inside her personal vault lockers.", 
+    "The team preps their flight credentials for the journey via Paris back to Barcelona.", 
+    "Master voyage log cleared! Your custom Pearl Route Badge has been earned." 
+  ] 
+}

@@ -1,0 +1,7 @@
+{
+  "triviaPool": [
+    { "q": "Which maritime passage separates Europe from Africa?", "c": ["Strait of Gibraltar", "Suez Canal", "Bosporus Strait", "Dardanelles Passage"], "a": "Strait of Gibraltar" },
+    { "q": "What body of water surrounds the island of Mallorca?", "c": ["Adriatic Sea", "Mediterranean Sea", "Aegean Sea", "Ionian Waters"], "a": "Mediterranean Sea" },
+    { "q": "Which port serves as the primary gateway maritime harbour leading directly to Rome?", "c": ["Livorno Docks", "Civitavecchia Port", "Naples Marina", "Palma Anchor"], "a": "Civitavecchia Port" }
+  ]
+}

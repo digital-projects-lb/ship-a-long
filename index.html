@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-LK39EMB9F2"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-LK39EMB9F2");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#c26d55" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ship-A-Long" />
+
+    <title>Ship-A-Long Voyage Dashboard</title>
+
+    <link rel="apple-touch-icon" href="public/favicon.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="512x512"
+      href="public/favicon.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <header id="global-hud" class="top-bar hud-hidden">
+        <div class="top-bar-group">
+          <div class="metric-item">
+            <span class="metric-label">Passenger Points</span>
+            <b id="val-score" class="metric-value">0</b>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Loyalty Status</span>
+            <img
+              id="img-loyalty-tier"
+              class="tier-badge"
+              src="public/badge000.png"
+              alt="Loyalty Tier"
+            />
+          </div>
+          <select
+            id="profile-selector"
+            class="btn btn-secondary nav-select"
+            onchange="SaveSystem.switchProfile(this.value)"
+          ></select>
+        </div>
+
+        <nav class="top-bar-nav">
+          <button
+            class="btn btn-primary"
+            onclick="Engine.changePanel('world-map')"
+          >
+            World Map
+          </button>
+          <button
+            class="btn btn-primary"
+            onclick="Engine.openWorldSubmenu('shop')"
+          >
+            Boutique
+          </button>
+          <button
+            class="btn btn-primary"
+            onclick="Engine.openWorldSubmenu('library')"
+          >
+            Library
+          </button>
+          <select
+            id="games-selector"
+            class="btn btn-secondary nav-select nav-select-wide"
+            onchange="Engine.launchPromenadeActivity(this.value)"
+          >
+            <option value="" selected disabled>PROMENADE ACTIVITIES</option>
+            <option value="ttt">High Tea Tic-Tac-Toe</option>
+            <option value="memory">Palm Court Memory Match</option>
+            <option value="trivia">Poolside Trivia</option>
+          </select>
+        </nav>
+
+        <div class="top-bar-group">
+          <button class="btn btn-primary" onclick="Engine.showHowToPlay()">
+            How to Play
+          </button>
+          <button class="btn btn-danger" onclick="window.ForceSystemReset()">
+            Reset
+          </button>
+        </div>
+      </header>
+
+      <div id="ovr-system-alert" class="modal modal-hidden">
+        <div class="modal-card">
+          <h3 id="txt-alert-title" class="modal-heading">Notification</h3>
+          <p id="txt-alert-body" class="modal-body"></p>
+          <div class="modal-actions">
+            <button
+              id="btn-alert-close"
+              class="btn btn-primary"
+              onclick="window.acknowledgeNotification()"
+            >
+              Acknowledge
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="ovr-pause" class="modal modal-hidden">
+        <div class="modal-card">
+          <h3 class="modal-heading">Voyage Suspended</h3>
+          <p class="modal-body">
+            Manage coordinates or return safely to the world map view.
+          </p>
+          <div class="modal-actions">
+            <button
+              class="btn btn-primary"
+              onclick="Engine.togglePauseMenu(false)"
+            >
+              Resume
+            </button>
+            <button class="btn btn-secondary" onclick="Engine.exitToMenu()">
+              Return to Map
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section
+        id="scr-auth-passport"
+        class="panel panel-active panel-fullscreen"
+        style="background-image: url(&quot;public/login.png&quot;)"
+      >
+        <div class="modal-card">
+          <h3 class="modal-heading modal-heading-upper">VIP Embarkation</h3>
+          <p class="modal-body">
+            <br />
+            Enter your name below to board.
+            <br />
+          </p>
+
+          <input
+            type="text"
+            id="passenger-identity-input"
+            class="input-field"
+            placeholder="PASSENGER FIRST NAME"
+          />
+          <button
+            class="btn btn-primary btn-block"
+            onclick="SaveSystem.executeIdentityVerification()"
+          >
+            Board
+          </button>
+        </div>
+      </section>
+
+      <div class="orientation-mask">
+        <div class="modal-card">
+          <h3 class="modal-heading">Rotation Required</h3>
+          <p class="modal-body">
+            Please rotate your device sideways. Ship-A-Long is best experienced
+            in landscape view.
+          </p>
+        </div>
+      </div>
+
+      <section id="scr-intro" class="panel panel-sunset">
+        <div class="intro-card">
+          <h1 class="intro-title">Ship&bull;A&bull;Long</h1>
+          <p class="intro-caption">
+            An elegant maritime itinerary tracking secrets across the world's
+            oceans.
+          </p>
+          <div class="intro-actions">
+            <button
+              class="btn btn-primary btn-wide"
+              onclick="Engine.playIntroVideo()"
+            >
+              Step Aboard
+            </button>
+            <button
+              id="btn-resume-voyage"
+              class="btn btn-secondary btn-wide modal-hidden"
+              onclick="SaveSystem.resumeVoyage()"
+            >
+              Resume Voyage
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-video" class="panel panel-dark">
+        <video id="intro-cinematic" class="video-player" preload="auto">
+          <source src="public/intro_video_palma.mp4" type="video/mp4" />
+        </video>
+        <button class="skip-button" onclick="Engine.skipVideo()">
+          Skip Prologue &#10132;
+        </button>
+      </section>
+
+      <section id="scr-world-map" class="panel">
+        <div
+          class="map-stage"
+          style="background-image: url(&quot;public/WorldMap.png&quot;)"
+        >
+          <div id="route-matrix-container" class="stage-layer"></div>
+        </div>
+      </section>
+
+      <section id="scr-navigation" class="panel">
+        <div class="map-stage">
+          <div id="navigation-canvas" class="stage-layer">
+            <div id="vessel-sprite" class="vessel-sprite"></div>
+          </div>
+        </div>
+        <button
+          id="btn-manual-entry"
+          class="btn btn-primary anchor-button modal-hidden"
+          onclick="PortFlow.enterPort()"
+        >
+          Resume Journey
+        </button>
+
+        <div id="ovr-arrival" class="modal modal-hidden modal-front">
+          <div class="modal-card">
+            <h3 id="txt-arrival-title" class="modal-heading">
+              Port Horizon Reached
+            </h3>
+            <p class="modal-body">
+              Will you drop anchor here or stay onboard your vessel?
+            </p>
+            <div class="modal-actions">
+              <button class="btn btn-primary" onclick="PortFlow.enterPort()">
+                Enter Port
+              </button>
+              <button
+                class="btn btn-secondary"
+                onclick="
+                  document
+                    .getElementById('ovr-arrival')
+                    .classList.add('modal-hidden')
+                "
+              >
+                Stay Onboard
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-story" class="panel">
+        <div class="story-book">
+          <div id="txt-story-body" class="story-pane">
+            <h2 id="txt-story-heading" class="story-heading"></h2>
+            <div id="txt-story-content-box" class="story-content"></div>
+          </div>
+          <div class="story-actions">
+            <button
+              class="btn btn-primary"
+              onclick="PortFlow.advanceToChallenge()"
+            >
+              Continue
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-challenge" class="panel">
+        <div id="hog-viewport" class="hog-canvas"></div>
+        <div id="ui-tray-container" class="hog-tray">
+          <div class="hog-tray-left">
+            <ul id="list-manifest" class="hog-tray-list"></ul>
+          </div>
+          <div class="hog-tray-right">
+            <button
+              id="btn-hint"
+              class="hint-button"
+              onclick="PortFlow.triggerHint()"
+            >
+              <div class="hint-button-radial-fill"></div>
+              <span class="hint-button-label">Hint</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-rewards" class="panel">
+        <div class="modal-card">
+          <h3 class="modal-heading">Port Excursion Complete</h3>
+          <p class="modal-body">
+            Your discoveries have been recorded in the ship's logbook.
+          </p>
+          <div class="modal-actions">
+            <button
+              class="btn btn-primary"
+              onclick="PortFlow.completePortSequence()"
+            >
+              Set Sail
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="scr-shop" class="panel panel-sunset">
+        <div class="shop-wrapper">
+          <aside class="shop-sidebar">
+            <button
+              class="btn btn-secondary btn-block"
+              onclick="Shop.renderVaultShowcase('badges')"
+            >
+              Loyalty Badges
+            </button>
+            <hr class="shop-divider" />
+
+            <h4 class="shop-sidebar-heading">Select Port Market</h4>
+            <select
+              id="bazaar-port-dropdown"
+              class="btn btn-secondary btn-block select-center"
+              onchange="Shop.renderPortShowcase(this.value)"
+            ></select>
+
+            <h4 class="shop-sidebar-heading">Personal Collection</h4>
+            <select
+              id="bazaar-vault-dropdown"
+              class="btn btn-secondary btn-block select-center"
+              onchange="Shop.renderVaultShowcase(this.value)"
+            >
+              <option value="" disabled selected hidden>Select Vault</option>
+              <option value="astoria">Astoria Vault</option>
+              <option value="estanteria">Estantería Vault</option>
+              <option value="barcelona">Barcelona Vault</option>
+              <option value="palma">Palma Vault</option>
+              <option value="ajaccio">Ajaccio Vault</option>
+              <option value="pisa">Pisa Vault</option>
+              <option value="rome">Rome Vault</option>
+              <option value="naples">Naples Vault</option>
+              <option value="fincantieri">Fincantieri Vault</option>
+              <option value="venice">Venice Vault</option>
+              <option value="olympia">Olympia Vault</option>
+              <option value="mykonos">Mykonos Vault</option>
+              <option value="athens">Athens Vault</option>
+            </select>
+          </aside>
+          <main class="shop-content">
+            <header class="shop-content-header">
+              <h2 id="txt-bazaar-port-title" class="shop-content-title">
+                Port Shop
+              </h2>
+            </header>
+            <div id="bazaar-items-grid" class="shop-content-grid"></div>
+          </main>
+        </div>
+      </section>
+
+      <section
+        id="scr-tictactoe-view"
+        class="panel"
+        style="background-image: url(&quot;public/TicTacToe.png&quot;)"
+      >
+        <div class="minigame-container">
+          <h3 id="ttt-turn-indicator" class="ttt-banner">Your Turn (Teacup)</h3>
+          <div id="tictactoe-board-grid" class="ttt-grid"></div>
+          <button
+            id="btn-ttt-replay"
+            class="btn btn-primary modal-hidden replay-button"
+            onclick="MinigamesDeck.initTicTacToe()"
+          >
+            Play Again
+          </button>
+        </div>
+      </section>
+
+      <section
+        id="scr-trivia-view"
+        class="panel"
+        style="background-image: url(&quot;public/Trivia.png&quot;)"
+      >
+        <div class="minigame-container">
+          <div class="trivia-card">
+            <h3 id="txt-trivia-question" class="trivia-question">
+              Loading Question...
+            </h3>
+            <div id="trivia-options-box" class="trivia-options"></div>
+            <div class="trivia-footer">
+              <button
+                class="btn btn-secondary flex-button"
+                onclick="MinigamesDeck.advanceTrivia(true)"
+              >
+                Skip
+              </button>
+              <button
+                id="btn-trivia-next"
+                class="btn btn-primary flex-button"
+                onclick="MinigamesDeck.advanceTrivia(false)"
+              >
+                Next Question &#10132;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="scr-memory-view"
+        class="panel"
+        style="background-image: url(&quot;public/Memory.png&quot;)"
+      >
+        <div class="minigame-container">
+          <div id="memory-board-grid" class="memory-grid"></div>
+          <button
+            id="btn-memory-replay"
+            class="btn btn-primary modal-hidden replay-button"
+            onclick="MinigamesDeck.initMemory()"
+          >
+            Play Again
+          </button>
+        </div>
+      </section>
+
+      <section id="scr-library" class="panel panel-sunset">
+        <div class="shop-wrapper">
+          <aside class="shop-sidebar">
+            <h4 class="shop-sidebar-heading">Library Catalog</h4>
+            <button
+              class="btn btn-secondary btn-block"
+              onclick="LibrarySystem.switchTab('shop')"
+            >
+              Purchase Novels
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              onclick="LibrarySystem.switchTab('vault')"
+            >
+              My Collection
+            </button>
+          </aside>
+          <main class="shop-content">
+            <header class="shop-content-header">
+              <h2 id="txt-library-panel-title" class="shop-content-title">
+                Route Novels Storefront
+              </h2>
+            </header>
+            <div id="library-items-grid" class="shop-content-grid"></div>
+          </main>
+        </div>
+      </section>
+
+      <section id="scr-reader" class="panel">
+        <div class="story-book">
+          <div class="story-pane story-book-pane-reader">
+            <h2 id="txt-reader-title" class="story-heading">
+              Novel Volume Archive
+            </h2>
+            <p id="txt-reader-content" class="reader-text"></p>
+          </div>
+
+          <div class="reader-footer">
+            <button
+              class="btn btn-secondary"
+              onclick="LibrarySystem.turnPage(-1)"
+            >
+              &#8592; Previous
+            </button>
+            <span id="txt-reader-page-number" class="reader-page-label">
+              Page 1
+            </span>
+            <div class="reader-actions">
+              <button
+                class="btn btn-primary"
+                onclick="LibrarySystem.turnPage(1)"
+              >
+                Next Page &#8594;
+              </button>
+              <button
+                class="btn btn-gold"
+                onclick="Engine.changePanel('library')"
+              >
+                Close Book
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

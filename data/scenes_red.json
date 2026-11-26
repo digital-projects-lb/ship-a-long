@@ -1,0 +1,76 @@
+{
+  "barcelona_start": [
+    { "bg": "public/Red/RedBackgrounds/a_barcelona.png", "objects": [{ "id": "red_bcn_s1_0", "name": "Logbook", "img": "public/Red/RedObjects/barcelona_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_barcelona.png", "objects": [{ "id": "red_bcn_s2_0", "name": "Voucher", "img": "public/Red/RedObjects/barcelona_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_barcelona.png", "objects": [{ "id": "red_bcn_s3_0", "name": "Compass", "img": "public/Red/RedObjects/barcelona_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_barcelona.png", "objects": [{ "id": "red_bcn_s4_0", "name": "Sextant", "img": "public/Red/RedObjects/barcelona_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "port_said": [
+    { "bg": "public/Red/RedBackgrounds/a_port_said.png", "objects": [{ "id": "psd_s1_0", "name": "Canal Map", "img": "public/Red/RedObjects/port_said_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_port_said.png", "objects": [{ "id": "psd_s2_0", "name": "Spyglass", "img": "public/Red/RedObjects/port_said_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_port_said.png", "objects": [{ "id": "psd_s3_0", "name": "Signal Flag", "img": "public/Red/RedObjects/port_said_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_port_said.png", "objects": [{ "id": "psd_s4_0", "name": "Lantern", "img": "public/Red/RedObjects/port_said_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "ain_sokhna": [
+    { "bg": "public/Red/RedBackgrounds/a_ain_sokhna.png", "objects": [{ "id": "ask_s1_0", "name": "Clue A", "img": "public/Red/RedObjects/ain_sokhna_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_ain_sokhna.png", "objects": [{ "id": "ask_s2_0", "name": "Clue B", "img": "public/Red/RedObjects/ain_sokhna_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_ain_sokhna.png", "objects": [{ "id": "ask_s3_0", "name": "Clue C", "img": "public/Red/RedObjects/ain_sokhna_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_ain_sokhna.png", "objects": [{ "id": "ask_s4_0", "name": "Clue D", "img": "public/Red/RedObjects/ain_sokhna_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "sharm_el_sheikh": [
+    { "bg": "public/Red/RedBackgrounds/a_sharm.png", "objects": [{ "id": "ssh_s1_0", "name": "Device 1", "img": "public/Red/RedObjects/sharm_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_sharm.png", "objects": [{ "id": "ssh_s2_0", "name": "Device 2", "img": "public/Red/RedObjects/sharm_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_sharm.png", "objects": [{ "id": "ssh_s3_0", "name": "Device 3", "img": "public/Red/RedObjects/sharm_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_sharm.png", "objects": [{ "id": "ssh_s4_0", "name": "Device 4", "img": "public/Red/RedObjects/sharm_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "aqaba": [
+    { "bg": "public/Red/RedBackgrounds/a_aqaba.png", "objects": [{ "id": "aqb_s1_0", "name": "Relic A", "img": "public/Red/RedObjects/aqaba_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_aqaba.png", "objects": [{ "id": "aqb_s2_0", "name": "Relic B", "img": "public/Red/RedObjects/aqaba_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_aqaba.png", "objects": [{ "id": "aqb_s3_0", "name": "Relic C", "img": "public/Red/RedObjects/aqaba_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_aqaba.png", "objects": [{ "id": "aqb_s4_0", "name": "Relic D", "img": "public/Red/RedObjects/aqaba_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "safaga_luxor": [
+    { "bg": "public/Red/RedBackgrounds/a_safaga.png", "objects": [{ "id": "saf_s1_0", "name": "Token 1", "img": "public/Red/RedObjects/safaga_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_safaga.png", "objects": [{ "id": "saf_s2_0", "name": "Token 2", "img": "public/Red/RedObjects/safaga_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_safaga.png", "objects": [{ "id": "saf_s3_0", "name": "Token 3", "img": "public/Red/RedObjects/safaga_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_safaga.png", "objects": [{ "id": "saf_s4_0", "name": "Token 4", "img": "public/Red/RedObjects/safaga_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "luxor_nile": [
+    { "bg": "public/Red/RedBackgrounds/a_luxor.png", "objects": [{ "id": "lux_s1_0", "name": "Papyrus A", "img": "public/Red/RedObjects/luxor_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_luxor.png", "objects": [{ "id": "lux_s2_0", "name": "Papyrus B", "img": "public/Red/RedObjects/luxor_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_luxor.png", "objects": [{ "id": "lux_s3_0", "name": "Papyrus C", "img": "public/Red/RedObjects/luxor_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_luxor.png", "objects": [{ "id": "lux_s4_0", "name": "Papyrus D", "img": "public/Red/RedObjects/luxor_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "esna": [
+    { "bg": "public/Red/RedBackgrounds/a_esna.png", "objects": [{ "id": "esn_s1_0", "name": "Scarab 1", "img": "public/Red/RedObjects/esna_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_esna.png", "objects": [{ "id": "esn_s2_0", "name": "Scarab 2", "img": "public/Red/RedObjects/esna_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_esna.png", "objects": [{ "id": "esn_s3_0", "name": "Scarab 3", "img": "public/Red/RedObjects/esna_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_esna.png", "objects": [{ "id": "esn_s4_0", "name": "Scarab 4", "img": "public/Red/RedObjects/esna_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "edfu": [
+    { "bg": "public/Red/RedBackgrounds/a_edfu.png", "objects": [{ "id": "edf_s1_0", "name": "Statue A", "img": "public/Red/RedObjects/edfu_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_edfu.png", "objects": [{ "id": "edf_s2_0", "name": "Statue B", "img": "public/Red/RedObjects/edfu_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_edfu.png", "objects": [{ "id": "edf_s3_0", "name": "Statue C", "img": "public/Red/RedObjects/edfu_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_edfu.png", "objects": [{ "id": "edf_s4_0", "name": "Statue D", "img": "public/Red/RedObjects/edfu_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "kom_ombo": [
+    { "bg": "public/Red/RedBackgrounds/a_kom_ombo.png", "objects": [{ "id": "kom_s1_0", "name": "Relic 1", "img": "public/Red/RedObjects/kom_ombo_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_kom_ombo.png", "objects": [{ "id": "kom_s2_0", "name": "Relic 2", "img": "public/Red/RedObjects/kom_ombo_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_kom_ombo.png", "objects": [{ "id": "kom_s3_0", "name": "Relic 3", "img": "public/Red/RedObjects/kom_ombo_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_kom_ombo.png", "objects": [{ "id": "kom_s4_0", "name": "Relic 4", "img": "public/Red/RedObjects/kom_ombo_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "aswan_abu_simbel": [
+    { "bg": "public/Red/RedBackgrounds/a_aswan.png", "objects": [{ "id": "asw_s1_0", "name": "Amulet 1", "img": "public/Red/RedObjects/aswan_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_aswan.png", "objects": [{ "id": "asw_s2_0", "name": "Amulet 2", "img": "public/Red/RedObjects/aswan_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_aswan.png", "objects": [{ "id": "asw_s3_0", "name": "Amulet 3", "img": "public/Red/RedObjects/aswan_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_aswan.png", "objects": [{ "id": "asw_s4_0", "name": "Amulet 4", "img": "public/Red/RedObjects/aswan_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "alexandria": [
+    { "bg": "public/Red/RedBackgrounds/a_alexandria.png", "objects": [{ "id": "alx_s1_0", "name": "Folio 1", "img": "public/Red/RedObjects/alexandria_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Red/RedBackgrounds/b_alexandria.png", "objects": [{ "id": "alx_s2_0", "name": "Folio 2", "img": "public/Red/RedObjects/alexandria_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/c_alexandria.png", "objects": [{ "id": "alx_s3_0", "name": "Folio 3", "img": "public/Red/RedObjects/alexandria_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Red/RedBackgrounds/d_alexandria.png", "objects": [{ "id": "alx_s4_0", "name": "Folio 4", "img": "public/Red/RedObjects/alexandria_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "barcelona_return": [
+    { "bg": "public/Red/RedBackgrounds/e_barcelona.png", "objects": [{ "id": "rbc_r1_0", "name": "Stamp A", "img": "public/Red/RedObjects/barcelona_016.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+{ "bg": "public/Red/RedBackgrounds/f_barcelona.png", "objects": [{ "id": "rbc_r2_0", "name": "Stamp B", "img": "public/Red/RedObjects/barcelona_017.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },{ "bg": "public/Red/RedBackgrounds/g_barcelona.png", "objects": [{ "id": "rbc_r3_0", "name": "Stamp C", "img": "public/Red/RedObjects/barcelona_018.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },{ "bg": "public/Red/RedBackgrounds/h_barcelona.png", "objects": [{ "id": "rbc_r4_0", "name": "Stamp D", "img": "public/Red/RedObjects/barcelona_019.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }]}

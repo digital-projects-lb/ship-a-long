@@ -1,0 +1,510 @@
+{
+  "blue": {
+    "name": "The Sapphire Voyage",
+    "bg": "public/BlueMap.png",
+    "marker": "public/Blue_marker.png",
+    "world_x": 600,
+    "world_y": 165,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Mediterranean Spawn Anchor",
+        "x": 61,
+        "y": 499
+      },
+      {
+        "id": "barcelona",
+        "name": "Barcelona, Spain",
+        "x": 355,
+        "y": 219,
+        "marker": "public/Blue/BlueMarkers/barcelona_marker.png"
+      },
+      {
+        "id": "palma",
+        "name": "Palma de Mallorca",
+        "x": 390,
+        "y": 264,
+        "marker": "public/Blue/BlueMarkers/palma_marker.png"
+      },
+      {
+        "id": "ajaccio",
+        "name": "Ajaccio, Corsica",
+        "x": 544,
+        "y": 195,
+        "marker": "public/Blue/BlueMarkers/ajaccio_marker.png"
+      },
+      {
+        "id": "pisa",
+        "name": "Livorno (Pisa), Italy",
+        "x": 596,
+        "y": 139,
+        "marker": "public/Blue/BlueMarkers/pisa_marker.png"
+      },
+      {
+        "id": "rome",
+        "name": "Civitavecchia (Rome)",
+        "x": 612,
+        "y": 185,
+        "marker": "public/Blue/BlueMarkers/rome_marker.png"
+      },
+      {
+        "id": "naples",
+        "name": "Naples, Italy",
+        "x": 692,
+        "y": 231,
+        "marker": "public/Blue/BlueMarkers/naples_marker.png"
+      },
+      {
+        "id": "italy_boot_curve_1",
+        "name": "Strait of Messina Curve",
+        "x": 728,
+        "y": 303
+      },
+      {
+        "id": "italy_boot_curve_2",
+        "name": "Cape Santa Maria Curve",
+        "x": 813,
+        "y": 304
+      },
+      {
+        "id": "fincantieri",
+        "name": "Fincantieri Yard",
+        "x": 702,
+        "y": 187,
+        "marker": "public/Blue/BlueMarkers/fincantieri_marker.png"
+      },
+      {
+        "id": "venice",
+        "name": "Venice, Italy",
+        "x": 645,
+        "y": 116,
+        "marker": "public/Blue/BlueMarkers/venice_marker.png"
+      },
+      {
+        "id": "greece_entry_curve",
+        "name": "Ionian Sea Entry Curve",
+        "x": 803,
+        "y": 216
+      },
+      {
+        "id": "olympia",
+        "name": "Katakolo (Olympia)",
+        "x": 866,
+        "y": 315,
+        "marker": "public/Blue/BlueMarkers/olympia_marker.png"
+      },
+      {
+        "id": "mykonos",
+        "name": "Mykonos, Greece",
+        "x": 978,
+        "y": 332,
+        "marker": "public/Blue/BlueMarkers/mykonos_marker.png"
+      },
+      {
+        "id": "athens",
+        "name": "Piraeus (Athens)",
+        "x": 932,
+        "y": 301,
+        "marker": "public/Blue/BlueMarkers/athens_marker.png"
+      }
+    ]
+  },
+  "red": {
+    "name": "The Golden Scarab",
+    "bg": "public/RedMap.png",
+    "marker": "public/Red_marker.png",
+    "world_x": 685,
+    "world_y": 230,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Red Departure Anchor",
+        "x": 22,
+        "y": 64
+      },
+      {
+        "id": "barcelona_r_start",
+        "name": "Barcelona (The Astoria)",
+        "x": 40,
+        "y": 0,
+        "marker": "public/Red/RedMarkers/barcelona_marker.png"
+      },
+      {
+        "id": "port_said",
+        "name": "Port Said (Suez Canal)",
+        "x": 568,
+        "y": 35,
+        "marker": "public/Red/RedMarkers/port_said_marker.png"
+      },
+      {
+        "id": "ain_sokhna",
+        "name": "Ain Sokhna, Egypt",
+        "x": 588,
+        "y": 120,
+        "marker": "public/Red/RedMarkers/ain_sokhna_marker.png"
+      },
+      {
+        "id": "sharm_el_sheikh",
+        "name": "Sharm El Sheikh",
+        "x": 659,
+        "y": 209,
+        "marker": "public/Red/RedMarkers/sharm_marker.png"
+      },
+      {
+        "id": "aqaba",
+        "name": "Aqaba, Jordan",
+        "x": 684,
+        "y": 128,
+        "marker": "public/Red/RedMarkers/aqaba_marker.png"
+      },
+      {
+        "id": "safaga",
+        "name": "Safaga, Egypt",
+        "x": 660,
+        "y": 265,
+        "marker": "public/Red/RedMarkers/safaga_marker.png"
+      },
+      {
+        "id": "luxor_nile_1",
+        "name": "Nile Cruise - Luxor",
+        "x": 604,
+        "y": 292,
+        "marker": "public/Red/RedMarkers/luxor_marker.png"
+      },
+      {
+        "id": "esna",
+        "name": "Nile Cruise - Esna",
+        "x": 599,
+        "y": 320,
+        "marker": "public/Red/RedMarkers/esna_marker.png"
+      },
+      {
+        "id": "edfu",
+        "name": "Nile Cruise - Edfu",
+        "x": 613,
+        "y": 342,
+        "marker": "public/Red/RedMarkers/edfu_marker.png"
+      },
+      {
+        "id": "kom_ombo",
+        "name": "Nile Cruise - Kom Ombo",
+        "x": 611,
+        "y": 368,
+        "marker": "public/Red/RedMarkers/kom_ombo_marker.png"
+      },
+      {
+        "id": "aswan",
+        "name": "Nile Cruise - Aswan",
+        "x": 619,
+        "y": 398,
+        "marker": "public/Red/RedMarkers/aswan_marker.png"
+      },
+      {
+        "id": "abu_simbel",
+        "name": "Abu Simbel Excursion",
+        "x": 568,
+        "y": 445,
+        "marker": "public/Red/RedMarkers/abu_simbel_marker.png"
+      },
+      {
+        "id": "alexandria",
+        "name": "Alexandria Port (Reboard)",
+        "x": 486,
+        "y": 49,
+        "marker": "public/Red/RedMarkers/alexandria_marker.png"
+      },
+      {
+        "id": "barcelona_r_end",
+        "name": "Barcelona Terminal Return",
+        "x": 40,
+        "y": 0,
+        "marker": "public/Red/RedMarkers/barcelona_marker.png"
+      }
+    ]
+  },
+  "pearl": {
+    "name": "The Pearl Borealis Voyage",
+    "bg": "public/PearlMap.png",
+    "marker": "public/Pearl_marker.png",
+    "world_x": 185,
+    "world_y": 175,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Pearl Departure Anchor",
+        "x": 416,
+        "y": 521
+      },
+      {
+        "id": "vancouver",
+        "name": "Vancouver Departure Hub",
+        "x": 552,
+        "y": 452,
+        "marker": "public/Pearl/PearlMarkers/vancouver_marker.png"
+      },
+      {
+        "id": "inside_passage",
+        "name": "Inside Passage Cruise",
+        "x": 524,
+        "y": 432,
+        "marker": "public/Pearl/PearlMarkers/inside_passage_marker.png"
+      },
+      {
+        "id": "ketchikan",
+        "name": "Ketchikan, Alaska",
+        "x": 515,
+        "y": 414,
+        "marker": "public/Pearl/PearlMarkers/ketchikan_marker.png"
+      },
+      {
+        "id": "juneau",
+        "name": "Juneau, Alaska",
+        "x": 505,
+        "y": 390,
+        "marker": "public/Pearl/PearlMarkers/juneau_marker.png"
+      },
+      {
+        "id": "skagway",
+        "name": "Skagway, Alaska",
+        "x": 492,
+        "y": 373,
+        "marker": "public/Pearl/PearlMarkers/skagway_marker.png"
+      },
+      {
+        "id": "tracy_arm",
+        "name": "Tracy Arm Scenic Fjord",
+        "x": 483,
+        "y": 372,
+        "marker": "public/Pearl/PearlMarkers/tracy_arm_marker.png"
+      },
+      {
+        "id": "glacier_bay",
+        "name": "Glacier Bay National Park",
+        "x": 455,
+        "y": 337,
+        "marker": "public/Pearl/PearlMarkers/glacier_bay_marker.png"
+      },
+      {
+        "id": "hubbard_glacier",
+        "name": "Hubbard Glacier Channel",
+        "x": 431,
+        "y": 320,
+        "marker": "public/Pearl/PearlMarkers/hubbard_marker.png"
+      },
+      {
+        "id": "Alaska_point_curve_1",
+        "name": "Alaska 1 Curve",
+        "x": 158,
+        "y": 429
+      },
+      {
+        "id": "nome",
+        "name": "Nome, Alaska Excursion",
+        "x": 263,
+        "y": 255,
+        "marker": "public/Pearl/PearlMarkers/nome_marker.png"
+      },
+      {
+        "id": "Alaska_point_curve_2",
+        "name": "Alaska 2 Curve",
+        "x": 314,
+        "y": 91
+      },
+      {
+        "id": "herschel_island",
+        "name": "Herschel Island Outpost",
+        "x": 490,
+        "y": 150,
+        "marker": "public/Pearl/PearlMarkers/herschel_marker.png"
+      },
+      {
+        "id": "smoking_hills",
+        "name": "Smoking Hills Shoreline",
+        "x": 548,
+        "y": 160,
+        "marker": "public/Pearl/PearlMarkers/smoking_hills_marker.png"
+      },
+      {
+        "id": "cambridge_bay",
+        "name": "Cambridge Bay Research Hub",
+        "x": 696,
+        "y": 180,
+        "marker": "public/Pearl/PearlMarkers/cambridge_marker.png"
+      },
+      {
+        "id": "bellot_strait",
+        "name": "Bellot Strait Navigation",
+        "x": 744,
+        "y": 131,
+        "marker": "public/Pearl/PearlMarkers/bellot_marker.png"
+      },
+      {
+        "id": "beechey_island",
+        "name": "Beechey Island Historic Site",
+        "x": 772,
+        "y": 62,
+        "marker": "public/Pearl/PearlMarkers/beechey_marker.png"
+      },
+      {
+        "id": "pond_inlet",
+        "name": "Pond Inlet Gateway",
+        "x": 835,
+        "y": 80,
+        "marker": "public/Pearl/PearlMarkers/pond_inlet_marker.png"
+      },
+      {
+        "id": "baffin_bay",
+        "name": "Baffin Bay Open Crossing",
+        "x": 888,
+        "y": 63,
+        "marker": "public/Pearl/PearlMarkers/baffin_bay_marker.png"
+      },
+      {
+        "id": "thule_region",
+        "name": "Thule Region Anchorage",
+        "x": 906,
+        "y": 20,
+        "marker": "public/Pearl/PearlMarkers/thule_marker.png"
+      },
+      {
+        "id": "savissik",
+        "name": "Savissik Outpost",
+        "x": 960,
+        "y": 236,
+        "marker": "public/Pearl/PearlMarkers/savissik_marker.png"
+      },
+      {
+        "id": "kullorsuaq",
+        "name": "Kullorsuaq Village Docks",
+        "x": 929,
+        "y": 233,
+        "marker": "public/Pearl/PearlMarkers/kullorsuaq_marker.png"
+      },
+      {
+        "id": "akulleq",
+        "name": "Akulleq Base Station",
+        "x": 1042,
+        "y": 272,
+        "marker": "public/Pearl/PearlMarkers/akulleq_marker.png"
+      },
+      {
+        "id": "eqi_glacier",
+        "name": "Paul-Emile Victor Base",
+        "x": 1020,
+        "y": 200,
+        "marker": "public/Pearl/PearlMarkers/eqi_glacier_marker.png"
+      },
+      {
+        "id": "disko_bay",
+        "name": "Disko Bay Expedition Area",
+        "x": 1028,
+        "y": 157,
+        "marker": "public/Pearl/PearlMarkers/disko_bay_marker.png"
+      },
+      {
+        "id": "kangerlussuaq",
+        "name": "Kangerlussuaq Return Hub",
+        "x": 1044,
+        "y": 195,
+        "marker": "public/Pearl/PearlMarkers/kangerlussuaq_marker.png"
+      }
+    ]
+  },
+  "green": {
+    "name": "The Emerald Voyage",
+    "bg": "public/GreenMap.png",
+    "marker": "public/Green_marker.png",
+    "world_x": 410,
+    "world_y": 250,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Green Departure Anchor",
+        "x": 520,
+        "y": 419
+      },
+      {
+        "id": "manaus",
+        "name": "Manaus Opera Port",
+        "x": 635,
+        "y": 414,
+        "marker": "public/Green/GreenMarkers/manaus_marker.png"
+      },
+      {
+        "id": "parintins",
+        "name": "Parintins Festival Island",
+        "x": 612,
+        "y": 428,
+        "marker": "public/Green/GreenMarkers/parintins_marker.png"
+      },
+      {
+        "id": "boca_valeria",
+        "name": "Boca Da Valeria Canopy",
+        "x": 658,
+        "y": 428,
+        "marker": "public/Green/GreenMarkers/boca_valeria_marker.png"
+      },
+      {
+        "id": "alter_chao",
+        "name": "Alter Do Chao Green Lake",
+        "x": 684,
+        "y": 411,
+        "marker": "public/Green/GreenMarkers/alter_chao_marker.png"
+      },
+      {
+        "id": "santarem",
+        "name": "Santarem River Junction",
+        "x": 746,
+        "y": 389,
+        "marker": "public/Green/GreenMarkers/santarem_marker.png"
+      },
+      {
+        "id": "amazon_curve_1",
+        "name": "Amazon Curve",
+        "x": 893,
+        "y": 324
+      },
+      {
+        "id": "amazon_curve_2",
+        "name": "Caribbean Curve",
+        "x": 683,
+        "y": 127
+      },
+      {
+        "id": "bonaire",
+        "name": "Bonaire Coral Reefs",
+        "x": 458,
+        "y": 111,
+        "marker": "public/Green/GreenMarkers/bonaire_marker.png"
+      },
+      {
+        "id": "curacao",
+        "name": "Curacao Pastel Harbour",
+        "x": 428,
+        "y": 116,
+        "marker": "public/Green/GreenMarkers/curacao_marker.png"
+      },
+      {
+        "id": "aruba",
+        "name": "Aruba Waves Anchorage",
+        "x": 384,
+        "y": 99,
+        "marker": "public/Green/GreenMarkers/aruba_marker.png"
+      },
+      {
+        "id": "jamaica",
+        "name": "Jamaica Mountain Ridges",
+        "x": 227,
+        "y": 28,
+        "marker": "public/Green/GreenMarkers/jamaica_marker.png"
+      },
+      {
+        "id": "bridgetown",
+        "name": "Bridgetown Terminal Return",
+        "x": 636,
+        "y": 90,
+        "marker": "public/Green/GreenMarkers/bridgetown_marker.png"
+      }
+    ]
+  }
+}

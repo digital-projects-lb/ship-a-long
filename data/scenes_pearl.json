@@ -1,0 +1,90 @@
+{
+  "vancouver": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_vancouver.png", "objects": [{ "id": "van_s1_0", "name": "Logbook", "img": "public/Pearl/PearlObjects/vancouver_001.png", "x": 100, "y": 150, "w": 60, "h": 60 }] }
+  ],
+  "inside_passage": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_inside.png", "objects": [{ "id": "ins_s1_0", "name": "Compass", "img": "public/Pearl/PearlObjects/inside_001.png", "x": 240, "y": 180, "w": 50, "h": 50 }] }
+  ],
+  "ketchikan": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_ketchikan.png", "objects": [{ "id": "ket_s1_0", "name": "Totem Fragment", "img": "public/Pearl/PearlObjects/ketchikan_001.png", "x": 310, "y": 290, "w": 55, "h": 70 }] }
+  ],
+  "juneau": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_juneau.png", "objects": [{ "id": "jun_s1_0", "name": "Gold Nugget", "img": "public/Pearl/PearlObjects/juneau_001.png", "x": 180, "y": 410, "w": 40, "h": 40 }] }
+  ],
+  "skagway": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_skagway.png", "objects": [{ "id": "skg_s1_0", "name": "Watch", "img": "public/Pearl/PearlObjects/skagway_001.png", "x": 520, "y": 130, "w": 45, "h": 45 }] }
+  ],
+  "tracy_arm": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_tracy.png", "objects": [{ "id": "tra_s1_0", "name": "Ice Pick", "img": "public/Pearl/PearlObjects/tracy_001.png", "x": 405, "y": 320, "w": 65, "h": 45 }] }
+  ],
+  "glacier_bay": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_glacier.png", "objects": [{ "id": "gla_s1_0", "name": "Sextant", "img": "public/Pearl/PearlObjects/glacier_001.png", "x": 195, "y": 275, "w": 55, "h": 55 }] }
+  ],
+  "hubbard_glacier": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_hubbard.png", "objects": [{ "id": "hub_s1_0", "name": "Thermometer", "img": "public/Pearl/PearlObjects/hubbard_001.png", "x": 610, "y": 205, "w": 35, "h": 65 }] }
+  ],
+  "nome": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_nome.png", "objects": [{ "id": "nom_s1_0", "name": "Coin 1", "img": "public/Pearl/PearlObjects/nome_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/b_nome.png", "objects": [{ "id": "nom_s2_0", "name": "Coin 2", "img": "public/Pearl/PearlObjects/nome_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/c_nome.png", "objects": [{ "id": "nom_s3_0", "name": "Coin 3", "img": "public/Pearl/PearlObjects/nome_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/d_nome.png", "objects": [{ "id": "nom_s4_0", "name": "Coin 4", "img": "public/Pearl/PearlObjects/nome_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "herschel_island": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_bering.png", "objects": [{ "id": "ber_s1_0", "name": "Relic 1", "img": "public/Pearl/PearlObjects/bering_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] }
+  ],
+  "smoking_hills": [
+    { "bg": "public/Pearl/PearlBackgrounds/b_bering.png", "objects": [{ "id": "ber_s2_0", "name": "Relic 2", "img": "public/Pearl/PearlObjects/bering_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] }
+  ],
+  "cambridge_bay": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_bellot.png", "objects": [{ "id": "bel_s1_0", "name": "Crest 1", "img": "public/Pearl/PearlObjects/bellot_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] }
+  ],
+  "bellot_strait": [
+    { "bg": "public/Pearl/PearlBackgrounds/c_bellot.png", "objects": [{ "id": "bel_s3_0", "name": "Crest 3", "img": "public/Pearl/PearlObjects/bellot_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] }
+  ],
+  "beechey_island": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_beechey.png", "objects": [{ "id": "bee_s1_0", "name": "Slate A", "img": "public/Pearl/PearlObjects/beechey_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/b_beechey.png", "objects": [{ "id": "bee_s2_0", "name": "Slate B", "img": "public/Pearl/PearlObjects/beechey_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/c_beechey.png", "objects": [{ "id": "bee_s3_0", "name": "Slate C", "img": "public/Pearl/PearlObjects/beechey_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/d_beechey.png", "objects": [{ "id": "bee_s4_0", "name": "Slate D", "img": "public/Pearl/PearlObjects/beechey_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  
+  "pond_inlet": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_pond.png", "objects": [{ "id": "pnd_s1_0", "name": "Carving 1", "img": "public/Pearl/PearlObjects/pond_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/b_pond.png", "objects": [{ "id": "pnd_s2_0", "name": "Carving 2", "img": "public/Pearl/PearlObjects/pond_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/c_pond.png", "objects": [{ "id": "pnd_s3_0", "name": "Carving 3", "img": "public/Pearl/PearlObjects/pond_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/d_pond.png", "objects": [{ "id": "pnd_s4_0", "name": "Carving 4", "img": "public/Pearl/PearlObjects/pond_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "baffin_bay": [
+    { "bg": "public/Pearl/PearlBackgrounds/d_bellot.png", "objects": [{ "id": "bel_s4_0", "name": "Crest 4", "img": "public/Pearl/PearlObjects/bellot_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "thule_region": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_thule.png", "objects": [{ "id": "thu_s1_0", "name": "Flint 1", "img": "public/Pearl/PearlObjects/thule_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/b_thule.png", "objects": [{ "id": "thu_s2_0", "name": "Flint 2", "img": "public/Pearl/PearlObjects/thule_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/c_thule.png", "objects": [{ "id": "thu_s3_0", "name": "Flint 3", "img": "public/Pearl/PearlObjects/thule_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/d_thule.png", "objects": [{ "id": "thu_s4_0", "name": "Flint 4", "img": "public/Pearl/PearlObjects/thule_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "savissik": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_eqi.png", "objects": [{ "id": "eqi_s1_0", "name": "Tool A", "img": "public/Pearl/PearlObjects/eqi_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] }
+  ],
+  "kullorsuaq": [
+    { "bg": "public/Pearl/PearlBackgrounds/b_eqi.png", "objects": [{ "id": "eqi_s2_0", "name": "Tool B", "img": "public/Pearl/PearlObjects/eqi_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] }
+  ],
+  "akulleq": [
+    { "bg": "public/Pearl/PearlBackgrounds/c_eqi.png", "objects": [{ "id": "eqi_s3_0", "name": "Tool C", "img": "public/Pearl/PearlObjects/eqi_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] }
+  ],
+  "eqi_glacier": [
+    { "bg": "public/Pearl/PearlBackgrounds/d_eqi.png", "objects": [{ "id": "eqi_s4_0", "name": "Tool D", "img": "public/Pearl/PearlObjects/eqi_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "disko_bay": [
+    { "bg": "public/Pearl/PearlBackgrounds/a_disko.png", "objects": [{ "id": "dsk_s1_0", "name": "Voucher X", "img": "public/Pearl/PearlObjects/disko_000.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/b_disko.png", "objects": [{ "id": "dsk_s2_0", "name": "Voucher Y", "img": "public/Pearl/PearlObjects/disko_005.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/c_disko.png", "objects": [{ "id": "dsk_s3_0", "name": "Voucher Z", "img": "public/Pearl/PearlObjects/disko_010.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/d_disko.png", "objects": [{ "id": "dsk_s4_0", "name": "Voucher W", "img": "public/Pearl/PearlObjects/disko_015.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ],
+  "kangerlussuaq": [
+    { "bg": "public/Pearl/PearlBackgrounds/e_kanger.png", "objects": [{ "id": "kan_e1_0", "name": "Ledger A", "img": "public/Pearl/PearlObjects/kanger_016.png", "x": 140, "y": 220, "w": 75, "h": 50 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/f_kanger.png", "objects": [{ "id": "kan_e2_0", "name": "Ledger B", "img": "public/Pearl/PearlObjects/kanger_017.png", "x": 200, "y": 180, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/g_kanger.png", "objects": [{ "id": "kan_e3_0", "name": "Ledger C", "img": "public/Pearl/PearlObjects/kanger_018.png", "x": 150, "y": 300, "w": 60, "h": 60 }] },
+    { "bg": "public/Pearl/PearlBackgrounds/h_kanger.png", "objects": [{ "id": "kan_e4_0", "name": "Ledger D", "img": "public/Pearl/PearlObjects/kanger_019.png", "x": 190, "y": 210, "w": 55, "h": 55 }] }
+  ]
+}
