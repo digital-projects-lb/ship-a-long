@@ -91,12 +91,16 @@
         </nav>
 
         <div class="top-bar-group">
-          <button class="btn btn-primary" onclick="Engine.showHowToPlay()">
-            How to Play
-          </button>
-          <button class="btn btn-danger" onclick="window.ForceSystemReset()">
-            Reset
-          </button>
+          <select
+            id="utility-selector"
+            class="btn btn-secondary nav-select"
+            onchange="Engine.handleUtilityMenu(this.value)"
+          >
+            <option value="" selected disabled>MENU</option>
+            <option value="about">About</option>
+            <option value="howto">How to Play</option>
+            <option value="reset">Reset</option>
+          </select>
         </div>
       </header>
 
