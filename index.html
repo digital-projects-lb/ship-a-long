@@ -16,7 +16,10 @@
     </script>
 
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#c26d55" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -98,11 +101,18 @@
             onchange="Engine.handleUtilityMenu(this.value)"
           >
             <option value="" selected disabled>MENU</option>
-            <option value="fullscreen">Full Screen</option>
             <option value="about">About</option>
             <option value="howto">How to Play</option>
             <option value="reset">Reset</option>
           </select>
+          <button
+            id="btn-fullscreen-toggle"
+            class="btn btn-secondary"
+            title="Enter Full Screen"
+            onclick="Engine.toggleFullScreen()"
+          >
+            &#x26F6;
+          </button>
         </div>
       </header>
 
@@ -160,6 +170,10 @@
             id="passenger-identity-input"
             class="input-field"
             placeholder="PASSENGER FIRST NAME"
+            onkeydown="
+              if (event.key === 'Enter')
+                SaveSystem.executeIdentityVerification();
+            "
           />
           <button
             class="btn btn-primary btn-block"
