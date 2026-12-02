@@ -96,6 +96,7 @@
         </nav>
 
         <div class="top-bar-group">
+          <div id="hud-ambience-switcher" class="ambience-segmented"></div>
           <select
             id="utility-selector"
             class="btn btn-secondary nav-select"
@@ -405,8 +406,11 @@
         style="background-image: url(&quot;public/TicTacToe.png&quot;)"
       >
         <div class="minigame-container">
-          <h3 id="ttt-turn-indicator" class="ttt-banner">Your Turn (Teacup)</h3>
-          <div id="tictactoe-board-grid" class="ttt-grid"></div>
+          <h3 class="ttt-banner">High Tea Tic-Tac-Toe</h3>
+          <div id="tictactoe-board-grid" class="ttt-grid">
+            <h4 id="ttt-turn-indicator">Your Turn (Teacup)</h4>
+          </div>
+
           <button
             id="btn-ttt-replay"
             class="btn btn-primary modal-hidden replay-button"
@@ -423,6 +427,7 @@
         style="background-image: url(&quot;public/Trivia.png&quot;)"
       >
         <div class="minigame-container">
+          <h3 class="ttt-banner">Poolside Trivia</h3>
           <div class="trivia-card">
             <h3 id="txt-trivia-question" class="trivia-question">
               Loading Question...
@@ -453,7 +458,9 @@
         style="background-image: url(&quot;public/Memory.png&quot;)"
       >
         <div class="minigame-container">
+          <h3 class="ttt-banner">Palm Court Memory Match</h3>
           <div id="memory-board-grid" class="memory-grid"></div>
+
           <button
             id="btn-memory-replay"
             class="btn btn-primary modal-hidden replay-button"
