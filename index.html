@@ -86,7 +86,9 @@
             class="btn btn-secondary nav-select nav-select-wide"
             onchange="Engine.launchPromenadeActivity(this.value)"
           >
-            <option value="" selected disabled>PROMENADE ACTIVITIES</option>
+            <option value="" selected disabled hidden>
+              PROMENADE ACTIVITIES
+            </option>
             <option value="ttt">High Tea Tic-Tac-Toe</option>
             <option value="memory">Palm Court Memory Match</option>
             <option value="trivia">Poolside Trivia</option>
@@ -99,7 +101,7 @@
             class="btn btn-secondary nav-select"
             onchange="Engine.handleUtilityMenu(this.value)"
           >
-            <option value="" selected disabled>MENU</option>
+            <option value="" selected disabled hidden>MENU</option>
             <option value="about">About</option>
             <option value="howto">How to Play</option>
             <option value="reset">Reset</option>
