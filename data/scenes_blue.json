@@ -7,46 +7,46 @@
           "id": "bcn_s1_0",
           "name": "Compass",
           "img": "public/Blue/BlueObjects/barcelona_000.png",
-          "x": 160,
-          "y": 140,
-          "w": 75,
-          "h": 50
+          "x": 345,
+          "y": 272,
+          "w": 46,
+          "h": 42
         },
         {
           "id": "bcn_s1_1",
           "name": "Map",
           "img": "public/Blue/BlueObjects/barcelona_001.png",
-          "x": 540,
-          "y": 290,
-          "w": 60,
-          "h": 60
+          "x": 375,
+          "y": 422,
+          "w": 80,
+          "h": 52
         },
         {
           "id": "bcn_s1_2",
           "name": "Notebook",
           "img": "public/Blue/BlueObjects/barcelona_002.png",
-          "x": 280,
-          "y": 330,
-          "w": 75,
-          "h": 50
+          "x": 615,
+          "y": 392,
+          "w": 62,
+          "h": 44
         },
         {
           "id": "bcn_s1_3",
           "name": "Fruit Basket",
           "img": "public/Blue/BlueObjects/barcelona_003.png",
-          "x": 860,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 418,
+          "y": 355,
+          "w": 58,
+          "h": 46
         },
         {
           "id": "bcn_s1_4",
           "name": "Oil Bottle",
           "img": "public/Blue/BlueObjects/barcelona_004.png",
-          "x": 740,
-          "y": 165,
-          "w": 75,
-          "h": 50
+          "x": 245,
+          "y": 278,
+          "w": 32,
+          "h": 54
         }
       ]
     },
@@ -57,46 +57,46 @@
           "id": "bcn_s2_0",
           "name": "Bowl",
           "img": "public/Blue/BlueObjects/barcelona_005.png",
-          "x": 220,
-          "y": 285,
-          "w": 60,
-          "h": 60
+          "x": 928,
+          "y": 382,
+          "w": 54,
+          "h": 38
         },
         {
           "id": "bcn_s2_1",
           "name": "Scarf",
           "img": "public/Blue/BlueObjects/barcelona_006.png",
-          "x": 760,
-          "y": 240,
-          "w": 50,
-          "h": 50
+          "x": 345,
+          "y": 418,
+          "w": 72,
+          "h": 48
         },
         {
           "id": "bcn_s2_2",
-          "name": "Jewel Display",
+          "name": "Snow Globe",
           "img": "public/Blue/BlueObjects/barcelona_007.png",
-          "x": 960,
-          "y": 315,
-          "w": 65,
-          "h": 65
+          "x": 635,
+          "y": 445,
+          "w": 56,
+          "h": 52
         },
         {
           "id": "bcn_s2_3",
           "name": "Book",
           "img": "public/Blue/BlueObjects/barcelona_008.png",
-          "x": 490,
-          "y": 150,
-          "w": 55,
-          "h": 55
+          "x": 380,
+          "y": 332,
+          "w": 58,
+          "h": 40
         },
         {
           "id": "bcn_s2_4",
           "name": "Inkwell",
           "img": "public/Blue/BlueObjects/barcelona_009.png",
-          "x": 920,
-          "y": 65,
-          "w": 70,
-          "h": 70
+          "x": 525,
+          "y": 440,
+          "w": 38,
+          "h": 42
         }
       ]
     },
@@ -107,46 +107,46 @@
           "id": "bcn_s3_0",
           "name": "Book",
           "img": "public/Blue/BlueObjects/barcelona_010.png",
-          "x": 380,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 115,
+          "y": 368,
+          "w": 64,
+          "h": 44
         },
         {
           "id": "bcn_s3_1",
           "name": "Oil",
           "img": "public/Blue/BlueObjects/barcelona_011.png",
-          "x": 95,
-          "y": 345,
-          "w": 70,
-          "h": 40
+          "x": 965,
+          "y": 402,
+          "w": 32,
+          "h": 56
         },
         {
           "id": "bcn_s3_2",
           "name": "Lamp",
           "img": "public/Blue/BlueObjects/barcelona_012.png",
-          "x": 980,
-          "y": 170,
-          "w": 50,
-          "h": 50
+          "x": 1068,
+          "y": 262,
+          "w": 46,
+          "h": 66
         },
         {
           "id": "bcn_s3_3",
           "name": "Map",
           "img": "public/Blue/BlueObjects/barcelona_013.png",
-          "x": 690,
-          "y": 325,
-          "w": 60,
-          "h": 60
+          "x": 448,
+          "y": 468,
+          "w": 78,
+          "h": 46
         },
         {
           "id": "bcn_s3_4",
           "name": "Ladder",
           "img": "public/Blue/BlueObjects/barcelona_014.png",
-          "x": 220,
-          "y": 185,
-          "w": 65,
-          "h": 65
+          "x": 158,
+          "y": 215,
+          "w": 48,
+          "h": 125
         }
       ]
     },
@@ -157,46 +157,46 @@
           "id": "bcn_s4_0",
           "name": "Teapot",
           "img": "public/Blue/BlueObjects/barcelona_015.png",
-          "x": 110,
-          "y": 325,
-          "w": 55,
-          "h": 55
+          "x": 205,
+          "y": 238,
+          "w": 56,
+          "h": 46
         },
         {
           "id": "bcn_s4_1",
           "name": "Gecko",
           "img": "public/Blue/BlueObjects/barcelona_016.png",
-          "x": 990,
-          "y": 210,
-          "w": 60,
-          "h": 60
+          "x": 212,
+          "y": 122,
+          "w": 48,
+          "h": 42
         },
         {
           "id": "bcn_s4_2",
           "name": "Fan",
           "img": "public/Blue/BlueObjects/barcelona_017.png",
-          "x": 340,
-          "y": 215,
-          "w": 65,
-          "h": 65
+          "x": 842,
+          "y": 312,
+          "w": 64,
+          "h": 42
         },
         {
           "id": "bcn_s4_3",
           "name": "Sun Hat",
           "img": "public/Blue/BlueObjects/barcelona_018.png",
-          "x": 850,
-          "y": 335,
-          "w": 50,
-          "h": 50
+          "x": 1055,
+          "y": 342,
+          "w": 68,
+          "h": 44
         },
         {
           "id": "bcn_s4_4",
           "name": "Serving Plate",
           "img": "public/Blue/BlueObjects/barcelona_019.png",
-          "x": 580,
-          "y": 320,
-          "w": 70,
-          "h": 70
+          "x": 868,
+          "y": 265,
+          "w": 58,
+          "h": 36
         }
       ]
     }
@@ -209,46 +209,46 @@
           "id": "pmi_s1_0",
           "name": "Binoculars",
           "img": "public/Blue/BlueObjects/palma_000.png",
-          "x": 460,
-          "y": 285,
-          "w": 75,
-          "h": 50
+          "x": 782,
+          "y": 232,
+          "w": 56,
+          "h": 40
         },
         {
           "id": "pmi_s1_1",
           "name": "Rope",
           "img": "public/Blue/BlueObjects/palma_001.png",
-          "x": 970,
-          "y": 325,
-          "w": 60,
-          "h": 60
+          "x": 165,
+          "y": 468,
+          "w": 68,
+          "h": 44
         },
         {
           "id": "pmi_s1_2",
           "name": "Bag",
           "img": "public/Blue/BlueObjects/palma_002.png",
-          "x": 710,
-          "y": 340,
-          "w": 75,
-          "h": 50
+          "x": 895,
+          "y": 442,
+          "w": 64,
+          "h": 58
         },
         {
           "id": "pmi_s1_3",
           "name": "Fruit",
           "img": "public/Blue/BlueObjects/palma_003.png",
-          "x": 820,
-          "y": 175,
-          "w": 60,
-          "h": 60
+          "x": 118,
+          "y": 282,
+          "w": 52,
+          "h": 40
         },
         {
           "id": "pmi_s1_4",
           "name": "Glass Ornament",
           "img": "public/Blue/BlueObjects/palma_004.png",
-          "x": 115,
-          "y": 250,
-          "w": 75,
-          "h": 50
+          "x": 472,
+          "y": 325,
+          "w": 42,
+          "h": 48
         }
       ]
     },
@@ -259,46 +259,46 @@
           "id": "pmi_s2_0",
           "name": "Map",
           "img": "public/Blue/BlueObjects/palma_005.png",
-          "x": 960,
-          "y": 320,
-          "w": 60,
-          "h": 60
+          "x": 168,
+          "y": 412,
+          "w": 78,
+          "h": 48
         },
         {
           "id": "pmi_s2_1",
           "name": "Tile",
           "img": "public/Blue/BlueObjects/palma_006.png",
-          "x": 770,
-          "y": 335,
-          "w": 50,
-          "h": 50
+          "x": 788,
+          "y": 382,
+          "w": 48,
+          "h": 44
         },
         {
           "id": "pmi_s2_2",
           "name": "Honey",
           "img": "public/Blue/BlueObjects/palma_007.png",
-          "x": 310,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 92,
+          "y": 332,
+          "w": 42,
+          "h": 48
         },
         {
           "id": "pmi_s2_3",
           "name": "Pigment Trio",
           "img": "public/Blue/BlueObjects/palma_008.png",
-          "x": 570,
-          "y": 245,
-          "w": 55,
-          "h": 55
+          "x": 598,
+          "y": 355,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "pmi_s2_4",
           "name": "Jug",
           "img": "public/Blue/BlueObjects/palma_009.png",
-          "x": 100,
-          "y": 280,
-          "w": 70,
-          "h": 70
+          "x": 245,
+          "y": 378,
+          "w": 44,
+          "h": 56
         }
       ]
     },
@@ -309,46 +309,46 @@
           "id": "pmi_s3_0",
           "name": "Sun Hat",
           "img": "public/Blue/BlueObjects/palma_010.png",
-          "x": 985,
-          "y": 175,
-          "w": 60,
-          "h": 60
+          "x": 998,
+          "y": 272,
+          "w": 68,
+          "h": 42
         },
         {
           "id": "pmi_s3_1",
           "name": "Lantern",
           "img": "public/Blue/BlueObjects/palma_011.png",
-          "x": 820,
-          "y": 270,
-          "w": 70,
-          "h": 40
+          "x": 425,
+          "y": 282,
+          "w": 44,
+          "h": 58
         },
         {
           "id": "pmi_s3_2",
           "name": "Figs & Nuts",
           "img": "public/Blue/BlueObjects/palma_012.png",
-          "x": 370,
-          "y": 275,
-          "w": 50,
-          "h": 50
+          "x": 342,
+          "y": 428,
+          "w": 58,
+          "h": 40
         },
         {
           "id": "pmi_s3_3",
           "name": "Notebook",
           "img": "public/Blue/BlueObjects/palma_013.png",
-          "x": 105,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 565,
+          "y": 415,
+          "w": 62,
+          "h": 44
         },
         {
           "id": "pmi_s3_4",
           "name": "Cathedral Stone",
           "img": "public/Blue/BlueObjects/palma_014.png",
-          "x": 540,
-          "y": 85,
-          "w": 65,
-          "h": 65
+          "x": 112,
+          "y": 368,
+          "w": 56,
+          "h": 48
         }
       ]
     },
@@ -359,46 +359,46 @@
           "id": "pmi_s4_0",
           "name": "Plate",
           "img": "public/Blue/BlueObjects/palma_015.png",
-          "x": 410,
-          "y": 185,
-          "w": 55,
-          "h": 55
+          "x": 742,
+          "y": 458,
+          "w": 54,
+          "h": 36
         },
         {
           "id": "pmi_s4_1",
           "name": "Jug",
           "img": "public/Blue/BlueObjects/palma_016.png",
-          "x": 790,
-          "y": 265,
-          "w": 60,
-          "h": 60
+          "x": 1018,
+          "y": 452,
+          "w": 42,
+          "h": 54
         },
         {
           "id": "pmi_s4_2",
           "name": "Scarf",
           "img": "public/Blue/BlueObjects/palma_017.png",
-          "x": 320,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 842,
+          "y": 382,
+          "w": 64,
+          "h": 44
         },
         {
           "id": "pmi_s4_3",
           "name": "La Seu",
           "img": "public/Blue/BlueObjects/palma_018.png",
-          "x": 630,
-          "y": 110,
-          "w": 50,
-          "h": 50
+          "x": 615,
+          "y": 242,
+          "w": 56,
+          "h": 48
         },
         {
           "id": "pmi_s4_4",
           "name": "High Tea",
           "img": "public/Blue/BlueObjects/palma_019.png",
-          "x": 145,
-          "y": 225,
-          "w": 70,
-          "h": 70
+          "x": 118,
+          "y": 438,
+          "w": 72,
+          "h": 58
         }
       ]
     }
@@ -411,46 +411,46 @@
           "id": "ajc_s1_0",
           "name": "Notebook",
           "img": "public/Blue/BlueObjects/ajaccio_000.png",
-          "x": 540,
-          "y": 310,
-          "w": 75,
-          "h": 50
+          "x": 938,
+          "y": 378,
+          "w": 62,
+          "h": 44
         },
         {
           "id": "ajc_s1_1",
           "name": "Olive Oil",
           "img": "public/Blue/BlueObjects/ajaccio_001.png",
-          "x": 310,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 868,
+          "y": 332,
+          "w": 34,
+          "h": 54
         },
         {
           "id": "ajc_s1_2",
           "name": "Rope",
           "img": "public/Blue/BlueObjects/ajaccio_002.png",
-          "x": 770,
-          "y": 285,
-          "w": 75,
-          "h": 50
+          "x": 358,
+          "y": 458,
+          "w": 68,
+          "h": 44
         },
         {
           "id": "ajc_s1_3",
           "name": "Compass",
           "img": "public/Blue/BlueObjects/ajaccio_003.png",
-          "x": 985,
-          "y": 180,
-          "w": 60,
-          "h": 60
+          "x": 112,
+          "y": 315,
+          "w": 44,
+          "h": 40
         },
         {
           "id": "ajc_s1_4",
           "name": "Lavender Basket",
           "img": "public/Blue/BlueObjects/ajaccio_004.png",
-          "x": 120,
-          "y": 300,
-          "w": 75,
-          "h": 50
+          "x": 1055,
+          "y": 448,
+          "w": 62,
+          "h": 52
         }
       ]
     },
@@ -461,46 +461,46 @@
           "id": "ajc_s2_0",
           "name": "Kite",
           "img": "public/Blue/BlueObjects/ajaccio_005.png",
-          "x": 210,
-          "y": 140,
-          "w": 60,
-          "h": 60
+          "x": 1035,
+          "y": 415,
+          "w": 64,
+          "h": 58
         },
         {
           "id": "ajc_s2_1",
           "name": "Tea Cup",
           "img": "public/Blue/BlueObjects/ajaccio_006.png",
-          "x": 740,
-          "y": 325,
-          "w": 50,
-          "h": 50
+          "x": 145,
+          "y": 425,
+          "w": 42,
+          "h": 36
         },
         {
           "id": "ajc_s2_2",
           "name": "Book Stand",
           "img": "public/Blue/BlueObjects/ajaccio_007.png",
-          "x": 965,
-          "y": 235,
-          "w": 65,
-          "h": 65
+          "x": 785,
+          "y": 318,
+          "w": 56,
+          "h": 52
         },
         {
           "id": "ajc_s2_3",
           "name": "Cannon",
           "img": "public/Blue/BlueObjects/ajaccio_008.png",
-          "x": 450,
-          "y": 320,
-          "w": 55,
-          "h": 55
+          "x": 245,
+          "y": 262,
+          "w": 68,
+          "h": 48
         },
         {
           "id": "ajc_s2_4",
           "name": "Vintage Map",
           "img": "public/Blue/BlueObjects/ajaccio_009.png",
-          "x": 920,
-          "y": 335,
-          "w": 70,
-          "h": 70
+          "x": 235,
+          "y": 365,
+          "w": 74,
+          "h": 46
         }
       ]
     },
@@ -511,46 +511,46 @@
           "id": "ajc_s3_0",
           "name": "Statue",
           "img": "public/Blue/BlueObjects/ajaccio_010.png",
-          "x": 230,
-          "y": 75,
-          "w": 60,
-          "h": 60
+          "x": 452,
+          "y": 248,
+          "w": 42,
+          "h": 58
         },
         {
           "id": "ajc_s3_1",
           "name": "Feather & Ink",
           "img": "public/Blue/BlueObjects/ajaccio_011.png",
-          "x": 140,
-          "y": 295,
-          "w": 70,
-          "h": 40
+          "x": 142,
+          "y": 288,
+          "w": 52,
+          "h": 46
         },
         {
           "id": "ajc_s3_2",
           "name": "Tile",
           "img": "public/Blue/BlueObjects/ajaccio_012.png",
-          "x": 850,
-          "y": 195,
-          "w": 50,
-          "h": 50
+          "x": 858,
+          "y": 212,
+          "w": 46,
+          "h": 44
         },
         {
           "id": "ajc_s3_3",
           "name": "Wooden Box",
           "img": "public/Blue/BlueObjects/ajaccio_013.png",
-          "x": 985,
-          "y": 295,
-          "w": 60,
-          "h": 60
+          "x": 965,
+          "y": 348,
+          "w": 58,
+          "h": 46
         },
         {
           "id": "ajc_s3_4",
           "name": "Captain's hat",
           "img": "public/Blue/BlueObjects/ajaccio_014.png",
-          "x": 570,
+          "x": 588,
           "y": 245,
-          "w": 65,
-          "h": 65
+          "w": 64,
+          "h": 42
         }
       ]
     },
@@ -561,46 +561,46 @@
           "id": "ajc_s4_0",
           "name": "Drum",
           "img": "public/Blue/BlueObjects/ajaccio_015.png",
-          "x": 840,
-          "y": 195,
-          "w": 55,
-          "h": 55
+          "x": 342,
+          "y": 318,
+          "w": 54,
+          "h": 52
         },
         {
           "id": "ajc_s4_1",
           "name": "Rosette",
           "img": "public/Blue/BlueObjects/ajaccio_016.png",
-          "x": 680,
-          "y": 325,
-          "w": 60,
-          "h": 60
+          "x": 652,
+          "y": 428,
+          "w": 44,
+          "h": 44
         },
         {
           "id": "ajc_s4_2",
           "name": "Rooster",
           "img": "public/Blue/BlueObjects/ajaccio_017.png",
-          "x": 180,
-          "y": 325,
-          "w": 65,
-          "h": 65
+          "x": 448,
+          "y": 352,
+          "w": 56,
+          "h": 54
         },
         {
           "id": "ajc_s4_3",
           "name": "Spinning Top",
           "img": "public/Blue/BlueObjects/ajaccio_018.png",
-          "x": 460,
-          "y": 255,
-          "w": 50,
-          "h": 50
+          "x": 335,
+          "y": 448,
+          "w": 38,
+          "h": 42
         },
         {
           "id": "ajc_s4_4",
           "name": "Bouquet",
           "img": "public/Blue/BlueObjects/ajaccio_019.png",
-          "x": 290,
-          "y": 185,
-          "w": 70,
-          "h": 70
+          "x": 852,
+          "y": 242,
+          "w": 58,
+          "h": 52
         }
       ]
     }
@@ -613,46 +613,46 @@
           "id": "psa_s1_0",
           "name": "Leaning Tower",
           "img": "public/Blue/BlueObjects/pisa_000.png",
-          "x": 260,
-          "y": 315,
-          "w": 75,
-          "h": 50
+          "x": 422,
+          "y": 392,
+          "w": 42,
+          "h": 56
         },
         {
           "id": "psa_s1_1",
           "name": "Umbrella",
           "img": "public/Blue/BlueObjects/pisa_001.png",
-          "x": 95,
-          "y": 270,
-          "w": 60,
-          "h": 60
+          "x": 925,
+          "y": 365,
+          "w": 66,
+          "h": 54
         },
         {
           "id": "psa_s1_2",
           "name": "Gelato",
           "img": "public/Blue/BlueObjects/pisa_002.png",
-          "x": 810,
-          "y": 320,
-          "w": 75,
-          "h": 50
+          "x": 485,
+          "y": 385,
+          "w": 36,
+          "h": 48
         },
         {
           "id": "psa_s1_3",
           "name": "Camera",
           "img": "public/Blue/BlueObjects/pisa_003.png",
-          "x": 540,
-          "y": 275,
-          "w": 60,
-          "h": 60
+          "x": 985,
+          "y": 412,
+          "w": 52,
+          "h": 40
         },
         {
           "id": "psa_s1_4",
           "name": "Postcards",
           "img": "public/Blue/BlueObjects/pisa_004.png",
-          "x": 985,
-          "y": 285,
-          "w": 75,
-          "h": 50
+          "x": 1035,
+          "y": 378,
+          "w": 62,
+          "h": 42
         }
       ]
     },
@@ -663,46 +663,46 @@
           "id": "psa_s2_0",
           "name": "Jug",
           "img": "public/Blue/BlueObjects/pisa_005.png",
-          "x": 410,
-          "y": 325,
-          "w": 60,
-          "h": 60
+          "x": 918,
+          "y": 388,
+          "w": 44,
+          "h": 54
         },
         {
           "id": "psa_s2_1",
           "name": "Basket",
           "img": "public/Blue/BlueObjects/pisa_006.png",
-          "x": 790,
-          "y": 315,
-          "w": 50,
-          "h": 50
+          "x": 388,
+          "y": 442,
+          "w": 58,
+          "h": 48
         },
         {
           "id": "psa_s2_2",
           "name": "Column",
           "img": "public/Blue/BlueObjects/pisa_007.png",
-          "x": 975,
-          "y": 320,
-          "w": 65,
-          "h": 65
+          "x": 852,
+          "y": 352,
+          "w": 48,
+          "h": 62
         },
         {
           "id": "psa_s2_3",
           "name": "Stained Glass",
           "img": "public/Blue/BlueObjects/pisa_008.png",
-          "x": 610,
-          "y": 185,
-          "w": 55,
-          "h": 55
+          "x": 272,
+          "y": 148,
+          "w": 52,
+          "h": 58
         },
         {
           "id": "psa_s2_4",
           "name": "Blueprints",
           "img": "public/Blue/BlueObjects/pisa_009.png",
-          "x": 120,
-          "y": 265,
-          "w": 70,
-          "h": 70
+          "x": 135,
+          "y": 318,
+          "w": 74,
+          "h": 48
         }
       ]
     },
@@ -713,46 +713,46 @@
           "id": "psa_s3_0",
           "name": "Memento Coin",
           "img": "public/Blue/BlueObjects/pisa_010.png",
-          "x": 220,
-          "y": 315,
-          "w": 60,
-          "h": 60
+          "x": 452,
+          "y": 428,
+          "w": 36,
+          "h": 36
         },
         {
           "id": "psa_s3_1",
           "name": "Postcard",
           "img": "public/Blue/BlueObjects/pisa_011.png",
-          "x": 930,
-          "y": 335,
-          "w": 70,
+          "x": 512,
+          "y": 472,
+          "w": 62,
           "h": 40
         },
         {
           "id": "psa_s3_2",
           "name": "Leather Purse",
           "img": "public/Blue/BlueObjects/pisa_012.png",
-          "x": 440,
-          "y": 285,
-          "w": 50,
-          "h": 50
+          "x": 225,
+          "y": 438,
+          "w": 58,
+          "h": 48
         },
         {
           "id": "psa_s3_3",
           "name": "Pisa Ornament",
           "img": "public/Blue/BlueObjects/pisa_013.png",
-          "x": 740,
-          "y": 260,
-          "w": 60,
-          "h": 60
+          "x": 635,
+          "y": 432,
+          "w": 42,
+          "h": 52
         },
         {
           "id": "psa_s3_4",
           "name": "Telescopes",
           "img": "public/Blue/BlueObjects/pisa_014.png",
-          "x": 580,
-          "y": 175,
-          "w": 65,
-          "h": 65
+          "x": 858,
+          "y": 248,
+          "w": 62,
+          "h": 46
         }
       ]
     },
@@ -763,46 +763,46 @@
           "id": "psa_s4_0",
           "name": "Invitation",
           "img": "public/Blue/BlueObjects/pisa_015.png",
-          "x": 690,
-          "y": 330,
-          "w": 55,
-          "h": 55
+          "x": 432,
+          "y": 422,
+          "w": 56,
+          "h": 38
         },
         {
           "id": "psa_s4_1",
           "name": "Canapé",
           "img": "public/Blue/BlueObjects/pisa_016.png",
-          "x": 510,
-          "y": 265,
-          "w": 60,
-          "h": 60
+          "x": 588,
+          "y": 385,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "psa_s4_2",
           "name": "Hair Pins",
           "img": "public/Blue/BlueObjects/pisa_017.png",
-          "x": 210,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 495,
+          "y": 438,
+          "w": 46,
+          "h": 36
         },
         {
           "id": "psa_s4_3",
           "name": "Cushion",
           "img": "public/Blue/BlueObjects/pisa_018.png",
-          "x": 965,
-          "y": 210,
-          "w": 50,
+          "x": 288,
+          "y": 358,
+          "w": 58,
           "h": 50
         },
         {
           "id": "psa_s4_4",
           "name": "Carafe",
           "img": "public/Blue/BlueObjects/pisa_019.png",
-          "x": 830,
-          "y": 240,
-          "w": 70,
-          "h": 70
+          "x": 542,
+          "y": 352,
+          "w": 42,
+          "h": 56
         }
       ]
     }
@@ -815,46 +815,46 @@
           "id": "rom_s1_0",
           "name": "Walking Stick",
           "img": "public/Blue/BlueObjects/rome_000.png",
-          "x": 680,
-          "y": 265,
-          "w": 75,
-          "h": 50
+          "x": 688,
+          "y": 352,
+          "w": 44,
+          "h": 92
         },
         {
           "id": "rom_s1_1",
           "name": "Brooch",
           "img": "public/Blue/BlueObjects/rome_001.png",
-          "x": 410,
-          "y": 255,
-          "w": 60,
-          "h": 60
+          "x": 448,
+          "y": 365,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "rom_s1_2",
           "name": "Purse",
           "img": "public/Blue/BlueObjects/rome_002.png",
-          "x": 530,
-          "y": 325,
-          "w": 75,
-          "h": 50
+          "x": 285,
+          "y": 442,
+          "w": 58,
+          "h": 48
         },
         {
           "id": "rom_s1_3",
           "name": "Brochure",
           "img": "public/Blue/BlueObjects/rome_003.png",
-          "x": 880,
-          "y": 215,
-          "w": 60,
-          "h": 60
+          "x": 582,
+          "y": 378,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "rom_s1_4",
           "name": "Scarf",
           "img": "public/Blue/BlueObjects/rome_004.png",
-          "x": 180,
-          "y": 335,
-          "w": 75,
-          "h": 50
+          "x": 145,
+          "y": 438,
+          "w": 68,
+          "h": 46
         }
       ]
     },
@@ -865,46 +865,46 @@
           "id": "rom_s2_0",
           "name": "Trumpet",
           "img": "public/Blue/BlueObjects/rome_005.png",
-          "x": 490,
-          "y": 165,
-          "w": 60,
-          "h": 60
+          "x": 635,
+          "y": 372,
+          "w": 64,
+          "h": 42
         },
         {
           "id": "rom_s2_1",
           "name": "Spectator Token",
           "img": "public/Blue/BlueObjects/rome_006.png",
-          "x": 540,
-          "y": 305,
-          "w": 50,
-          "h": 50
+          "x": 852,
+          "y": 442,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "rom_s2_2",
           "name": "Helmet",
           "img": "public/Blue/BlueObjects/rome_007.png",
-          "x": 270,
-          "y": 235,
-          "w": 65,
-          "h": 65
+          "x": 422,
+          "y": 348,
+          "w": 54,
+          "h": 52
         },
         {
           "id": "rom_s2_3",
           "name": "Wreath",
           "img": "public/Blue/BlueObjects/rome_008.png",
-          "x": 930,
-          "y": 205,
-          "w": 55,
-          "h": 55
+          "x": 928,
+          "y": 452,
+          "w": 56,
+          "h": 48
         },
         {
           "id": "rom_s2_4",
           "name": "Flag",
           "img": "public/Blue/BlueObjects/rome_009.png",
-          "x": 740,
-          "y": 65,
-          "w": 70,
-          "h": 70
+          "x": 195,
+          "y": 215,
+          "w": 58,
+          "h": 64
         }
       ]
     },
@@ -915,46 +915,46 @@
           "id": "rom_s3_0",
           "name": "Brass Jug",
           "img": "public/Blue/BlueObjects/rome_010.png",
-          "x": 450,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 842,
+          "y": 388,
+          "w": 46,
+          "h": 56
         },
         {
           "id": "rom_s3_1",
           "name": "Plaque",
           "img": "public/Blue/BlueObjects/rome_011.png",
-          "x": 650,
-          "y": 335,
-          "w": 70,
-          "h": 40
+          "x": 422,
+          "y": 438,
+          "w": 62,
+          "h": 44
         },
         {
           "id": "rom_s3_2",
           "name": "Key",
           "img": "public/Blue/BlueObjects/rome_012.png",
-          "x": 890,
-          "y": 325,
-          "w": 50,
-          "h": 50
+          "x": 745,
+          "y": 438,
+          "w": 46,
+          "h": 34
         },
         {
           "id": "rom_s3_3",
           "name": "Book",
           "img": "public/Blue/BlueObjects/rome_013.png",
-          "x": 95,
-          "y": 265,
-          "w": 60,
-          "h": 60
+          "x": 385,
+          "y": 318,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "rom_s3_4",
           "name": "Shield",
           "img": "public/Blue/BlueObjects/rome_014.png",
-          "x": 230,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 1025,
+          "y": 382,
+          "w": 64,
+          "h": 64
         }
       ]
     },
@@ -965,50 +965,51 @@
           "id": "rom_s4_0",
           "name": "Robe",
           "img": "public/Blue/BlueObjects/rome_015.png",
-          "x": 120,
-          "y": 295,
-          "w": 55,
-          "h": 55
+          "x": 935,
+          "y": 278,
+          "w": 58,
+          "h": 68
         },
         {
           "id": "rom_s4_1",
           "name": "Perfumes",
           "img": "public/Blue/BlueObjects/rome_016.png",
-          "x": 965,
-          "y": 330,
-          "w": 60,
-          "h": 60
+          "x": 128,
+          "y": 325,
+          "w": 52,
+          "h": 46
         },
         {
           "id": "rom_s4_2",
           "name": "Towel Trio",
           "img": "public/Blue/BlueObjects/rome_017.png",
-          "x": 540,
-          "y": 310,
-          "w": 65,
-          "h": 65
+          "x": 468,
+          "y": 282,
+          "w": 58,
+          "h": 44
         },
         {
           "id": "rom_s4_3",
           "name": "Bath Salts",
           "img": "public/Blue/BlueObjects/rome_018.png",
-          "x": 790,
-          "y": 325,
-          "w": 50,
-          "h": 50
+          "x": 815,
+          "y": 335,
+          "w": 46,
+          "h": 46
         },
         {
           "id": "rom_s4_4",
           "name": "Tray",
           "img": "public/Blue/BlueObjects/rome_019.png",
-          "x": 350,
-          "y": 255,
-          "w": 70,
-          "h": 70
+          "x": 595,
+          "y": 412,
+          "w": 66,
+          "h": 42
         }
       ]
     }
   ],
+
   "naples": [
     {
       "bg": "public/Blue/BlueBackgrounds/a_naples.png",
@@ -1017,46 +1018,46 @@
           "id": "nap_s1_0",
           "name": "Statue",
           "img": "public/Blue/BlueObjects/naples_000.png",
-          "x": 960,
-          "y": 295,
-          "w": 75,
-          "h": 50
+          "x": 968,
+          "y": 292,
+          "w": 46,
+          "h": 58
         },
         {
           "id": "nap_s1_1",
           "name": "Terracotta Jug",
           "img": "public/Blue/BlueObjects/naples_001.png",
-          "x": 460,
-          "y": 300,
-          "w": 60,
-          "h": 60
+          "x": 168,
+          "y": 412,
+          "w": 44,
+          "h": 56
         },
         {
           "id": "nap_s1_2",
           "name": "Brass Pot",
           "img": "public/Blue/BlueObjects/naples_002.png",
-          "x": 260,
-          "y": 320,
-          "w": 75,
-          "h": 50
+          "x": 86,
+          "y": 325,
+          "w": 48,
+          "h": 44
         },
         {
           "id": "nap_s1_3",
           "name": "Wooden Scoop",
           "img": "public/Blue/BlueObjects/naples_003.png",
-          "x": 95,
-          "y": 330,
-          "w": 60,
-          "h": 60
+          "x": 195,
+          "y": 362,
+          "w": 52,
+          "h": 34
         },
         {
           "id": "nap_s1_4",
           "name": "Fruit Tile",
           "img": "public/Blue/BlueObjects/naples_004.png",
-          "x": 860,
-          "y": 145,
-          "w": 75,
-          "h": 50
+          "x": 852,
+          "y": 225,
+          "w": 48,
+          "h": 46
         }
       ]
     },
@@ -1067,46 +1068,46 @@
           "id": "nap_s2_0",
           "name": "Fish Bowl",
           "img": "public/Blue/BlueObjects/naples_005.png",
-          "x": 220,
-          "y": 255,
-          "w": 60,
-          "h": 60
+          "x": 872,
+          "y": 288,
+          "w": 52,
+          "h": 48
         },
         {
           "id": "nap_s2_1",
           "name": "Pizza",
           "img": "public/Blue/BlueObjects/naples_006.png",
-          "x": 540,
-          "y": 285,
-          "w": 50,
-          "h": 50
+          "x": 385,
+          "y": 355,
+          "w": 64,
+          "h": 42
         },
         {
           "id": "nap_s2_2",
           "name": "Candle Lamp",
           "img": "public/Blue/BlueObjects/naples_007.png",
-          "x": 360,
-          "y": 335,
-          "w": 65,
-          "h": 65
+          "x": 925,
+          "y": 248,
+          "w": 42,
+          "h": 56
         },
         {
           "id": "nap_s2_3",
           "name": "Jewellery Box",
           "img": "public/Blue/BlueObjects/naples_008.png",
-          "x": 95,
-          "y": 320,
-          "w": 55,
-          "h": 55
+          "x": 288,
+          "y": 428,
+          "w": 54,
+          "h": 42
         },
         {
           "id": "nap_s2_4",
           "name": "Charcoal Bread",
           "img": "public/Blue/BlueObjects/naples_009.png",
-          "x": 910,
-          "y": 305,
-          "w": 70,
-          "h": 70
+          "x": 655,
+          "y": 378,
+          "w": 62,
+          "h": 40
         }
       ]
     },
@@ -1117,46 +1118,46 @@
           "id": "nap_s3_0",
           "name": "Velvet Cushion",
           "img": "public/Blue/BlueObjects/naples_010.png",
-          "x": 985,
-          "y": 230,
-          "w": 60,
-          "h": 60
+          "x": 1035,
+          "y": 318,
+          "w": 58,
+          "h": 48
         },
         {
           "id": "nap_s3_1",
           "name": "Cameo",
           "img": "public/Blue/BlueObjects/naples_011.png",
-          "x": 115,
-          "y": 255,
-          "w": 70,
-          "h": 40
+          "x": 455,
+          "y": 438,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "nap_s3_2",
           "name": "Book",
           "img": "public/Blue/BlueObjects/naples_012.png",
-          "x": 340,
-          "y": 270,
-          "w": 50,
-          "h": 50
+          "x": 215,
+          "y": 432,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "nap_s3_3",
           "name": "Key",
           "img": "public/Blue/BlueObjects/naples_013.png",
-          "x": 740,
-          "y": 265,
-          "w": 60,
-          "h": 60
+          "x": 688,
+          "y": 442,
+          "w": 46,
+          "h": 32
         },
         {
           "id": "nap_s3_4",
           "name": "Lamp",
           "img": "public/Blue/BlueObjects/naples_014.png",
-          "x": 930,
-          "y": 325,
-          "w": 65,
-          "h": 65
+          "x": 925,
+          "y": 372,
+          "w": 46,
+          "h": 58
         }
       ]
     },
@@ -1167,46 +1168,46 @@
           "id": "nap_s4_0",
           "name": "Luggage Tag",
           "img": "public/Blue/BlueObjects/naples_015.png",
-          "x": 965,
-          "y": 285,
-          "w": 55,
-          "h": 55
+          "x": 265,
+          "y": 352,
+          "w": 44,
+          "h": 38
         },
         {
           "id": "nap_s4_1",
           "name": "Chocolates",
           "img": "public/Blue/BlueObjects/naples_016.png",
-          "x": 740,
-          "y": 245,
-          "w": 60,
-          "h": 60
+          "x": 148,
+          "y": 398,
+          "w": 52,
+          "h": 38
         },
         {
           "id": "nap_s4_2",
           "name": "Lifesaver",
           "img": "public/Blue/BlueObjects/naples_017.png",
-          "x": 210,
-          "y": 225,
-          "w": 65,
-          "h": 65
+          "x": 182,
+          "y": 175,
+          "w": 56,
+          "h": 56
         },
         {
           "id": "nap_s4_3",
           "name": "Lollies",
           "img": "public/Blue/BlueObjects/naples_018.png",
-          "x": 380,
-          "y": 335,
-          "w": 50,
-          "h": 50
+          "x": 92,
+          "y": 448,
+          "w": 48,
+          "h": 38
         },
         {
           "id": "nap_s4_4",
           "name": "Astoria Brochure",
           "img": "public/Blue/BlueObjects/naples_019.png",
-          "x": 850,
-          "y": 330,
-          "w": 70,
-          "h": 70
+          "x": 238,
+          "y": 425,
+          "w": 56,
+          "h": 42
         }
       ]
     }
@@ -1219,46 +1220,46 @@
           "id": "fin_s1_0",
           "name": "Loyalty Button",
           "img": "public/Blue/BlueObjects/fincantieri_000.png",
-          "x": 970,
-          "y": 295,
-          "w": 75,
-          "h": 50
+          "x": 642,
+          "y": 292,
+          "w": 36,
+          "h": 36
         },
         {
           "id": "fin_s1_1",
           "name": "Handbag",
           "img": "public/Blue/BlueObjects/fincantieri_001.png",
-          "x": 790,
-          "y": 330,
-          "w": 60,
-          "h": 60
+          "x": 262,
+          "y": 448,
+          "w": 62,
+          "h": 52
         },
         {
           "id": "fin_s1_2",
           "name": "Invitation",
           "img": "public/Blue/BlueObjects/fincantieri_002.png",
-          "x": 540,
-          "y": 315,
-          "w": 75,
-          "h": 50
+          "x": 458,
+          "y": 398,
+          "w": 54,
+          "h": 38
         },
         {
           "id": "fin_s1_3",
           "name": "Watch",
           "img": "public/Blue/BlueObjects/fincantieri_003.png",
-          "x": 850,
-          "y": 225,
-          "w": 60,
-          "h": 60
+          "x": 855,
+          "y": 388,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "fin_s1_4",
           "name": "Trivia Board",
           "img": "public/Blue/BlueObjects/fincantieri_004.png",
-          "x": 280,
-          "y": 265,
-          "w": 75,
-          "h": 50
+          "x": 122,
+          "y": 318,
+          "w": 68,
+          "h": 48
         }
       ]
     },
@@ -1269,46 +1270,46 @@
           "id": "fin_s2_0",
           "name": "Ship Model",
           "img": "public/Blue/BlueObjects/fincantieri_005.png",
-          "x": 380,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 385,
+          "y": 412,
+          "w": 66,
+          "h": 48
         },
         {
           "id": "fin_s2_1",
           "name": "Pulley",
           "img": "public/Blue/BlueObjects/fincantieri_006.png",
-          "x": 270,
-          "y": 95,
-          "w": 50,
-          "h": 50
+          "x": 272,
+          "y": 148,
+          "w": 46,
+          "h": 54
         },
         {
           "id": "fin_s2_2",
           "name": "Ruler",
           "img": "public/Blue/BlueObjects/fincantieri_007.png",
-          "x": 630,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 225,
+          "y": 378,
+          "w": 68,
+          "h": 28
         },
         {
           "id": "fin_s2_3",
           "name": "Scroll",
           "img": "public/Blue/BlueObjects/fincantieri_008.png",
-          "x": 930,
-          "y": 325,
-          "w": 55,
-          "h": 55
+          "x": 115,
+          "y": 428,
+          "w": 62,
+          "h": 38
         },
         {
           "id": "fin_s2_4",
           "name": "Nails",
           "img": "public/Blue/BlueObjects/fincantieri_009.png",
-          "x": 790,
-          "y": 155,
-          "w": 70,
-          "h": 70
+          "x": 918,
+          "y": 378,
+          "w": 46,
+          "h": 38
         }
       ]
     },
@@ -1319,46 +1320,46 @@
           "id": "fin_s3_0",
           "name": "Ship Model",
           "img": "public/Blue/BlueObjects/fincantieri_010.png",
-          "x": 240,
-          "y": 260,
-          "w": 60,
-          "h": 60
+          "x": 215,
+          "y": 362,
+          "w": 68,
+          "h": 48
         },
         {
           "id": "fin_s3_1",
           "name": "Compass Set",
           "img": "public/Blue/BlueObjects/fincantieri_011.png",
-          "x": 120,
-          "y": 335,
-          "w": 70,
-          "h": 40
+          "x": 635,
+          "y": 388,
+          "w": 62,
+          "h": 42
         },
         {
           "id": "fin_s3_2",
           "name": "Book",
           "img": "public/Blue/BlueObjects/fincantieri_012.png",
-          "x": 560,
-          "y": 335,
-          "w": 50,
-          "h": 50
+          "x": 368,
+          "y": 418,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "fin_s3_3",
           "name": "Tea Cup",
           "img": "public/Blue/BlueObjects/fincantieri_013.png",
-          "x": 850,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 795,
+          "y": 368,
+          "w": 42,
+          "h": 36
         },
         {
           "id": "fin_s3_4",
           "name": "Transfer Files",
           "img": "public/Blue/BlueObjects/fincantieri_014.png",
-          "x": 380,
-          "y": 335,
-          "w": 65,
-          "h": 65
+          "x": 115,
+          "y": 425,
+          "w": 68,
+          "h": 46
         }
       ]
     },
@@ -1369,50 +1370,51 @@
           "id": "fin_s4_0",
           "name": "Stamp",
           "img": "public/Blue/BlueObjects/fincantieri_015.png",
-          "x": 985,
-          "y": 315,
-          "w": 40,
-          "h": 40
+          "x": 858,
+          "y": 332,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "fin_s4_1",
           "name": "Globe",
           "img": "public/Blue/BlueObjects/fincantieri_016.png",
-          "x": 965,
-          "y": 140,
-          "w": 60,
-          "h": 60
+          "x": 995,
+          "y": 318,
+          "w": 52,
+          "h": 58
         },
         {
           "id": "fin_s4_2",
           "name": "Epaulette",
           "img": "public/Blue/BlueObjects/fincantieri_017.png",
-          "x": 650,
-          "y": 245,
-          "w": 40,
-          "h": 40
+          "x": 625,
+          "y": 312,
+          "w": 46,
+          "h": 36
         },
         {
           "id": "fin_s4_3",
           "name": "Ship Model",
           "img": "public/Blue/BlueObjects/fincantieri_018.png",
-          "x": 450,
-          "y": 305,
-          "w": 50,
-          "h": 50
+          "x": 512,
+          "y": 292,
+          "w": 64,
+          "h": 44
         },
         {
           "id": "fin_s4_4",
           "name": "Nav iPad",
           "img": "public/Blue/BlueObjects/fincantieri_019.png",
-          "x": 830,
-          "y": 315,
-          "w": 70,
-          "h": 70
+          "x": 595,
+          "y": 418,
+          "w": 64,
+          "h": 46
         }
       ]
     }
   ],
+
   "venice": [
     {
       "bg": "public/Blue/BlueBackgrounds/a_venice.png",
@@ -1421,46 +1423,46 @@
           "id": "ven_s1_0",
           "name": "Handkerchief",
           "img": "public/Blue/BlueObjects/venice_000.png",
-          "x": 820,
-          "y": 335,
-          "w": 75,
-          "h": 50
+          "x": 685,
+          "y": 418,
+          "w": 52,
+          "h": 40
         },
         {
           "id": "ven_s1_1",
           "name": "Tile",
           "img": "public/Blue/BlueObjects/venice_001.png",
-          "x": 240,
-          "y": 235,
-          "w": 60,
-          "h": 60
+          "x": 192,
+          "y": 265,
+          "w": 46,
+          "h": 44
         },
         {
           "id": "ven_s1_2",
           "name": "Gondola",
           "img": "public/Blue/BlueObjects/venice_002.png",
-          "x": 760,
-          "y": 225,
-          "w": 75,
-          "h": 50
+          "x": 772,
+          "y": 288,
+          "w": 66,
+          "h": 38
         },
         {
           "id": "ven_s1_3",
           "name": "Purse",
           "img": "public/Blue/BlueObjects/venice_003.png",
-          "x": 540,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 368,
+          "y": 405,
+          "w": 56,
+          "h": 50
         },
         {
           "id": "ven_s1_4",
           "name": "Statue",
           "img": "public/Blue/BlueObjects/venice_004.png",
-          "x": 380,
-          "y": 265,
-          "w": 75,
-          "h": 50
+          "x": 965,
+          "y": 225,
+          "w": 46,
+          "h": 58
         }
       ]
     },
@@ -1471,46 +1473,46 @@
           "id": "ven_s2_0",
           "name": "Bracelet",
           "img": "public/Blue/BlueObjects/venice_005.png",
-          "x": 630,
-          "y": 295,
-          "w": 60,
-          "h": 60
+          "x": 698,
+          "y": 452,
+          "w": 42,
+          "h": 34
         },
         {
           "id": "ven_s2_1",
           "name": "Bottle",
           "img": "public/Blue/BlueObjects/venice_006.png",
-          "x": 370,
-          "y": 335,
-          "w": 50,
-          "h": 50
+          "x": 858,
+          "y": 422,
+          "w": 36,
+          "h": 54
         },
         {
           "id": "ven_s2_2",
           "name": "Marbles",
           "img": "public/Blue/BlueObjects/venice_007.png",
-          "x": 510,
-          "y": 325,
-          "w": 65,
-          "h": 65
+          "x": 635,
+          "y": 472,
+          "w": 48,
+          "h": 36
         },
         {
           "id": "ven_s2_3",
           "name": "Glass Ornament",
           "img": "public/Blue/BlueObjects/venice_008.png",
-          "x": 790,
-          "y": 320,
-          "w": 55,
-          "h": 55
+          "x": 582,
+          "y": 335,
+          "w": 46,
+          "h": 52
         },
         {
           "id": "ven_s2_4",
           "name": "Glass Fish",
           "img": "public/Blue/BlueObjects/venice_009.png",
-          "x": 140,
-          "y": 330,
-          "w": 70,
-          "h": 70
+          "x": 925,
+          "y": 458,
+          "w": 56,
+          "h": 40
         }
       ]
     },
@@ -1521,46 +1523,46 @@
           "id": "ven_s3_0",
           "name": "Perfume Bottle",
           "img": "public/Blue/BlueObjects/venice_010.png",
-          "x": 880,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 918,
+          "y": 318,
+          "w": 38,
+          "h": 52
         },
         {
           "id": "ven_s3_1",
           "name": "Design Book",
           "img": "public/Blue/BlueObjects/venice_011.png",
-          "x": 240,
-          "y": 140,
-          "w": 70,
-          "h": 40
+          "x": 745,
+          "y": 442,
+          "w": 62,
+          "h": 42
         },
         {
           "id": "ven_s3_2",
           "name": "Goblet",
           "img": "public/Blue/BlueObjects/venice_012.png",
-          "x": 580,
-          "y": 255,
-          "w": 50,
-          "h": 50
+          "x": 452,
+          "y": 298,
+          "w": 36,
+          "h": 48
         },
         {
           "id": "ven_s3_3",
           "name": "Colours",
           "img": "public/Blue/BlueObjects/venice_013.png",
-          "x": 95,
-          "y": 245,
-          "w": 60,
-          "h": 60
+          "x": 148,
+          "y": 398,
+          "w": 54,
+          "h": 40
         },
         {
           "id": "ven_s3_4",
           "name": "Apron",
           "img": "public/Blue/BlueObjects/venice_014.png",
-          "x": 210,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 388,
+          "y": 365,
+          "w": 56,
+          "h": 64
         }
       ]
     },
@@ -1571,46 +1573,46 @@
           "id": "ven_s4_0",
           "name": "Gloves",
           "img": "public/Blue/BlueObjects/venice_015.png",
-          "x": 110,
-          "y": 330,
-          "w": 55,
-          "h": 55
+          "x": 512,
+          "y": 452,
+          "w": 56,
+          "h": 40
         },
         {
           "id": "ven_s4_1",
           "name": "Pass Card",
           "img": "public/Blue/BlueObjects/venice_016.png",
-          "x": 950,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 125,
+          "y": 388,
+          "w": 52,
+          "h": 36
         },
         {
           "id": "ven_s4_2",
           "name": "Candelabra",
           "img": "public/Blue/BlueObjects/venice_017.png",
-          "x": 820,
-          "y": 225,
-          "w": 65,
-          "h": 65
+          "x": 542,
+          "y": 288,
+          "w": 48,
+          "h": 58
         },
         {
           "id": "ven_s4_3",
           "name": "Glass Swan",
           "img": "public/Blue/BlueObjects/venice_018.png",
-          "x": 660,
-          "y": 265,
-          "w": 50,
-          "h": 50
+          "x": 352,
+          "y": 355,
+          "w": 46,
+          "h": 48
         },
         {
           "id": "ven_s4_4",
           "name": "Masquerade",
           "img": "public/Blue/BlueObjects/venice_019.png",
-          "x": 390,
-          "y": 185,
-          "w": 70,
-          "h": 70
+          "x": 995,
+          "y": 435,
+          "w": 62,
+          "h": 44
         }
       ]
     }
@@ -1623,46 +1625,46 @@
           "id": "oly_s1_0",
           "name": "Camera",
           "img": "public/Blue/BlueObjects/olympia_000.png",
-          "x": 210,
-          "y": 215,
-          "w": 75,
-          "h": 50
+          "x": 655,
+          "y": 448,
+          "w": 52,
+          "h": 40
         },
         {
           "id": "oly_s1_1",
           "name": "Esky",
           "img": "public/Blue/BlueObjects/olympia_001.png",
-          "x": 820,
-          "y": 325,
-          "w": 60,
-          "h": 60
+          "x": 788,
+          "y": 425,
+          "w": 68,
+          "h": 54
         },
         {
           "id": "oly_s1_2",
           "name": "Cherry Drink",
           "img": "public/Blue/BlueObjects/olympia_002.png",
-          "x": 840,
-          "y": 205,
-          "w": 75,
+          "x": 865,
+          "y": 445,
+          "w": 36,
           "h": 50
         },
         {
           "id": "oly_s1_3",
           "name": "Guide Book",
           "img": "public/Blue/BlueObjects/olympia_003.png",
-          "x": 380,
-          "y": 295,
-          "w": 60,
-          "h": 60
+          "x": 128,
+          "y": 438,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "oly_s1_4",
           "name": "Sun Hat",
           "img": "public/Blue/BlueObjects/olympia_004.png",
-          "x": 580,
-          "y": 195,
-          "w": 75,
-          "h": 50
+          "x": 545,
+          "y": 452,
+          "w": 64,
+          "h": 40
         }
       ]
     },
@@ -1673,46 +1675,46 @@
           "id": "oly_s2_0",
           "name": "Backpack",
           "img": "public/Blue/BlueObjects/olympia_005.png",
-          "x": 690,
-          "y": 295,
-          "w": 60,
-          "h": 60
+          "x": 318,
+          "y": 392,
+          "w": 58,
+          "h": 64
         },
         {
           "id": "oly_s2_1",
           "name": "Glass Case",
           "img": "public/Blue/BlueObjects/olympia_006.png",
-          "x": 490,
-          "y": 325,
-          "w": 50,
-          "h": 50
+          "x": 588,
+          "y": 428,
+          "w": 56,
+          "h": 48
         },
         {
           "id": "oly_s2_2",
           "name": "Urn",
           "img": "public/Blue/BlueObjects/olympia_007.png",
-          "x": 120,
-          "y": 205,
-          "w": 65,
-          "h": 65
+          "x": 145,
+          "y": 292,
+          "w": 48,
+          "h": 62
         },
         {
           "id": "oly_s2_3",
           "name": "Olympic Wreath",
           "img": "public/Blue/BlueObjects/olympia_008.png",
-          "x": 850,
-          "y": 110,
-          "w": 55,
-          "h": 55
+          "x": 925,
+          "y": 388,
+          "w": 54,
+          "h": 50
         },
         {
           "id": "oly_s2_4",
           "name": "Plaque",
           "img": "public/Blue/BlueObjects/olympia_009.png",
-          "x": 290,
-          "y": 285,
-          "w": 70,
-          "h": 70
+          "x": 452,
+          "y": 435,
+          "w": 62,
+          "h": 44
         }
       ]
     },
@@ -1723,46 +1725,46 @@
           "id": "oly_s3_0",
           "name": "Evidence Folder",
           "img": "public/Blue/BlueObjects/olympia_010.png",
-          "x": 450,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 452,
+          "y": 382,
+          "w": 64,
+          "h": 44
         },
         {
           "id": "oly_s3_1",
           "name": "Police File",
           "img": "public/Blue/BlueObjects/olympia_011.png",
-          "x": 950,
-          "y": 325,
-          "w": 70,
-          "h": 40
+          "x": 585,
+          "y": 412,
+          "w": 62,
+          "h": 42
         },
         {
           "id": "oly_s3_2",
           "name": "Evidence Case",
           "img": "public/Blue/BlueObjects/olympia_012.png",
-          "x": 650,
-          "y": 330,
-          "w": 50,
-          "h": 50
+          "x": 115,
+          "y": 412,
+          "w": 64,
+          "h": 54
         },
         {
           "id": "oly_s3_3",
           "name": "File",
           "img": "public/Blue/BlueObjects/olympia_013.png",
-          "x": 850,
-          "y": 215,
-          "w": 60,
-          "h": 60
+          "x": 695,
+          "y": 395,
+          "w": 58,
+          "h": 40
         },
         {
           "id": "oly_s3_4",
           "name": "Stamp",
           "img": "public/Blue/BlueObjects/olympia_014.png",
-          "x": 210,
-          "y": 285,
-          "w": 65,
-          "h": 65
+          "x": 542,
+          "y": 368,
+          "w": 36,
+          "h": 38
         }
       ]
     },
@@ -1773,46 +1775,46 @@
           "id": "oly_s4_0",
           "name": "Souvenir Medal",
           "img": "public/Blue/BlueObjects/olympia_015.png",
-          "x": 790,
-          "y": 320,
-          "w": 55,
-          "h": 55
+          "x": 625,
+          "y": 448,
+          "w": 40,
+          "h": 42
         },
         {
           "id": "oly_s4_1",
           "name": "Award",
           "img": "public/Blue/BlueObjects/olympia_016.png",
-          "x": 890,
-          "y": 110,
-          "w": 60,
-          "h": 60
+          "x": 1025,
+          "y": 292,
+          "w": 44,
+          "h": 54
         },
         {
           "id": "oly_s4_2",
           "name": "Flag",
           "img": "public/Blue/BlueObjects/olympia_017.png",
-          "x": 460,
-          "y": 170,
-          "w": 65,
-          "h": 65
+          "x": 385,
+          "y": 175,
+          "w": 56,
+          "h": 58
         },
         {
           "id": "oly_s4_3",
           "name": "Drink Shaker",
           "img": "public/Blue/BlueObjects/olympia_018.png",
-          "x": 95,
-          "y": 215,
-          "w": 50,
-          "h": 50
+          "x": 148,
+          "y": 332,
+          "w": 36,
+          "h": 54
         },
         {
           "id": "oly_s4_4",
           "name": "Olive Branch",
           "img": "public/Blue/BlueObjects/olympia_019.png",
-          "x": 190,
-          "y": 325,
-          "w": 70,
-          "h": 70
+          "x": 745,
+          "y": 468,
+          "w": 62,
+          "h": 38
         }
       ]
     }
@@ -1825,45 +1827,45 @@
           "id": "myk_s1_0",
           "name": "Olive Bowl",
           "img": "public/Blue/BlueObjects/mykonos_000.png",
-          "x": 380,
-          "y": 325,
-          "w": 75,
-          "h": 50
+          "x": 852,
+          "y": 395,
+          "w": 52,
+          "h": 38
         },
         {
           "id": "myk_s1_1",
           "name": "Honey Jar",
           "img": "public/Blue/BlueObjects/mykonos_001.png",
-          "x": 210,
-          "y": 330,
-          "w": 60,
-          "h": 60
+          "x": 525,
+          "y": 412,
+          "w": 40,
+          "h": 48
         },
         {
           "id": "myk_s1_2",
           "name": "Necklace",
           "img": "public/Blue/BlueObjects/mykonos_002.png",
-          "x": 760,
-          "y": 275,
-          "w": 75,
-          "h": 50
+          "x": 288,
+          "y": 438,
+          "w": 48,
+          "h": 38
         },
         {
           "id": "myk_s1_3",
           "name": "Wind Mill",
           "img": "public/Blue/BlueObjects/mykonos_003.png",
-          "x": 120,
-          "y": 215,
-          "w": 60,
-          "h": 60
+          "x": 785,
+          "y": 338,
+          "w": 44,
+          "h": 56
         },
         {
           "id": "myk_s1_4",
           "name": "Basket",
           "img": "public/Blue/BlueObjects/mykonos_004.png",
-          "x": 630,
-          "y": 335,
-          "w": 75,
+          "x": 585,
+          "y": 442,
+          "w": 58,
           "h": 50
         }
       ]
@@ -1875,46 +1877,46 @@
           "id": "myk_s2_0",
           "name": "Parchment",
           "img": "public/Blue/BlueObjects/mykonos_005.png",
-          "x": 420,
-          "y": 330,
-          "w": 60,
-          "h": 60
+          "x": 845,
+          "y": 432,
+          "w": 66,
+          "h": 44
         },
         {
           "id": "myk_s2_1",
           "name": "Statue",
           "img": "public/Blue/BlueObjects/mykonos_006.png",
-          "x": 270,
-          "y": 275,
-          "w": 50,
-          "h": 50
+          "x": 268,
+          "y": 382,
+          "w": 48,
+          "h": 58
         },
         {
           "id": "myk_s2_2",
           "name": "Bowl",
           "img": "public/Blue/BlueObjects/mykonos_007.png",
-          "x": 140,
-          "y": 335,
-          "w": 65,
-          "h": 65
+          "x": 925,
+          "y": 425,
+          "w": 52,
+          "h": 38
         },
         {
           "id": "myk_s2_3",
           "name": "Plans",
           "img": "public/Blue/BlueObjects/mykonos_008.png",
-          "x": 680,
-          "y": 245,
-          "w": 55,
-          "h": 55
+          "x": 1025,
+          "y": 418,
+          "w": 68,
+          "h": 46
         },
         {
           "id": "myk_s2_4",
           "name": "Fragment",
           "img": "public/Blue/BlueObjects/mykonos_009.png",
-          "x": 930,
-          "y": 295,
-          "w": 70,
-          "h": 70
+          "x": 455,
+          "y": 452,
+          "w": 56,
+          "h": 44
         }
       ]
     },
@@ -1925,46 +1927,46 @@
           "id": "myk_s3_0",
           "name": "Map Box",
           "img": "public/Blue/BlueObjects/mykonos_010.png",
-          "x": 940,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 125,
+          "y": 368,
+          "w": 62,
+          "h": 52
         },
         {
           "id": "myk_s3_1",
           "name": "Certificate",
           "img": "public/Blue/BlueObjects/mykonos_011.png",
-          "x": 740,
-          "y": 335,
-          "w": 70,
-          "h": 40
+          "x": 842,
+          "y": 428,
+          "w": 64,
+          "h": 42
         },
         {
           "id": "myk_s3_2",
           "name": "Archive Box",
           "img": "public/Blue/BlueObjects/mykonos_012.png",
-          "x": 810,
-          "y": 245,
-          "w": 50,
+          "x": 225,
+          "y": 438,
+          "w": 62,
           "h": 50
         },
         {
           "id": "myk_s3_3",
           "name": "Book",
           "img": "public/Blue/BlueObjects/mykonos_013.png",
-          "x": 210,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 668,
+          "y": 412,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "myk_s3_4",
           "name": "Official Document",
           "img": "public/Blue/BlueObjects/mykonos_014.png",
-          "x": 540,
-          "y": 315,
-          "w": 65,
-          "h": 65
+          "x": 352,
+          "y": 452,
+          "w": 64,
+          "h": 44
         }
       ]
     },
@@ -1975,46 +1977,46 @@
           "id": "myk_s4_0",
           "name": "Open Air Tickets",
           "img": "public/Blue/BlueObjects/mykonos_015.png",
-          "x": 310,
-          "y": 330,
-          "w": 55,
-          "h": 55
+          "x": 318,
+          "y": 438,
+          "w": 56,
+          "h": 38
         },
         {
           "id": "myk_s4_1",
           "name": "Hors d'oeuvres",
           "img": "public/Blue/BlueObjects/mykonos_016.png",
-          "x": 630,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 635,
+          "y": 432,
+          "w": 62,
+          "h": 42
         },
         {
           "id": "myk_s4_2",
           "name": "Hour Glass",
           "img": "public/Blue/BlueObjects/mykonos_017.png",
-          "x": 140,
-          "y": 245,
-          "w": 40,
-          "h": 40
+          "x": 218,
+          "y": 412,
+          "w": 36,
+          "h": 50
         },
         {
           "id": "myk_s4_3",
           "name": "Local Wine",
           "img": "public/Blue/BlueObjects/mykonos_018.png",
-          "x": 450,
-          "y": 265,
-          "w": 50,
-          "h": 50
+          "x": 795,
+          "y": 418,
+          "w": 36,
+          "h": 56
         },
         {
           "id": "myk_s4_4",
           "name": "Fetta Cheese",
           "img": "public/Blue/BlueObjects/mykonos_019.png",
-          "x": 930,
-          "y": 295,
-          "w": 70,
-          "h": 70
+          "x": 545,
+          "y": 448,
+          "w": 54,
+          "h": 38
         }
       ]
     }
@@ -2027,46 +2029,46 @@
           "id": "ath_s1_0",
           "name": "Snow Globe",
           "img": "public/Blue/BlueObjects/athens_000.png",
-          "x": 460,
-          "y": 265,
-          "w": 75,
-          "h": 50
+          "x": 512,
+          "y": 422,
+          "w": 46,
+          "h": 52
         },
         {
           "id": "ath_s1_1",
           "name": "Wood Box",
           "img": "public/Blue/BlueObjects/athens_001.png",
-          "x": 850,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 225,
+          "y": 428,
+          "w": 58,
+          "h": 46
         },
         {
           "id": "ath_s1_2",
           "name": "Panthéon",
           "img": "public/Blue/BlueObjects/athens_002.png",
-          "x": 160,
-          "y": 330,
-          "w": 75,
-          "h": 50
+          "x": 452,
+          "y": 352,
+          "w": 54,
+          "h": 46
         },
         {
           "id": "ath_s1_3",
           "name": "Cards",
           "img": "public/Blue/BlueObjects/athens_003.png",
-          "x": 680,
-          "y": 270,
-          "w": 60,
-          "h": 60
+          "x": 635,
+          "y": 455,
+          "w": 56,
+          "h": 38
         },
         {
           "id": "ath_s1_4",
           "name": "Owl",
           "img": "public/Blue/BlueObjects/athens_004.png",
-          "x": 920,
-          "y": 145,
-          "w": 75,
-          "h": 50
+          "x": 995,
+          "y": 388,
+          "w": 44,
+          "h": 56
         }
       ]
     },
@@ -2077,46 +2079,46 @@
           "id": "ath_s2_0",
           "name": "Compass",
           "img": "public/Blue/BlueObjects/athens_005.png",
-          "x": 95,
-          "y": 310,
-          "w": 60,
-          "h": 60
+          "x": 422,
+          "y": 448,
+          "w": 44,
+          "h": 42
         },
         {
           "id": "ath_s2_1",
           "name": "Brush set",
           "img": "public/Blue/BlueObjects/athens_006.png",
-          "x": 340,
-          "y": 330,
-          "w": 50,
-          "h": 50
+          "x": 318,
+          "y": 425,
+          "w": 56,
+          "h": 38
         },
         {
           "id": "ath_s2_2",
           "name": "Lantern",
           "img": "public/Blue/BlueObjects/athens_007.png",
-          "x": 630,
-          "y": 275,
-          "w": 65,
-          "h": 65
+          "x": 495,
+          "y": 438,
+          "w": 42,
+          "h": 56
         },
         {
           "id": "ath_s2_3",
           "name": "Book",
           "img": "public/Blue/BlueObjects/athens_008.png",
-          "x": 210,
-          "y": 265,
-          "w": 55,
-          "h": 55
+          "x": 925,
+          "y": 398,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "ath_s2_4",
           "name": "Keys",
           "img": "public/Blue/BlueObjects/athens_009.png",
-          "x": 850,
-          "y": 325,
-          "w": 70,
-          "h": 70
+          "x": 225,
+          "y": 412,
+          "w": 46,
+          "h": 34
         }
       ]
     },
@@ -2127,46 +2129,46 @@
           "id": "ath_s3_0",
           "name": "Wine",
           "img": "public/Blue/BlueObjects/athens_010.png",
-          "x": 270,
-          "y": 305,
-          "w": 60,
-          "h": 60
+          "x": 168,
+          "y": 418,
+          "w": 36,
+          "h": 56
         },
         {
           "id": "ath_s3_1",
           "name": "Baked Alaska",
           "img": "public/Blue/BlueObjects/athens_011.png",
-          "x": 790,
-          "y": 335,
-          "w": 70,
-          "h": 40
+          "x": 852,
+          "y": 438,
+          "w": 62,
+          "h": 48
         },
         {
           "id": "ath_s3_2",
           "name": "Cufflinks",
           "img": "public/Blue/BlueObjects/athens_012.png",
-          "x": 985,
-          "y": 245,
-          "w": 50,
-          "h": 50
+          "x": 255,
+          "y": 462,
+          "w": 38,
+          "h": 32
         },
         {
           "id": "ath_s3_3",
           "name": "Silver Fork",
           "img": "public/Blue/BlueObjects/athens_013.png",
-          "x": 940,
-          "y": 330,
-          "w": 60,
-          "h": 60
+          "x": 792,
+          "y": 452,
+          "w": 54,
+          "h": 28
         },
         {
           "id": "ath_s3_4",
           "name": "Pearl Necklace",
           "img": "public/Blue/BlueObjects/athens_014.png",
-          "x": 580,
-          "y": 285,
-          "w": 65,
-          "h": 65
+          "x": 635,
+          "y": 335,
+          "w": 48,
+          "h": 40
         }
       ]
     },
@@ -2177,46 +2179,46 @@
           "id": "ath_s4_0",
           "name": "Golden Globe",
           "img": "public/Blue/BlueObjects/athens_015.png",
-          "x": 630,
-          "y": 145,
-          "w": 55,
-          "h": 55
+          "x": 795,
+          "y": 292,
+          "w": 48,
+          "h": 54
         },
         {
           "id": "ath_s4_1",
           "name": "Book Mark",
           "img": "public/Blue/BlueObjects/athens_016.png",
-          "x": 790,
-          "y": 335,
-          "w": 60,
-          "h": 60
+          "x": 452,
+          "y": 455,
+          "w": 52,
+          "h": 32
         },
         {
           "id": "ath_s4_2",
           "name": "Invitation",
           "img": "public/Blue/BlueObjects/athens_017.png",
-          "x": 560,
-          "y": 330,
-          "w": 65,
-          "h": 65
+          "x": 628,
+          "y": 432,
+          "w": 56,
+          "h": 38
         },
         {
           "id": "ath_s4_3",
           "name": "Olive Brooch",
           "img": "public/Blue/BlueObjects/athens_018.png",
-          "x": 950,
-          "y": 285,
-          "w": 50,
-          "h": 50
+          "x": 248,
+          "y": 298,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "ath_s4_4",
           "name": "Ring",
           "img": "public/Blue/BlueObjects/athens_019.png",
-          "x": 340,
-          "y": 235,
-          "w": 70,
-          "h": 70
+          "x": 532,
+          "y": 425,
+          "w": 34,
+          "h": 34
         }
       ]
     },
@@ -2227,46 +2229,46 @@
           "id": "ath_s5_0",
           "name": "Compendium",
           "img": "public/Blue/BlueObjects/athens_020.png",
-          "x": 160,
-          "y": 150,
-          "w": 60,
-          "h": 60
+          "x": 588,
+          "y": 392,
+          "w": 64,
+          "h": 46
         },
         {
           "id": "ath_s5_1",
           "name": "Stamp",
           "img": "public/Blue/BlueObjects/athens_021.png",
-          "x": 380,
-          "y": 295,
-          "w": 60,
-          "h": 60
+          "x": 745,
+          "y": 448,
+          "w": 38,
+          "h": 38
         },
         {
           "id": "ath_s5_2",
           "name": "Book",
           "img": "public/Blue/BlueObjects/athens_022.png",
-          "x": 580,
-          "y": 185,
-          "w": 60,
-          "h": 60
+          "x": 542,
+          "y": 318,
+          "w": 58,
+          "h": 42
         },
         {
           "id": "ath_s5_3",
           "name": "Scroll",
           "img": "public/Blue/BlueObjects/athens_023.png",
-          "x": 770,
-          "y": 315,
-          "w": 60,
-          "h": 60
+          "x": 685,
+          "y": 348,
+          "w": 64,
+          "h": 38
         },
         {
           "id": "ath_s5_4",
           "name": "Scarab",
           "img": "public/Blue/BlueObjects/athens_024.png",
-          "x": 940,
-          "y": 225,
-          "w": 70,
-          "h": 70
+          "x": 858,
+          "y": 455,
+          "w": 46,
+          "h": 44
         }
       ]
     }
