@@ -1,0 +1,48 @@
+{
+  "booksCatalog": [
+    {
+      "id": "novel_blue",
+      "name": "The Sapphire Chronicle",
+      "file": "data/books/book-blue.json",
+      "image": "public/ui/book/cover-blue.png",
+      "price": 1200,
+      "type": "points"
+    },
+    {
+      "id": "novel_pearl",
+      "name": "The Borealis Chronicle",
+      "file": "data/books/book-pearl.json",
+      "image": "public/ui/book/cover-pearl.png",
+      "price": 1200,
+      "type": "points"
+    },
+    {
+      "id": "novel_coral",
+      "name": "The Coral Sea Chronicle",
+      "file": "data/books/book-coral.json",
+      "image": "public/ui/book/cover-coral.png",
+      "price": 1500,
+      "type": "points"
+    },
+    {
+      "id": "novel_emerald",
+      "name": "The Emerald Chronicle",
+      "file": "data/books/book-emerald.json",
+      "image": "public/ui/book/cover-emerald.png",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_cobalt",
+      "name": "The Antarctica Chronicle",
+      "image": "public/ui/book/cover-cobalt.png",
+      "file": "data/books/book-cobalt.json"
+    },
+    {
+      "id": "novel_amber",
+      "name": "The Amber Chronicle",
+      "image": "public/ui/book/cover-amber.png",
+      "file": "data/books/book-amber.json"
+    }
+  ]
+}

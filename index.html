@@ -25,16 +25,16 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Ship-A-Long" />
 
-    <title>Ship-A-Long Voyage Dashboard</title>
+    <title>The Astoria Chronicles — Ship•A•Long</title>
 
-    <link rel="apple-touch-icon" href="public/favicon.png" />
+    <link rel="apple-touch-icon" href="public/ui/favicon.png" />
     <link
       rel="icon"
       type="image/png"
       sizes="512x512"
-      href="public/favicon.png"
+      href="public/ui/favicon.png"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=75" />
     <link rel="manifest" href="manifest.json" />
   </head>
 
@@ -51,7 +51,7 @@
             <img
               id="img-loyalty-tier"
               class="tier-badge"
-              src="public/badge000.png"
+              src="public/ui/badge/badge-0.png"
               alt="Loyalty Tier"
             />
           </div>
@@ -71,13 +71,13 @@
           </button>
           <button
             class="btn btn-primary"
-            onclick="Engine.openWorldSubmenu('shop')"
+            onclick="Engine.openView('shop')"
           >
             Boutique
           </button>
           <button
             class="btn btn-primary"
-            onclick="Engine.openWorldSubmenu('library')"
+            onclick="Engine.openView('library')"
           >
             Library
           </button>
@@ -92,6 +92,7 @@
             <option value="ttt">High Tea Tic-Tac-Toe</option>
             <option value="memory">Palm Court Memory Match</option>
             <option value="trivia">Poolside Trivia</option>
+            <option value="jigsaw">Promenade Jigsaw Parlor</option>
           </select>
         </nav>
 
@@ -157,7 +158,7 @@
       <section
         id="scr-auth-passport"
         class="panel panel-active panel-fullscreen"
-        style="background-image: url(&quot;public/login.png&quot;)"
+        style="background-image: url(&quot;public/ui/login-bg.png&quot;)"
       >
         <div class="modal-card">
           <h3 class="modal-heading modal-heading-upper">VIP Embarkation</h3>
@@ -223,7 +224,7 @@
 
       <section id="scr-video" class="panel panel-dark">
         <video id="intro-cinematic" class="video-player" preload="auto">
-          <source src="public/intro_video_palma.mp4" type="video/mp4" />
+          <source src="public/ui/intro-video.mp4" type="video/mp4" />
         </video>
         <button class="skip-button" onclick="Engine.skipVideo()">
           Skip Prologue &#10132;
@@ -332,70 +333,27 @@
       <section id="scr-shop" class="panel panel-sunset">
         <div class="shop-wrapper">
           <aside class="shop-sidebar">
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="Shop.renderVaultShowcase('badges')"
-            >
-              Loyalty Badges
-            </button>
-
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="Shop.renderVaultShowcase('ducks')"
-            >
-              Cruising Ducks
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="Shop.renderVaultShowcase('society')"
-            >
-              Astoria Society
-            </button>
-
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="Shop.renderVaultShowcase('routetrophies')"
-            >
-              Route Trophies
-            </button>
-            <hr class="shop-divider" />
-
-            <h4 class="shop-sidebar-heading">Select Port Market</h4>
-            <select
-              id="bazaar-port-dropdown"
-              class="btn btn-secondary btn-block select-center"
-              onchange="Shop.renderPortShowcase(this.value)"
-            ></select>
-
-            <h4 class="shop-sidebar-heading">Personal Collection</h4>
-            <select
-              id="bazaar-vault-dropdown"
-              class="btn btn-secondary btn-block select-center"
-              onchange="Shop.renderVaultShowcase(this.value)"
-            >
-              <option value="" disabled selected hidden>Select Vault</option>
-              <option value="astoria">Astoria Vault</option>
-              <option value="estanteria">Estantería Vault</option>
-              <option value="barcelona">Barcelona Vault</option>
-              <option value="palma">Palma Vault</option>
-              <option value="ajaccio">Ajaccio Vault</option>
-              <option value="pisa">Pisa Vault</option>
-              <option value="rome">Rome Vault</option>
-              <option value="naples">Naples Vault</option>
-              <option value="fincantieri">Fincantieri Vault</option>
-              <option value="venice">Venice Vault</option>
-              <option value="olympia">Olympia Vault</option>
-              <option value="mykonos">Mykonos Vault</option>
-              <option value="athens">Athens Vault</option>
-            </select>
+            <h4 class="shop-sidebar-heading">My Collections</h4>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderCollection('circles')">Astoria Society</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderCollection('badges')">Loyalty Badges</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderCollection('trophies')">Route Trophies</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderCollection('ducks')">Cruising Ducks</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderCollection('souvenirs')">My Souvenirs</button>
+            <h4 class="shop-sidebar-heading">Boutiques</h4>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('estanteria')">Estantería de Mar</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('astoria')">The Astoria</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('blue')">The Sapphire Boutique</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('pearl')">The Borealis Boutique</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('coral')">The Coral Sea Boutique</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('emerald')">The Emerald Boutique</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('cobalt')">The Antarctica Boutique</button>
+            <button class="btn btn-secondary btn-block" onclick="Shop.renderBoutique('amber')">The Amber Boutique</button>
           </aside>
           <main class="shop-content">
             <header class="shop-content-header">
-              <h2 id="txt-bazaar-port-title" class="shop-content-title">
-                Port Shop
-              </h2>
+              <h2 id="txt-shop-title" class="shop-content-title">Estantería de Mar</h2>
             </header>
-            <div id="bazaar-items-grid" class="shop-content-grid"></div>
+            <div id="shop-items-grid" class="shop-content-grid"></div>
           </main>
         </div>
       </section>
@@ -403,13 +361,12 @@
       <section
         id="scr-tictactoe-view"
         class="panel"
-        style="background-image: url(&quot;public/TicTacToe.png&quot;)"
+        style="background-image: url(&quot;public/mini-games/tictactoe/tictactoe-bg.png&quot;)"
       >
         <div class="minigame-container">
           <h3 class="ttt-banner">High Tea Tic-Tac-Toe</h3>
-          <div id="tictactoe-board-grid" class="ttt-grid">
-            <h4 id="ttt-turn-indicator">Your Turn (Teacup)</h4>
-          </div>
+          <h4 id="ttt-turn-indicator" class="ttt-turn-banner">Your Turn (Teacup)</h4>
+          <div id="tictactoe-board-grid" class="ttt-grid"></div>
 
           <button
             id="btn-ttt-replay"
@@ -424,7 +381,7 @@
       <section
         id="scr-trivia-view"
         class="panel"
-        style="background-image: url(&quot;public/Trivia.png&quot;)"
+        style="background-image: url(&quot;public/mini-games/trivia/trivia-bg.png&quot;)"
       >
         <div class="minigame-container">
           <h3 class="ttt-banner">Poolside Trivia</h3>
@@ -455,7 +412,7 @@
       <section
         id="scr-memory-view"
         class="panel"
-        style="background-image: url(&quot;public/Memory.png&quot;)"
+        style="background-image: url(&quot;public/mini-games/memory/memory-bg.png&quot;)"
       >
         <div class="minigame-container">
           <h3 class="ttt-banner">Palm Court Memory Match</h3>
@@ -470,29 +427,208 @@
           </button>
         </div>
       </section>
+      <section id="scr-jigsaw" class="panel panel-sunset">
+        <div
+          class="jigsaw-parlor-wrap"
+          style="
+            width: 96%;
+            max-width: 1240px;
+            height: calc(100% - 24px);
+            margin: 12px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+            z-index: 5;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              flex-wrap: wrap;
+              gap: 10px;
+              background: var(--ivory);
+              padding: 8px 18px;
+              border-radius: 999px;
+              box-shadow: var(--pearl-shadow);
+            "
+          >
+            <h3
+              style="
+                margin: 0;
+                font-size: 0.95rem;
+                letter-spacing: 0.06em;
+                color: var(--text);
+              "
+            >
+              PROMENADE JIGSAW PARLOR
+            </h3>
+            <div style="display: flex; align-items: center; gap: 8px">
+              <select
+                id="jigsaw-scene-select"
+                class="btn btn-secondary"
+                style="
+                  min-width: 215px;
+                  padding: 0 12px;
+                  text-align-last: center;
+                "
+                onchange="JigsawEngine.initPuzzleMatch(this.value)"
+              >
+                <option value="public/hog/blue/backgrounds/barcelona-a.png">Barcelona Harbour (Sapphire)</option>
+                <option value="public/hog/blue/backgrounds/venice-b.png">Venice Rialto Gondola (Sapphire)</option>
+                <option value="public/hog/blue/backgrounds/santorini-c.png">Santorini Caldera Sunset (Sapphire)</option>
+                <option value="public/hog/pearl/backgrounds/reykjavik-b.png">Iceland Blue Lagoon (Borealis)</option>
+                <option value="public/hog/pearl/backgrounds/ilulissat-a.png">Ilulissat Icefjord (Borealis)</option>
+                <option value="public/hog/pearl/backgrounds/svalbard-b.png">Svalbard Husky Sledding (Borealis)</option>
+                <option value="public/hog/emerald/backgrounds/amsterdam-d.png">Zaanse Schans Windmills (Emerald)</option>
+                <option value="public/hog/emerald/backgrounds/bruges-paris-c.png">Paris Seine &amp; Eiffel Tower (Emerald)</option>
+                <option value="public/hog/emerald/backgrounds/skye-hebrides-a.png">Glenfinnan Viaduct Train (Emerald)</option>
+                <option value="public/hog/coral/backgrounds/sydney-d.png">Sydney Opera House &amp; Bridge (Coral)</option>
+                <option value="public/hog/coral/backgrounds/pines-a.png">Isle of Pines Lagoon (Coral)</option>
+                <option value="public/hog/coral/backgrounds/tahiti-e.png">Moorea Starlit Pier (Coral)</option>
+                <option value="public/hog/cobalt/backgrounds/milford-c.png">Fiordland Glacier Helicopter (Antarctica)</option>
+                <option value="public/hog/cobalt/backgrounds/deception-c.png">Antarctic Ice Diving (Antarctica)</option>
+                <option value="public/hog/cobalt/backgrounds/lemaire-c.png">Lemaire Whale &amp; Ice Arch (Antarctica)</option>
+                <option value="public/hog/amber/backgrounds/stavanger-b.png">Lysefjord Pulpit Rock (Amber)</option>
+                <option value="public/hog/amber/backgrounds/lofoten-a.png">Reine Lofoten Cabins (Amber)</option>
+                <option value="public/hog/amber/backgrounds/skagen-b.png">Skagen Two Seas Meet (Amber)</option>
+              </select>
+              <button
+                class="btn btn-primary"
+                style="padding: 5px 14px; font-size: 0.75rem"
+                onclick="JigsawEngine.toggleGhostGuide()"
+              >
+                Preview Guide
+              </button>
+              <button
+                class="btn btn-secondary"
+                style="padding: 5px 14px; font-size: 0.75rem"
+                onclick="JigsawEngine.shuffleTray()"
+              >
+                Shuffle
+              </button>
+              <button
+                class="btn btn-secondary"
+                style="padding: 5px 14px; font-size: 0.75rem"
+                onclick="Engine.closeView()"
+              >
+                Back
+              </button>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1.65fr 1fr;
+              gap: 18px;
+              align-items: stretch;
+            "
+          >
+            <div
+              id="jigsaw-board-frame"
+              style="
+                position: relative;
+                width: 100%;
+                aspect-ratio: 16/9;
+                background: var(--board-glass);
+                border: 2px solid var(--gold);
+                border-radius: 14px;
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+                overflow: hidden;
+              "
+            >
+              <img
+                id="jigsaw-ghost-bg"
+                src=""
+                alt="Puzzle Guide"
+                style="
+                  position: absolute;
+                  inset: 0;
+                  width: 100%;
+                  height: 100%;
+                  object-fit: fill;
+                  opacity: 0.22;
+                  pointer-events: none;
+                  transition: opacity 0.25s ease;
+                "
+              />
+              <div
+                id="jigsaw-slots-layer"
+                style="position: absolute; inset: 0"
+              ></div>
+            </div>
+            <div
+              id="jigsaw-tray-box"
+              style="
+                height: 100%;
+                max-height: 430px;
+                overflow-y: auto;
+                background: var(--shop-glass);
+                border: 1.5px solid rgba(197, 160, 89, 0.55);
+                border-radius: 14px;
+                padding: 12px;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+                align-content: center;
+                justify-items: center;
+              "
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-chronicles" class="panel panel-sunset">
+        <div class="shop-wrapper">
+          <aside class="shop-sidebar">
+            <h4 class="shop-sidebar-heading">Daily Programmes</h4>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderVoyage('blue')">The Sapphire Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderVoyage('pearl')">The Borealis Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderVoyage('coral')">The Coral Sea Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderVoyage('emerald')">The Emerald Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderVoyage('cobalt')">The Antarctica Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderVoyage('amber')">The Amber Chronicle</button>
+            <h4 class="shop-sidebar-heading">Onboard Menus</h4>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderMenu('dining')">Grand Saloon Dining</button>
+            <button class="btn btn-secondary btn-block" onclick="ChroniclesPanel.renderMenu('spa')">Thermal Spa Sanctuary</button>
+          </aside>
+          <main class="shop-content">
+            <header class="shop-content-header">
+              <h2 id="txt-chronicles-heading" class="shop-content-title">The Astoria Chronicles</h2>
+              <select id="chronicles-day-select" class="btn btn-secondary" style="min-width:190px; padding:0 10px;" onchange="ChroniclesPanel.renderDay(this.value)"></select>
+            </header>
+            <div id="chronicles-reader-box" class="story-pane" style="margin:0; flex:1;"></div>
+          </main>
+        </div>
+      </section>
 
       <section id="scr-library" class="panel panel-sunset">
         <div class="shop-wrapper">
-          <aside class="shop-sidebar">
+                    <aside class="shop-sidebar">
             <h4 class="shop-sidebar-heading">Library Catalog</h4>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.switchTab('shop')"
-            >
-              Purchase Novels
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.switchTab('vault')"
-            >
-              My Collection
-            </button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.switchTab('shop')">Chronicle Novels</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.switchTab('vault')">My Collection</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.switchTab('memories')">Character Memories</button>
+            <h4 class="shop-sidebar-heading">Daily Programmes</h4>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleVoyage('blue')">The Sapphire Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleVoyage('pearl')">The Borealis Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleVoyage('coral')">The Coral Sea Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleVoyage('emerald')">The Emerald Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleVoyage('cobalt')">The Antarctica Chronicle</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleVoyage('amber')">The Amber Chronicle</button>
+            <h4 class="shop-sidebar-heading">Onboard Menus</h4>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleMenu('dining')">Grand Saloon Dining</button>
+            <button class="btn btn-secondary btn-block" onclick="LibrarySystem.showChronicleMenu('spa')">Thermal Spa Sanctuary</button>
           </aside>
           <main class="shop-content">
             <header class="shop-content-header">
               <h2 id="txt-library-panel-title" class="shop-content-title">
-                Route Novels Storefront
+                Ship's Library
               </h2>
+              <select id="library-day-select" class="btn btn-secondary" style="display:none; min-width:190px; padding:0 10px;" onchange="LibrarySystem.renderChronicleDay(this.value)"></select>
             </header>
             <div id="library-items-grid" class="shop-content-grid"></div>
           </main>
@@ -553,6 +689,6 @@
       })();
     </script>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=75"></script>
   </body>
 </html>

@@ -1,0 +1,386 @@
+{
+  "blue": {
+    "name": "The Sapphire Chronicle",
+    "world_lon": 11.5,
+    "world_lat": 37.8,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Sapphire Departure Anchor",
+        "lon": -5.5,
+        "lat": 34.8
+      },
+      {
+        "id": "barcelona",
+        "name": "Barcelona, Spain",
+        "lon": 2.17,
+        "lat": 41.38
+      },
+      {
+        "id": "palma",
+        "name": "Palma de Mallorca",
+        "lon": 2.65,
+        "lat": 39.57
+      },
+      {
+        "id": "ajaccio",
+        "name": "Ajaccio, Corsica",
+        "lon": 8.74,
+        "lat": 41.92
+      },
+      {
+        "id": "pisa",
+        "name": "Livorno (Pisa), Italy",
+        "lon": 10.31,
+        "lat": 43.55
+      },
+      {
+        "id": "rome",
+        "name": "Civitavecchia (Rome)",
+        "lon": 11.79,
+        "lat": 42.09
+      },
+      {
+        "id": "naples",
+        "name": "Naples, Italy",
+        "lon": 14.26,
+        "lat": 40.84
+      },
+      {
+        "id": "italy_boot_curve_1",
+        "name": "Strait of Messina Curve",
+        "lon": 15.65,
+        "lat": 37.9
+      },
+      {
+        "id": "italy_boot_curve_2",
+        "name": "Cape Santa Maria Curve",
+        "lon": 18.4,
+        "lat": 39.65
+      },
+      {
+        "id": "fincantieri",
+        "name": "Fincantieri Yard",
+        "lon": 13.52,
+        "lat": 43.62
+      },
+      {
+        "id": "venice",
+        "name": "Venice, Italy",
+        "lon": 12.25,
+        "lat": 45.35
+      },
+      {
+        "id": "greece_entry_curve",
+        "name": "Ionian Sea Entry Curve",
+        "lon": 19.6,
+        "lat": 38.8
+      },
+      {
+        "id": "olympia",
+        "name": "Katakolo (Olympia)",
+        "lon": 21.32,
+        "lat": 37.65
+      },
+      {
+        "id": "mykonos",
+        "name": "Mykonos, Greece",
+        "lon": 25.33,
+        "lat": 37.45
+      },
+      {
+        "id": "athens",
+        "name": "Piraeus (Athens)",
+        "lon": 23.64,
+        "lat": 37.94
+      }
+    ]
+  },
+  "coral": {
+    "name": "The Coral Sea Chronicle",
+    "world_lon": 158.0,
+    "world_lat": -29.5,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Tasman Departure Anchor",
+        "lon": 153.5,
+        "lat": -34.2
+      },
+      {
+        "id": "sydney",
+        "name": "Sydney Harbour, Australia",
+        "lon": 151.21,
+        "lat": -33.86
+      },
+      {
+        "id": "sea",
+        "name": "Sea Day: Coral Sea Crossing",
+        "lon": 159.0,
+        "lat": -28.0
+      },
+      {
+        "id": "pines",
+        "name": "Isle of Pines, New Caledonia",
+        "lon": 167.44,
+        "lat": -22.66
+      },
+      {
+        "id": "mystery",
+        "name": "Mystery Island, Vanuatu",
+        "lon": 169.77,
+        "lat": -20.25
+      },
+      {
+        "id": "dravuni",
+        "name": "Dravuni Island, Fiji",
+        "lon": 178.52,
+        "lat": -18.75
+      },
+      {
+        "id": "tahiti",
+        "name": "Moorea & Papeete, Tahiti",
+        "lon": -148.75,
+        "lat": -17.65
+      }
+    ]
+  },
+  "pearl": {
+    "name": "The Borealis Chronicle",
+    "world_lon": -63.5,
+    "world_lat": 70.5,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Borealis Departure Anchor",
+        "lon": -62.0,
+        "lat": 55.0
+      },
+      {
+        "id": "nuuk",
+        "name": "Nuuk, Greenland",
+        "lon": -51.72,
+        "lat": 64.18
+      },
+      {
+        "id": "ilulissat",
+        "name": "Ilulissat Icefjord & Disko Bay",
+        "lon": -51.1,
+        "lat": 69.22
+      },
+      {
+        "id": "qaanaaq_igloo",
+        "name": "Qaanaaq Snow & Glass Igloo Camp",
+        "lon": -69.23,
+        "lat": 77.47
+      },
+      {
+        "id": "pond_inlet",
+        "name": "Pond Inlet Tundra & Submersible",
+        "lon": -77.96,
+        "lat": 72.7
+      },
+      {
+        "id": "baffin_crossing",
+        "name": "Baffin Bay Pack-Ice Passage",
+        "lon": -64.5,
+        "lat": 70.5
+      },
+      {
+        "id": "reykjavik",
+        "name": "Reykjav\u00edk & Golden Circle, Iceland",
+        "lon": -21.94,
+        "lat": 64.15
+      },
+      {
+        "id": "akureyri",
+        "name": "Akureyri & Lake M\u00fdvatn, Iceland",
+        "lon": -18.09,
+        "lat": 65.68
+      },
+      {
+        "id": "jan_mayen",
+        "name": "Jan Mayen Volcanic Island",
+        "lon": -8.2,
+        "lat": 71.03
+      },
+      {
+        "id": "honningsvag",
+        "name": "Honningsv\u00e5g Arctic Pearl Farm",
+        "lon": 27.5,
+        "lat": 70.5
+      },
+      {
+        "id": "longyearbyen",
+        "name": "Longyearbyen & Svalbard Seed Vault",
+        "lon": 22.5,
+        "lat": 79.8
+      },
+      {
+        "id": "svalbard_epilogue",
+        "name": "Svalbard Arctic Farewell",
+        "lon": 13.5,
+        "lat": 78.8
+      }
+    ]
+  },
+  "emerald": {
+    "name": "The Emerald Chronicle",
+    "world_lon": -11.5,
+    "world_lat": 51.0,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "North Sea Departure Anchor",
+        "lon": 2.2,
+        "lat": 53.5
+      },
+      {
+        "id": "amsterdam",
+        "name": "Amsterdam & Dutch Canals, Netherlands",
+        "lon": 4.9,
+        "lat": 52.37
+      },
+      {
+        "id": "bruges_paris",
+        "name": "Bruges & Paris Excursion, Belgium & France",
+        "lon": 3.22,
+        "lat": 51.21
+      },
+      {
+        "id": "dublin_moher",
+        "name": "Dublin & Cliffs of Moher, Ireland",
+        "lon": -6.26,
+        "lat": 53.35
+      },
+      {
+        "id": "north_channel_sea",
+        "name": "Sea Day: North Channel Passage",
+        "lon": -5.6,
+        "lat": 55.2
+      },
+      {
+        "id": "skye_hebrides",
+        "name": "Isle of Skye & Hebrides, Scotland",
+        "lon": -6.21,
+        "lat": 57.41
+      },
+      {
+        "id": "ness_orkney",
+        "name": "Loch Ness & Orkney Islands, Scotland",
+        "lon": -2.96,
+        "lat": 58.98
+      },
+      {
+        "id": "edinburgh",
+        "name": "Edinburgh & Firth of Forth, Scotland",
+        "lon": -3.19,
+        "lat": 55.95
+      }
+    ]
+  },
+  "cobalt": {
+    "name": "The Antarctica Chronicle",
+    "world_lon": 162.0,
+    "world_lat": -51.5,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "Cook Strait Departure Anchor",
+        "lon": 174.4,
+        "lat": -41.1
+      },
+      {
+        "id": "picton",
+        "name": "Picton & Queen Charlotte Sound, New Zealand",
+        "lon": 176.5,
+        "lat": -39.5
+      },
+      {
+        "id": "milford",
+        "name": "Milford & Doubtful Sound, New Zealand",
+        "lon": 165.0,
+        "lat": -46.5
+      },
+      {
+        "id": "ocean",
+        "name": "Sea Day: Polar Sea Passage",
+        "lon": -155.0,
+        "lat": -57.0
+      },
+      {
+        "id": "deception",
+        "name": "Deception Island & Paradise Harbour, Antarctica",
+        "lon": -56.0,
+        "lat": -61.0
+      },
+      {
+        "id": "lemaire",
+        "name": "Lemaire Channel & Port Lockroy, Antarctica",
+        "lon": -71.0,
+        "lat": -68.0
+      },
+      {
+        "id": "georgia",
+        "name": "South Georgia Island, Sub-Antarctic",
+        "lon": -43.5,
+        "lat": -56.5
+      }
+    ]
+  },
+  "amber": {
+    "name": "The Amber Chronicle",
+    "world_lon": 16.8,
+    "world_lat": 59.5,
+    "ports": [
+      {
+        "id": "spawn",
+        "name": "North Sea Departure Anchor",
+        "lon": 3.5,
+        "lat": 57.5
+      },
+      {
+        "id": "stavanger",
+        "name": "Stavanger & Lysefjord, Norway",
+        "lon": 3.5,
+        "lat": 59.5
+      },
+      {
+        "id": "sognefjord",
+        "name": "Olden & Sognefjord, Norway",
+        "lon": 6.8,
+        "lat": 62.8
+      },
+      {
+        "id": "lofoten",
+        "name": "Lofoten Islands (Reine & Trollfjord), Norway",
+        "lon": 13.1,
+        "lat": 67.93
+      },
+      {
+        "id": "skagen",
+        "name": "Skagen & Grenen, Denmark",
+        "lon": 9.8,
+        "lat": 57.8
+      },
+      {
+        "id": "copenhagen",
+        "name": "Copenhagen, Denmark",
+        "lon": 13.4,
+        "lat": 54.5
+      },
+      {
+        "id": "stockholm",
+        "name": "Stockholm Archipelago, Sweden",
+        "lon": 18.8,
+        "lat": 59.0
+      },
+      {
+        "id": "tallinn",
+        "name": "Tallinn & Helsinki, Estonia & Finland",
+        "lon": 25.2,
+        "lat": 59.8
+      }
+    ]
+  }
+}

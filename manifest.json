@@ -1,18 +1,17 @@
 {
-  "name": "Ship-A-Long",
-  "short_name": "Ship-A-Long",
-  "description": "An interactive maritime mystery and hidden-object voyage across the world's oceans.",
+  "name": "The Astoria Chronicles",
+  "short_name": "The Astoria",
   "start_url": "./index.html",
-  "display": "standalone",
+  "display": "fullscreen",
   "orientation": "landscape",
-  "background_color": "#faf9f6",
-  "theme_color": "#c26d55",
+  "background_color": "#faf8f5",
+  "theme_color": "#c5a059",
   "icons": [
     {
-      "src": "public/favicon.png",
-      "sizes": "512x512",
+      "src": "public/ui/app-icon.png",
+      "sizes": "1024x1024",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
