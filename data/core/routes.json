@@ -98,7 +98,7 @@
   },
   "coral": {
     "name": "The Coral Sea Chronicle",
-    "world_lon": 158.0,
+    "world_lon": 158,
     "world_lat": -29.5,
     "ports": [
       {
@@ -116,8 +116,8 @@
       {
         "id": "sea",
         "name": "Sea Day: Coral Sea Crossing",
-        "lon": 159.0,
-        "lat": -28.0
+        "lon": 159,
+        "lat": -28
       },
       {
         "id": "pines",
@@ -153,8 +153,8 @@
       {
         "id": "spawn",
         "name": "Borealis Departure Anchor",
-        "lon": -62.0,
-        "lat": 55.0
+        "lon": -62,
+        "lat": 55
       },
       {
         "id": "nuuk",
@@ -188,13 +188,13 @@
       },
       {
         "id": "reykjavik",
-        "name": "Reykjav\u00edk & Golden Circle, Iceland",
+        "name": "Reykjavík & Golden Circle, Iceland",
         "lon": -21.94,
         "lat": 64.15
       },
       {
         "id": "akureyri",
-        "name": "Akureyri & Lake M\u00fdvatn, Iceland",
+        "name": "Akureyri & Lake Mývatn, Iceland",
         "lon": -18.09,
         "lat": 65.68
       },
@@ -206,7 +206,7 @@
       },
       {
         "id": "honningsvag",
-        "name": "Honningsv\u00e5g Arctic Pearl Farm",
+        "name": "Honningsvåg Arctic Pearl Farm",
         "lon": 27.5,
         "lat": 70.5
       },
@@ -227,7 +227,7 @@
   "emerald": {
     "name": "The Emerald Chronicle",
     "world_lon": -11.5,
-    "world_lat": 51.0,
+    "world_lat": 51,
     "ports": [
       {
         "id": "spawn",
@@ -281,7 +281,7 @@
   },
   "cobalt": {
     "name": "The Antarctica Chronicle",
-    "world_lon": 162.0,
+    "world_lon": 162,
     "world_lat": -51.5,
     "ports": [
       {
@@ -299,26 +299,26 @@
       {
         "id": "milford",
         "name": "Milford & Doubtful Sound, New Zealand",
-        "lon": 165.0,
+        "lon": 165,
         "lat": -46.5
       },
       {
         "id": "ocean",
         "name": "Sea Day: Polar Sea Passage",
-        "lon": -155.0,
-        "lat": -57.0
-      },
-      {
-        "id": "deception",
-        "name": "Deception Island & Paradise Harbour, Antarctica",
-        "lon": -56.0,
-        "lat": -61.0
+        "lon": 178,
+        "lat": -58.5
       },
       {
         "id": "lemaire",
         "name": "Lemaire Channel & Port Lockroy, Antarctica",
-        "lon": -71.0,
-        "lat": -68.0
+        "lon": -71,
+        "lat": -68
+      },
+      {
+        "id": "deception",
+        "name": "Deception Island & Paradise Harbour, Antarctica",
+        "lon": -56,
+        "lat": -61
       },
       {
         "id": "georgia",
@@ -373,7 +373,7 @@
         "id": "stockholm",
         "name": "Stockholm Archipelago, Sweden",
         "lon": 18.8,
-        "lat": 59.0
+        "lat": 59
       },
       {
         "id": "tallinn",

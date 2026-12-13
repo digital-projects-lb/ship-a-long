@@ -1,282 +1,154 @@
 {
   "triviaPool": [
     {
-      "q": "Which maritime passage separates Europe from Africa?",
+      "q": "Which strait separates Europe from Africa?",
       "c": [
         "Strait of Gibraltar",
         "Suez Canal",
         "Bosporus Strait",
-        "Dardanelles Passage"
+        "Dardanelles"
       ],
       "a": "Strait of Gibraltar"
     },
     {
-      "q": "What body of water surrounds the island of Mallorca?",
-      "c": ["Adriatic Sea", "Mediterranean Sea", "Aegean Sea", "Ionian Waters"],
+      "q": "Which sea surrounds Palma de Mallorca?",
+      "c": ["Mediterranean Sea", "Adriatic Sea", "Baltic Sea", "North Sea"],
       "a": "Mediterranean Sea"
     },
     {
-      "q": "Which port serves as the primary gateway maritime harbour leading directly to Rome?",
-      "c": [
-        "Livorno Docks",
-        "Civitavecchia Port",
-        "Naples Marina",
-        "Palma Anchor"
-      ],
-      "a": "Civitavecchia Port"
+      "q": "Which port is the coastal gateway to Rome?",
+      "c": ["Civitavecchia", "Livorno", "Naples", "Venice"],
+      "a": "Civitavecchia"
     },
     {
-      "q": "What premium Italian shipyard base is renowned for building massive luxury liner vessel frames?",
-      "c": [
-        "Fincantieri Yard",
-        "Venice Arsenal",
-        "Barcelona Slipway",
-        "Marseille Basin"
-      ],
-      "a": "Fincantieri Yard"
+      "q": "Which Venetian island is famous for glassblowing?",
+      "c": ["Murano", "Burano", "Lido", "Capri"],
+      "a": "Murano"
     },
     {
-      "q": "Which Greek island harbour milestone node is famous for its iconic white-washed coastlines?",
-      "c": [
-        "Katakolo Docks",
-        "Piraeus Port",
-        "Mykonos Anchorage",
-        "Athens Terminus"
-      ],
-      "a": "Mykonos Anchorage"
-    },
-    {
-      "q": "What is the name of Claire's beloved bookshop just off Las Ramblas in Barcelona?",
+      "q": "What is Claire's Barcelona bookshop called?",
       "c": [
         "Estantería de Mar",
-        "Librería del Puerto",
         "Casa de Mapas",
-        "El Faro Libros"
+        "Librería del Sol",
+        "El Faro"
       ],
       "a": "Estantería de Mar"
     },
     {
-      "q": "Which Venetian lagoon island is world-famous for its centuries-old glassblowing artisans?",
-      "c": ["Murano", "Burano", "Torcello", "Lido"],
-      "a": "Murano"
-    },
-    {
-      "q": "Which ancient sanctuary in the Peloponnese was the birthplace of the Olympic Games?",
-      "c": ["Olympia", "Delphi", "Epidaurus", "Corinth"],
+      "q": "Which Greek sanctuary hosted the first Olympic Games?",
+      "c": ["Olympia", "Delphi", "Mykonos", "Corinth"],
       "a": "Olympia"
     },
     {
-      "q": "Which small Cycladic island near Mykonos is celebrated in myth as the birthplace of Apollo and Artemis?",
-      "c": ["Delos", "Naxos", "Paros", "Santorini"],
-      "a": "Delos"
-    },
-    {
-      "q": "What is the name of the historic seaport serving Athens since antiquity?",
-      "c": ["Piraeus", "Katakolo", "Patras", "Thessaloniki"],
+      "q": "Which historic seaport serves Athens?",
+      "c": ["Piraeus", "Katakolo", "Patras", "Rhodes"],
       "a": "Piraeus"
     },
-
     {
-      "q": "Which Egyptian port marks the northern Mediterranean entrance to the Suez Canal?",
-      "c": ["Port Said", "Luxor", "Giza", "Alexandria"],
-      "a": "Port Said"
-    },
-    {
-      "q": "In what year did the Suez Canal officially open to international maritime shipping?",
-      "c": ["1869", "1898", "1914", "1842"],
-      "a": "1869"
-    },
-    {
-      "q": "Through which dramatic narrow sandstone gorge do visitors enter the rose-red city of Petra?",
-      "c": ["The Siq", "Wadi Rum", "The Khyber Pass", "Kings' Canyon"],
-      "a": "The Siq"
-    },
-    {
-      "q": "Which unique Egyptian Nile temple is dedicated symmetrically to both Sobek and Horus the Elder?",
-      "c": ["the Nile", "the Nile", "Karnak", "Abu Simbel"],
-      "a": "the Nile"
-    },
-    {
-      "q": "What ancient stone device at the Nile was used to measure the annual floodwaters of the Nile?",
-      "c": ["A Nilometer", "An Astrolabe", "A Sundial", "A Sextant"],
-      "a": "A Nilometer"
-    },
-    {
-      "q": "Which historic Edwardian hotel in Aswan overlooks Elephantine Island and granite Nile cataracts?",
-      "c": [
-        "Old Cataract Hotel",
-        "Winter Palace",
-        "Mena House",
-        "Shepheard's Hotel"
-      ],
-      "a": "Old Cataract Hotel"
-    },
-    {
-      "q": "Which Egyptian god is depicted as a falcon and honoured at the monumental temple in the Nile?",
-      "c": ["Horus", "Anubis", "Thoth", "Khnum"],
-      "a": "Horus"
-    },
-    {
-      "q": "Which monumental Nubian cliffside temples were relocated stone by stone above Lake Nasser in the 1960s?",
-      "c": ["Abu Simbel", "Philae", "Dendera", "Abydos"],
-      "a": "Abu Simbel"
-    },
-    {
-      "q": "Which famous ancient library stood on the Mediterranean coast of Egypt?",
-      "c": [
-        "Library of Alexandria",
-        "Library of Pergamum",
-        "Library of Celsus",
-        "House of Wisdom"
-      ],
-      "a": "Library of Alexandria"
-    },
-    {
-      "q": "What is the name of the slender luxury riverboat Claire, Meera, and Herbert sail aboard on the Nile?",
-      "c": [
-        "Astoria Selene",
-        "Astoria Borealis",
-        "Astoria Amazonia",
-        "The Astoria"
-      ],
-      "a": "Astoria Selene"
-    },
-
-    {
-      "q": "What natural phenomenon at Santarém occurs where the dark Rio Negro and sandy Amazon flow side-by-side?",
-      "c": [
-        "Meeting of Waters",
-        "The Green Whirlpool",
-        "Tidal Bore",
-        "Silver Confluence"
-      ],
-      "a": "Meeting of Waters"
-    },
-    {
-      "q": "What is the name of the famous Renaissance-domed opera house in Manaus, Brazil?",
-      "c": [
-        "Teatro Amazonas",
-        "Palácio Rio Negro",
-        "Teatro Municipal",
-        "Gran Teatro"
-      ],
-      "a": "Teatro Amazonas"
-    },
-    {
-      "q": "Which Caribbean island is famous for its pastel Dutch-colonial waterfront and swinging Queen Emma pontoon bridge?",
-      "c": ["Curaçao", "Aruba", "Bonaire", "Jamaica"],
-      "a": "Curaçao"
-    },
-    {
-      "q": "What is the carved granite 'Hitching Post of the Sun' at the summit of Machu Picchu called?",
-      "c": ["Intihuatana", "Torreón", "Sacsayhuamán", "Coricancha"],
-      "a": "Intihuatana"
-    },
-    {
-      "q": "Which crystal-clear emerald lagoon near Santarém is nicknamed 'The Caribbean of the Amazon'?",
-      "c": ["Lago Verde", "Lago Titicaca", "Lagoa Azul", "Rio Tapajós"],
-      "a": "Lago Verde"
-    },
-    {
-      "q": "Which Caribbean island on The Solis Compass route is renowned for pink salt pans, flamingos, and protected coral reefs?",
-      "c": ["Bonaire", "Jamaica", "Barbados", "Trinidad"],
-      "a": "Bonaire"
-    },
-    {
-      "q": "What iconic wind-sculpted trees lean gracefully toward the ocean along Aruba's coastline?",
-      "c": ["Divi-Divi trees", "Kapok trees", "Baobab trees", "Ceiba trees"],
-      "a": "Divi-Divi trees"
-    },
-    {
-      "q": "Which mountain range in Jamaica is famous for its misty forests and world-renowned coffee?",
-      "c": [
-        "Blue Mountains",
-        "Andes Mountains",
-        "Sierra Maestra",
-        "Cockpit Country"
-      ],
-      "a": "Blue Mountains"
-    },
-    {
-      "q": "Which river winds through the Sacred Valley below the mountain citadel of Machu Picchu?",
-      "c": ["Urubamba River", "Rio Tapajós", "Orinoco River", "Rio Negro"],
-      "a": "Urubamba River"
-    },
-    {
-      "q": "What is the name of the mahogany-and-cream river vessel used for the Amazon passage in The Solis Compass?",
-      "c": [
-        "Astoria Amazonia",
-        "Astoria Selene",
-        "Astoria Borealis",
-        "The Astoria"
-      ],
-      "a": "Astoria Amazonia"
-    },
-
-    {
-      "q": "Which Arctic archipelago is home to Longyearbyen and the Global Seed Vault?",
-      "c": ["Svalbard", "Jan Mayen", "Faroe Islands", "Lofoten"],
+      "q": "Which Arctic archipelago houses the Global Seed Vault?",
+      "c": ["Svalbard", "Jan Mayen", "Faroe Islands", "Orkney"],
       "a": "Svalbard"
     },
     {
-      "q": "Which erupting geyser is a celebrated highlight along Iceland's Golden Circle?",
-      "c": ["Strokkur", "Goðafoss", "Hekla", "Askja"],
+      "q": "Which geyser erupts every few minutes in Iceland?",
+      "c": ["Strokkur", "Gullfoss", "Hekla", "Askja"],
       "a": "Strokkur"
     },
     {
-      "q": "What is the name of the snow-crowned volcano on the remote Arctic island of Jan Mayen?",
-      "c": ["Beerenberg", "Eyjafjallajökull", "Mount Esja", "Katla"],
-      "a": "Beerenberg"
-    },
-    {
-      "q": "Which Greenlandic icefjord is famous for massive cathedral-like icebergs calving into Disko Bay?",
-      "c": [
-        "Ilulissat Icefjord",
-        "Nuuk Fjord",
-        "Qaanaaq Sound",
-        "Scoresby Sund"
-      ],
-      "a": "Ilulissat Icefjord"
-    },
-    {
-      "q": "What do astronomers call the shimmering green-and-violet curtains of light dancing across the Arctic night sky?",
-      "c": [
-        "Aurora Borealis",
-        "Midnight Sun",
-        "Polar Mirage",
-        "Equatorial Constellations"
-      ],
-      "a": "Aurora Borealis"
-    },
-    {
-      "q": "Which iconic waterfall in North Iceland translates to 'Waterfall of the Gods'?",
-      "c": ["Goðafoss", "Gullfoss", "Skógafoss", "Dettifoss"],
-      "a": "Goðafoss"
-    },
-    {
-      "q": "Which colourful port in northern Norway serves as the gateway to the North Cape?",
-      "c": ["Honningsvåg", "Tromsø", "Bergen", "Narvik"],
-      "a": "Honningsvåg"
-    },
-    {
-      "q": "What is the capital city of Greenland where The Pearl Borealis begins?",
-      "c": ["Nuuk", "Ilulissat", "Qaanaaq", "Sisimiut"],
+      "q": "What is the capital city of Greenland?",
+      "c": ["Nuuk", "Ilulissat", "Qaanaaq", "Reykjavík"],
       "a": "Nuuk"
     },
     {
-      "q": "Which Arctic whale is famous for its long, spiral ivory tusk?",
-      "c": ["Narwhal", "Beluga", "Bowhead Whale", "Minke Whale"],
+      "q": "Which Arctic whale has a long spiral tusk?",
+      "c": ["Narwhal", "Beluga", "Orca", "Minke"],
       "a": "Narwhal"
     },
     {
-      "q": "What is the name of the ice-strengthened expedition vessel in The Pearl Borealis?",
+      "q": "What causes colorful curtains of light in Arctic skies?",
+      "c": ["Aurora Borealis", "Midnight Sun", "Trade Winds", "Sea Mist"],
+      "a": "Aurora Borealis"
+    },
+    {
+      "q": "Which Scottish loch is famous for its lighthouse and legend?",
+      "c": ["Loch Ness", "Loch Lomond", "Firth of Forth", "Scapa Flow"],
+      "a": "Loch Ness"
+    },
+    {
+      "q": "Which cliffs tower above Ireland's Atlantic coast?",
       "c": [
-        "Astoria Borealis",
-        "Astoria Selene",
-        "Astoria Amazonia",
-        "The Astoria"
+        "Cliffs of Moher",
+        "White Cliffs",
+        "Giant's Causeway",
+        "Neist Point"
       ],
-      "a": "Astoria Borealis"
+      "a": "Cliffs of Moher"
+    },
+    {
+      "q": "Which iconic harbor landmark defines Sydney?",
+      "c": ["Sydney Opera House", "Pulpit Rock", "Rialto Bridge", "Parthenon"],
+      "a": "Sydney Opera House"
+    },
+    {
+      "q": "Which French Polynesian island sits beside Tahiti?",
+      "c": ["Moorea", "Fiji", "Vanuatu", "New Caledonia"],
+      "a": "Moorea"
+    },
+    {
+      "q": "Which New Zealand fjord is famed for Mitre Peak?",
+      "c": ["Milford Sound", "Picton", "Baffin Bay", "Sognefjord"],
+      "a": "Milford Sound"
+    },
+    {
+      "q": "Which Antarctic channel is lined with sheer glacier walls?",
+      "c": [
+        "Lemaire Channel",
+        "Cook Strait",
+        "North Channel",
+        "English Channel"
+      ],
+      "a": "Lemaire Channel"
+    },
+    {
+      "q": "Which penguins breed in large colonies on South Georgia?",
+      "c": [
+        "King Penguins",
+        "Emperor Penguins",
+        "Galápagos Penguins",
+        "Fairy Penguins"
+      ],
+      "a": "King Penguins"
+    },
+    {
+      "q": "Which cliff overlooks Norway's Lysefjord near Stavanger?",
+      "c": ["Pulpit Rock", "Beerenberg", "Calton Hill", "Mount Etna"],
+      "a": "Pulpit Rock"
+    },
+    {
+      "q": "Which colorful waterfront canal is in Copenhagen?",
+      "c": ["Nyhavn", "Grand Canal", "Firth of Forth", "Disko Bay"],
+      "a": "Nyhavn"
+    },
+    {
+      "q": "What fossilized tree resin is treasured along the Baltic Sea?",
+      "c": ["Amber", "Sapphire", "Pearl", "Coral"],
+      "a": "Amber"
+    },
+    {
+      "q": "What is the name of our grand ocean liner?",
+      "c": ["The Astoria", "Astoria Selene", "Queen Mary", "Britannia"],
+      "a": "The Astoria"
+    },
+    {
+      "q": "Who are Claire's two traveling companions?",
+      "c": [
+        "Meera and Herbert",
+        "Evelyn and Arthur",
+        "Edward and Margaret",
+        "Leonard and Henry"
+      ],
+      "a": "Meera and Herbert"
     }
   ]
 }

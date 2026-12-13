@@ -2000,7 +2000,7 @@
         },
         {
           "id": "myk_s4_3",
-          "name": "Local Wine",
+          "name": "Local Grape Juice",
           "img": "public/hog/blue/ho/mykonos-018.png",
           "x": 440,
           "y": 286,
@@ -2125,7 +2125,7 @@
       "objects": [
         {
           "id": "ath_s3_0",
-          "name": "Wine",
+          "name": "Grape Juice",
           "img": "public/hog/blue/ho/athens-010.png",
           "x": 666,
           "y": 218,
