@@ -155,7 +155,7 @@
       "objects": [
         {
           "id": "prl_nuk_s4_0",
-          "name": "Elderflower Flute",
+          "name": "Cloudberry Fizz",
           "img": "public/hog/pearl/ho/nuuk-015.png",
           "x": 899,
           "y": 357,
@@ -738,7 +738,7 @@
         },
         {
           "id": "pnd_s3_3",
-          "name": "Dive Knife",
+          "name": "Dive Tool",
           "img": "public/hog/pearl/ho/pond-inlet-013.png",
           "x": 182,
           "y": 177,
@@ -1798,7 +1798,7 @@
         },
         {
           "id": "hon_s4_3",
-          "name": "Toast Goblet",
+          "name": "Lingonberry Punch",
           "img": "public/hog/pearl/ho/honningsvag-018.png",
           "x": 440,
           "y": 286,
@@ -2019,7 +2019,7 @@
       ]
     }
   ],
-  "svalbard_epilogue": [
+  "svalbard": [
     {
       "bg": "public/hog/pearl/backgrounds/svalbard-a.png",
       "objects": [

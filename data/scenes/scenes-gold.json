@@ -1,0 +1,1668 @@
+{
+  "alexandria": [
+    {
+      "bg": "public/hog/gold/backgrounds/alexandria-a.png",
+      "objects": [
+        {
+          "id": "alx_s1_0",
+          "name": "Citadel Postcard",
+          "img": "public/hog/gold/ho/alexandria-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "alx_s1_1",
+          "name": "Astoria Lifebuoy",
+          "img": "public/hog/gold/ho/alexandria-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "alx_s1_2",
+          "name": "Brass Spyglass",
+          "img": "public/hog/gold/ho/alexandria-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "alx_s1_3",
+          "name": "Leather Satchel",
+          "img": "public/hog/gold/ho/alexandria-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alx_s1_4",
+          "name": "Harbour Lantern",
+          "img": "public/hog/gold/ho/alexandria-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/alexandria-b.png",
+      "objects": [
+        {
+          "id": "alx_s2_0",
+          "name": "1899 Bulletin",
+          "img": "public/hog/gold/ho/alexandria-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "alx_s2_1",
+          "name": "Archive Box",
+          "img": "public/hog/gold/ho/alexandria-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "alx_s2_2",
+          "name": "Brass Globe",
+          "img": "public/hog/gold/ho/alexandria-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alx_s2_3",
+          "name": "Reading Glass",
+          "img": "public/hog/gold/ho/alexandria-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "alx_s2_4",
+          "name": "Papyrus Case",
+          "img": "public/hog/gold/ho/alexandria-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/alexandria-c.png",
+      "objects": [
+        {
+          "id": "alx_s3_0",
+          "name": "Meera's Sketch",
+          "img": "public/hog/gold/ho/alexandria-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "alx_s3_1",
+          "name": "Gas Desk Lamp",
+          "img": "public/hog/gold/ho/alexandria-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alx_s3_2",
+          "name": "Engraving Plate",
+          "img": "public/hog/gold/ho/alexandria-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "alx_s3_3",
+          "name": "Dip Pen & Ink",
+          "img": "public/hog/gold/ho/alexandria-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "alx_s3_4",
+          "name": "Printer's Proofs",
+          "img": "public/hog/gold/ho/alexandria-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/alexandria-d.png",
+      "objects": [
+        {
+          "id": "alx_s4_0",
+          "name": "Scarab Engraving",
+          "img": "public/hog/gold/ho/alexandria-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alx_s4_1",
+          "name": "Green Lamp",
+          "img": "public/hog/gold/ho/alexandria-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "alx_s4_2",
+          "name": "Red Compendium",
+          "img": "public/hog/gold/ho/alexandria-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "alx_s4_3",
+          "name": "Gold Bookmark",
+          "img": "public/hog/gold/ho/alexandria-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "alx_s4_4",
+          "name": "Archive Stamp",
+          "img": "public/hog/gold/ho/alexandria-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "suez_canal": [
+    {
+      "bg": "public/hog/gold/backgrounds/suez-canal-a.png",
+      "objects": [
+        {
+          "id": "psd_s1_0",
+          "name": "Signal Flags",
+          "img": "public/hog/gold/ho/suez-canal-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "psd_s1_1",
+          "name": "Brass Spyglass",
+          "img": "public/hog/gold/ho/suez-canal-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "psd_s1_2",
+          "name": "Citrus Basket",
+          "img": "public/hog/gold/ho/suez-canal-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "psd_s1_3",
+          "name": "Harbour Lantern",
+          "img": "public/hog/gold/ho/suez-canal-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psd_s1_4",
+          "name": "Flower Pot",
+          "img": "public/hog/gold/ho/suez-canal-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/suez-canal-b.png",
+      "objects": [
+        {
+          "id": "psd_s2_0",
+          "name": "Brass Theodolite",
+          "img": "public/hog/gold/ho/suez-canal-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "psd_s2_1",
+          "name": "Red Cargo Tag",
+          "img": "public/hog/gold/ho/suez-canal-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "psd_s2_2",
+          "name": "Pith Helmet",
+          "img": "public/hog/gold/ho/suez-canal-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psd_s2_3",
+          "name": "Ink & Brush",
+          "img": "public/hog/gold/ho/suez-canal-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "psd_s2_4",
+          "name": "Measuring Reel",
+          "img": "public/hog/gold/ho/suez-canal-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/suez-canal-c.png",
+      "objects": [
+        {
+          "id": "psd_s3_0",
+          "name": "Field Notebook",
+          "img": "public/hog/gold/ho/suez-canal-020.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "psd_s3_1",
+          "name": "Brass Scale",
+          "img": "public/hog/gold/ho/suez-canal-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psd_s3_2",
+          "name": "Green Desk Lamp",
+          "img": "public/hog/gold/ho/suez-canal-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "psd_s3_3",
+          "name": "Turquoise Inkwell",
+          "img": "public/hog/gold/ho/suez-canal-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "psd_s3_4",
+          "name": "Blue Chart",
+          "img": "public/hog/gold/ho/suez-canal-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/suez-canal-d.png",
+      "objects": [
+        {
+          "id": "psd_s4_0",
+          "name": "Canal Chart",
+          "img": "public/hog/gold/ho/suez-canal-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psd_s4_1",
+          "name": "Brass Coffee Pot",
+          "img": "public/hog/gold/ho/suez-canal-021.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "psd_s4_2",
+          "name": "Date Pastries",
+          "img": "public/hog/gold/ho/suez-canal-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "psd_s4_3",
+          "name": "Brass Dividers",
+          "img": "public/hog/gold/ho/suez-canal-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "psd_s4_4",
+          "name": "Navy Logbook",
+          "img": "public/hog/gold/ho/suez-canal-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "coral_coast": [
+    {
+      "bg": "public/hog/gold/backgrounds/coral-coast-a.png",
+      "objects": [
+        {
+          "id": "ssh_s1_0",
+          "name": "Snorkel Mask",
+          "img": "public/hog/gold/ho/coral-coast-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ssh_s1_1",
+          "name": "Coral Fan",
+          "img": "public/hog/gold/ho/coral-coast-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ssh_s1_2",
+          "name": "Fruit Platter",
+          "img": "public/hog/gold/ho/coral-coast-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ssh_s1_3",
+          "name": "Yellow Camera",
+          "img": "public/hog/gold/ho/coral-coast-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ssh_s1_4",
+          "name": "Striped Cushion",
+          "img": "public/hog/gold/ho/coral-coast-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/coral-coast-b.png",
+      "objects": [
+        {
+          "id": "ssh_s2_0",
+          "name": "Olive Oil Jar",
+          "img": "public/hog/gold/ho/coral-coast-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ssh_s2_1",
+          "name": "Spice Basket",
+          "img": "public/hog/gold/ho/coral-coast-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ssh_s2_2",
+          "name": "Ship Rope",
+          "img": "public/hog/gold/ho/coral-coast-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ssh_s2_3",
+          "name": "Model Dhow",
+          "img": "public/hog/gold/ho/coral-coast-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ssh_s2_4",
+          "name": "Brass Bell",
+          "img": "public/hog/gold/ho/coral-coast-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/coral-coast-c.png",
+      "objects": [
+        {
+          "id": "ssh_s3_0",
+          "name": "Scarab Signet",
+          "img": "public/hog/gold/ho/coral-coast-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ssh_s3_1",
+          "name": "Brass Astrolabe",
+          "img": "public/hog/gold/ho/coral-coast-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ssh_s3_2",
+          "name": "Red Wax Seal",
+          "img": "public/hog/gold/ho/coral-coast-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ssh_s3_3",
+          "name": "Turquoise Jars",
+          "img": "public/hog/gold/ho/coral-coast-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ssh_s3_4",
+          "name": "Merchant Ledger",
+          "img": "public/hog/gold/ho/coral-coast-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/coral-coast-d.png",
+      "objects": [
+        {
+          "id": "ssh_s4_0",
+          "name": "Diving Chart",
+          "img": "public/hog/gold/ho/coral-coast-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ssh_s4_1",
+          "name": "Silver Lamp",
+          "img": "public/hog/gold/ho/coral-coast-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ssh_s4_2",
+          "name": "Lemon Tarts",
+          "img": "public/hog/gold/ho/coral-coast-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ssh_s4_3",
+          "name": "Pearl Brooch",
+          "img": "public/hog/gold/ho/coral-coast-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ssh_s4_4",
+          "name": "Menu Card",
+          "img": "public/hog/gold/ho/coral-coast-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "petra": [
+    {
+      "bg": "public/hog/gold/backgrounds/petra-a.png",
+      "objects": [
+        {
+          "id": "aqb_s1_0",
+          "name": "Camel Figurine",
+          "img": "public/hog/gold/ho/petra-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aqb_s1_1",
+          "name": "Turquoise Canteen",
+          "img": "public/hog/gold/ho/petra-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aqb_s1_2",
+          "name": "Bedouin Scarf",
+          "img": "public/hog/gold/ho/petra-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aqb_s1_3",
+          "name": "Field Notebook",
+          "img": "public/hog/gold/ho/petra-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aqb_s1_4",
+          "name": "Sun Hat",
+          "img": "public/hog/gold/ho/petra-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/petra-b.png",
+      "objects": [
+        {
+          "id": "aqb_s2_0",
+          "name": "Woven Rug",
+          "img": "public/hog/gold/ho/petra-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aqb_s2_1",
+          "name": "Copper Lantern",
+          "img": "public/hog/gold/ho/petra-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "aqb_s2_2",
+          "name": "Spice Jar",
+          "img": "public/hog/gold/ho/petra-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aqb_s2_3",
+          "name": "Brass Bell",
+          "img": "public/hog/gold/ho/petra-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aqb_s2_4",
+          "name": "Caravan Chest",
+          "img": "public/hog/gold/ho/petra-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/petra-c.png",
+      "objects": [
+        {
+          "id": "aqb_s3_0",
+          "name": "Wax Tablet",
+          "img": "public/hog/gold/ho/petra-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aqb_s3_1",
+          "name": "Saffron Bowl",
+          "img": "public/hog/gold/ho/petra-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aqb_s3_2",
+          "name": "Brass Scale",
+          "img": "public/hog/gold/ho/petra-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aqb_s3_3",
+          "name": "Hanging Lantern",
+          "img": "public/hog/gold/ho/petra-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 62
+        },
+        {
+          "id": "aqb_s3_4",
+          "name": "Incense Burner",
+          "img": "public/hog/gold/ho/petra-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/petra-d.png",
+      "objects": [
+        {
+          "id": "aqb_s4_0",
+          "name": "Route Easel Map",
+          "img": "public/hog/gold/ho/petra-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aqb_s4_1",
+          "name": "Spiced Pastries",
+          "img": "public/hog/gold/ho/petra-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aqb_s4_2",
+          "name": "Silver Tea Tray",
+          "img": "public/hog/gold/ho/petra-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aqb_s4_3",
+          "name": "Lecture Pointer",
+          "img": "public/hog/gold/ho/petra-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aqb_s4_4",
+          "name": "Velvet Cushion",
+          "img": "public/hog/gold/ho/petra-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "luxor": [
+    {
+      "bg": "public/hog/gold/backgrounds/luxor-nile-a.png",
+      "objects": [
+        {
+          "id": "lux_s1_0",
+          "name": "Docking Maps",
+          "img": "public/hog/gold/ho/luxor-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "lux_s1_1",
+          "name": "Brass Lantern",
+          "img": "public/hog/gold/ho/luxor-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "lux_s1_2",
+          "name": "Cabin Key",
+          "img": "public/hog/gold/ho/luxor-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "lux_s1_3",
+          "name": "Riverboat Model",
+          "img": "public/hog/gold/ho/luxor-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lux_s1_4",
+          "name": "Bread Basket",
+          "img": "public/hog/gold/ho/luxor-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/luxor-nile-b.png",
+      "objects": [
+        {
+          "id": "lux_s2_0",
+          "name": "Balloon Pin",
+          "img": "public/hog/gold/ho/luxor-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "lux_s2_1",
+          "name": "Meera's Camera",
+          "img": "public/hog/gold/ho/luxor-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "lux_s2_2",
+          "name": "Flight Certificate",
+          "img": "public/hog/gold/ho/luxor-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lux_s2_3",
+          "name": "Brass Altimeter",
+          "img": "public/hog/gold/ho/luxor-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "lux_s2_4",
+          "name": "Silk Scarf",
+          "img": "public/hog/gold/ho/luxor-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/luxor-nile-c.png",
+      "objects": [
+        {
+          "id": "lux_s3_0",
+          "name": "Croissant Basket",
+          "img": "public/hog/gold/ho/luxor-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "lux_s3_1",
+          "name": "Writer's Journal",
+          "img": "public/hog/gold/ho/luxor-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lux_s3_2",
+          "name": "Mango Juice",
+          "img": "public/hog/gold/ho/luxor-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "lux_s3_3",
+          "name": "Binoculars",
+          "img": "public/hog/gold/ho/luxor-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "lux_s3_4",
+          "name": "Sun Hat",
+          "img": "public/hog/gold/ho/luxor-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/luxor-nile-d.png",
+      "objects": [
+        {
+          "id": "lux_s4_0",
+          "name": "Open Compendium",
+          "img": "public/hog/gold/ho/luxor-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lux_s4_1",
+          "name": "Rose Teapot",
+          "img": "public/hog/gold/ho/luxor-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "lux_s4_2",
+          "name": "Pistachio Tarts",
+          "img": "public/hog/gold/ho/luxor-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "lux_s4_3",
+          "name": "Fountain Pen",
+          "img": "public/hog/gold/ho/luxor-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "lux_s4_4",
+          "name": "Brass Bookmark",
+          "img": "public/hog/gold/ho/luxor-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "aswan": [
+    {
+      "bg": "public/hog/gold/backgrounds/aswan-a.png",
+      "objects": [
+        {
+          "id": "asw_s1_0",
+          "name": "High Tea Stand",
+          "img": "public/hog/gold/ho/aswan-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 58
+        },
+        {
+          "id": "asw_s1_1",
+          "name": "Rose Teapot",
+          "img": "public/hog/gold/ho/aswan-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "asw_s1_2",
+          "name": "Model Felucca",
+          "img": "public/hog/gold/ho/aswan-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "asw_s1_3",
+          "name": "Honey Tarts",
+          "img": "public/hog/gold/ho/aswan-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "asw_s1_4",
+          "name": "Silk Fan",
+          "img": "public/hog/gold/ho/aswan-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/aswan-b.png",
+      "objects": [
+        {
+          "id": "asw_s2_0",
+          "name": "1890s Nile Map",
+          "img": "public/hog/gold/ho/aswan-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "asw_s2_1",
+          "name": "Brass Compass",
+          "img": "public/hog/gold/ho/aswan-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "asw_s2_2",
+          "name": "Expedition Book",
+          "img": "public/hog/gold/ho/aswan-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "asw_s2_3",
+          "name": "Wall Sconce",
+          "img": "public/hog/gold/ho/aswan-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "asw_s2_4",
+          "name": "Archive Key",
+          "img": "public/hog/gold/ho/aswan-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/aswan-c.png",
+      "objects": [
+        {
+          "id": "asw_s3_0",
+          "name": "Specimen Chest",
+          "img": "public/hog/gold/ho/aswan-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "asw_s3_1",
+          "name": "Oil Lantern",
+          "img": "public/hog/gold/ho/aswan-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "asw_s3_2",
+          "name": "Camp Notebook",
+          "img": "public/hog/gold/ho/aswan-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "asw_s3_3",
+          "name": "Rolled Blueprint",
+          "img": "public/hog/gold/ho/aswan-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "asw_s3_4",
+          "name": "Canvas Canteen",
+          "img": "public/hog/gold/ho/aswan-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/aswan-d.png",
+      "objects": [
+        {
+          "id": "asw_s4_0",
+          "name": "Silver Tea Service",
+          "img": "public/hog/gold/ho/aswan-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "asw_s4_1",
+          "name": "Leather Journal",
+          "img": "public/hog/gold/ho/aswan-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "asw_s4_2",
+          "name": "Brass Telescope",
+          "img": "public/hog/gold/ho/aswan-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "asw_s4_3",
+          "name": "Rose Biscuit",
+          "img": "public/hog/gold/ho/aswan-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "asw_s4_4",
+          "name": "Nubian Basket",
+          "img": "public/hog/gold/ho/aswan-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "abu_simbel": [
+    {
+      "bg": "public/hog/gold/backgrounds/abu-simbel-a.png",
+      "objects": [
+        {
+          "id": "abs_s1_0",
+          "name": "Sun Hat",
+          "img": "public/hog/gold/ho/abu-simbel-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "abs_s1_1",
+          "name": "Pharaoh Statue",
+          "img": "public/hog/gold/ho/abu-simbel-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "abs_s1_2",
+          "name": "Travel Camera",
+          "img": "public/hog/gold/ho/abu-simbel-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "abs_s1_3",
+          "name": "Nubia Map",
+          "img": "public/hog/gold/ho/abu-simbel-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "abs_s1_4",
+          "name": "Water Bottle",
+          "img": "public/hog/gold/ho/abu-simbel-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/abu-simbel-b.png",
+      "objects": [
+        {
+          "id": "abs_s2_0",
+          "name": "Temple Guide",
+          "img": "public/hog/gold/ho/abu-simbel-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "abs_s2_1",
+          "name": "Ankh Amulet",
+          "img": "public/hog/gold/ho/abu-simbel-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "abs_s2_2",
+          "name": "Field Notebook",
+          "img": "public/hog/gold/ho/abu-simbel-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "abs_s2_3",
+          "name": "Brass Torch",
+          "img": "public/hog/gold/ho/abu-simbel-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "abs_s2_4",
+          "name": "Lotus Relief",
+          "img": "public/hog/gold/ho/abu-simbel-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/abu-simbel-c.png",
+      "objects": [
+        {
+          "id": "abs_s3_0",
+          "name": "Gilded Scarab",
+          "img": "public/hog/gold/ho/abu-simbel-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "abs_s3_1",
+          "name": "Cedar Chest",
+          "img": "public/hog/gold/ho/abu-simbel-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "abs_s3_2",
+          "name": "Turquoise Collar",
+          "img": "public/hog/gold/ho/abu-simbel-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "abs_s3_3",
+          "name": "Papyrus Dispatch",
+          "img": "public/hog/gold/ho/abu-simbel-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "abs_s3_4",
+          "name": "Bronze Brazier",
+          "img": "public/hog/gold/ho/abu-simbel-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/abu-simbel-d.png",
+      "objects": [
+        {
+          "id": "abs_s4_0",
+          "name": "Open Compendium",
+          "img": "public/hog/gold/ho/abu-simbel-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "abs_s4_1",
+          "name": "Flight Ticket",
+          "img": "public/hog/gold/ho/abu-simbel-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "abs_s4_2",
+          "name": "Writer's Pad",
+          "img": "public/hog/gold/ho/abu-simbel-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "abs_s4_3",
+          "name": "Nile Postcard",
+          "img": "public/hog/gold/ho/abu-simbel-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "abs_s4_4",
+          "name": "Travel Scarf",
+          "img": "public/hog/gold/ho/abu-simbel-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "giza": [
+    {
+      "bg": "public/hog/gold/backgrounds/giza-a.png",
+      "objects": [
+        {
+          "id": "ask_s1_0",
+          "name": "Egypt Guidebook",
+          "img": "public/hog/gold/ho/giza-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ask_s1_1",
+          "name": "Hibiscus Soda",
+          "img": "public/hog/gold/ho/giza-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ask_s1_2",
+          "name": "Striped Parasol",
+          "img": "public/hog/gold/ho/giza-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "ask_s1_3",
+          "name": "Vintage Camera",
+          "img": "public/hog/gold/ho/giza-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ask_s1_4",
+          "name": "Straw Tote Bag",
+          "img": "public/hog/gold/ho/giza-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/giza-b.png",
+      "objects": [
+        {
+          "id": "ask_s2_0",
+          "name": "Pyramid Model",
+          "img": "public/hog/gold/ho/giza-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ask_s2_1",
+          "name": "Surveyor Rod",
+          "img": "public/hog/gold/ho/giza-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 86
+        },
+        {
+          "id": "ask_s2_2",
+          "name": "Painted Amphora",
+          "img": "public/hog/gold/ho/giza-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ask_s2_3",
+          "name": "Field Satchel",
+          "img": "public/hog/gold/ho/giza-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ask_s2_4",
+          "name": "Plumb Bob",
+          "img": "public/hog/gold/ho/giza-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/giza-c.png",
+      "objects": [
+        {
+          "id": "ask_s3_0",
+          "name": "Scarab Drawing",
+          "img": "public/hog/gold/ho/giza-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ask_s3_1",
+          "name": "Turquoise Beads",
+          "img": "public/hog/gold/ho/giza-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ask_s3_2",
+          "name": "Pigment Bowls",
+          "img": "public/hog/gold/ho/giza-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ask_s3_3",
+          "name": "Brass Loupe",
+          "img": "public/hog/gold/ho/giza-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ask_s3_4",
+          "name": "Caravan Map",
+          "img": "public/hog/gold/ho/giza-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/giza-d.png",
+      "objects": [
+        {
+          "id": "ask_s4_0",
+          "name": "Rosewater Stand",
+          "img": "public/hog/gold/ho/giza-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ask_s4_1",
+          "name": "Porcelain Teapot",
+          "img": "public/hog/gold/ho/giza-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ask_s4_2",
+          "name": "Crimson Atlas",
+          "img": "public/hog/gold/ho/giza-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ask_s4_3",
+          "name": "Floral Teacup",
+          "img": "public/hog/gold/ho/giza-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ask_s4_4",
+          "name": "Saffron Shawl",
+          "img": "public/hog/gold/ho/giza-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/gold/backgrounds/giza-e.png",
+      "objects": [
+        {
+          "id": "giz_s5_0",
+          "name": "gold scarab",
+          "img": "public/hog/gold/ho/giza-020.png",
+          "x": 220,
+          "y": 210,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "giz_s5_1",
+          "name": "Brass Star-Finder",
+          "img": "public/hog/gold/ho/giza-021.png",
+          "x": 450,
+          "y": 310,
+          "w": 74,
+          "h": 58
+        },
+        {
+          "id": "giz_s5_2",
+          "name": "Cedar Relic Box",
+          "img": "public/hog/gold/ho/giza-022.png",
+          "x": 690,
+          "y": 240,
+          "w": 76,
+          "h": 60
+        },
+        {
+          "id": "giz_s5_3",
+          "name": "Uncharted Folio",
+          "img": "public/hog/gold/ho/giza-023.png",
+          "x": 880,
+          "y": 360,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "giz_s5_4",
+          "name": "Silk Compass Wrap",
+          "img": "public/hog/gold/ho/giza-024.png",
+          "x": 320,
+          "y": 420,
+          "w": 74,
+          "h": 56
+        }
+      ]
+    }
+  ]
+}

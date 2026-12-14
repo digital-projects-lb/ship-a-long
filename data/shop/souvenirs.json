@@ -2602,5 +2602,745 @@
       "type": "points",
       "image": "public/shop/amber/souvenirs/lofoten-04.png"
     }
+  ],
+  "suez_canal": [
+    {
+      "id": "psd_duck",
+      "name": "Suez Sailor Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-duck.png"
+    },
+    {
+      "id": "psd_item_1",
+      "name": "Canal Brass Compass",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-compass.png"
+    },
+    {
+      "id": "psd_item_2",
+      "name": "Lighthouse Lantern",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-lantern.png"
+    },
+    {
+      "id": "psd_item_3",
+      "name": "Cardamom Dallah Pot",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-dallah.png"
+    },
+    {
+      "id": "psd_item_4",
+      "name": "Port Said Postcard Set",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-postcards.png"
+    }
+  ],
+  "giza": [
+    {
+      "id": "ask_item_1",
+      "name": "Alabaster Pyramid",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-pyramid.png"
+    },
+    {
+      "id": "ask_item_2",
+      "name": "Turquoise Bead Necklace",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-beads.png"
+    },
+    {
+      "id": "ask_duck",
+      "name": "Pyramid Explorer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-duck.png"
+    },
+    {
+      "id": "ask_item_3",
+      "name": "Papyrus Bookmark",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-bookmark.png"
+    },
+    {
+      "id": "ask_item_4",
+      "name": "Rosewater Biscuit Tin",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-tin.png"
+    }
+  ],
+  "coral_coast": [
+    {
+      "id": "ssh_item_1",
+      "name": "Coral Reef Snow Globe",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-globe.png"
+    },
+    {
+      "id": "ssh_item_2",
+      "name": "Model Red Sea Dhow",
+      "price": 700,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-dhow.png"
+    },
+    {
+      "id": "ssh_item_3",
+      "name": "Sinai Sea Salt Jar",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-salt.png"
+    },
+    {
+      "id": "ssh_duck",
+      "name": "Sinai Snorkel Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-duck.png"
+    },
+    {
+      "id": "ssh_item_4",
+      "name": "Woven Beach Tote",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-tote.png"
+    }
+  ],
+  "petra": [
+    {
+      "id": "aqb_duck",
+      "name": "Petra Caravan Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-duck.png"
+    },
+    {
+      "id": "aqb_item_1",
+      "name": "Sand-Art Bottle",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-sandbottle.png"
+    },
+    {
+      "id": "aqb_item_2",
+      "name": "Rose-Sandstone Camel",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-camel.png"
+    },
+    {
+      "id": "aqb_item_3",
+      "name": "Saffron & Sumac Box",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-spices.png"
+    },
+    {
+      "id": "aqb_item_4",
+      "name": "Bedouin Woven Scarf",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-scarf.png"
+    }
+  ],
+  "karnak": [
+    {
+      "id": "saf_item_1",
+      "name": "Mini Karnak Obelisk",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/saf-obelisk.png"
+    },
+    {
+      "id": "saf_item_2",
+      "name": "Scribe's Reed Pen Set",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/saf-pens.png"
+    },
+    {
+      "id": "saf_duck",
+      "name": "Karnak Scribe Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/saf-duck.png"
+    },
+    {
+      "id": "saf_item_3",
+      "name": "Lapis Scarab Paperweight",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/saf-scarab.png"
+    },
+    {
+      "id": "saf_item_4",
+      "name": "Hibiscus Tea Caddy",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/saf-tea.png"
+    }
+  ],
+  "luxor": [
+    {
+      "id": "lux_item_1",
+      "name": "Hot-Air Balloon Ornament",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-balloon.png"
+    },
+    {
+      "id": "lux_item_2",
+      "name": "Astoria Selene Model",
+      "price": 750,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-ship.png"
+    },
+    {
+      "id": "lux_item_3",
+      "name": "Cartouche Silver Pendant",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-cartouche.png"
+    },
+    {
+      "id": "lux_duck",
+      "name": "Balloon Pilot Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-duck.png"
+    },
+    {
+      "id": "lux_item_4",
+      "name": "Painted Papyrus Scroll",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-papyrus.png"
+    }
+  ],
+  "esna": [
+    {
+      "id": "esn_duck",
+      "name": "River Lock Captain Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/esn-duck.png"
+    },
+    {
+      "id": "esn_item_1",
+      "name": "Turquoise Faience Scarab",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/esn-scarab.png"
+    },
+    {
+      "id": "esn_item_2",
+      "name": "Zodiac Relief Plaque",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/esn-zodiac.png"
+    },
+    {
+      "id": "esn_item_3",
+      "name": "Lotus Oil Lamp",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/esn-lamp.png"
+    },
+    {
+      "id": "esn_item_4",
+      "name": "Woven Palm Basket",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/esn-basket.png"
+    }
+  ],
+  "edfu": [
+    {
+      "id": "edf_item_1",
+      "name": "Horus Falcon Figurine",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/edf-falcon.png"
+    },
+    {
+      "id": "edf_item_2",
+      "name": "Sacred Solar Barque",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/edf-barque.png"
+    },
+    {
+      "id": "edf_duck",
+      "name": "Edfu Falcon Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/edf-duck.png"
+    },
+    {
+      "id": "edf_item_3",
+      "name": "Citrus Semolina Tin",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/edf-tin.png"
+    },
+    {
+      "id": "edf_item_4",
+      "name": "Carriage Brass Bell",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/edf-bell.png"
+    }
+  ],
+  "kom_ombo": [
+    {
+      "id": "kom_item_1",
+      "name": "Twin Temple Medallion",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/kom-medallion.png"
+    },
+    {
+      "id": "kom_item_2",
+      "name": "Sobek Crocodile Carving",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/kom-crocodile.png"
+    },
+    {
+      "id": "kom_item_3",
+      "name": "Nilometer Brass Ruler",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/kom-ruler.png"
+    },
+    {
+      "id": "kom_duck",
+      "name": "Nile Navigator Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/kom-duck.png"
+    },
+    {
+      "id": "kom_item_4",
+      "name": "Nubian Spice Mortar",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/kom-mortar.png"
+    }
+  ],
+  "aswan": [
+    {
+      "id": "asw_duck",
+      "name": "Old Cataract High Tea Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-duck.png"
+    },
+    {
+      "id": "asw_item_1",
+      "name": "White-Sailed Felucca Model",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-felucca.png"
+    },
+    {
+      "id": "asw_item_2",
+      "name": "Edwardian Rose Teacup",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-teacup.png"
+    },
+    {
+      "id": "asw_item_3",
+      "name": "Pink Granite Scarab",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-scarab.png"
+    },
+    {
+      "id": "asw_item_4",
+      "name": "Pistachio & Honey Tin",
+      "price": 410,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-pistachio.png"
+    }
+  ],
+  "abu_simbel": [
+    {
+      "id": "abs_item_1",
+      "name": "Cliffside Temple Relief",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-relief.png"
+    },
+    {
+      "id": "abs_item_2",
+      "name": "Sun-Ray Brass Sundial",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-sundial.png"
+    },
+    {
+      "id": "abs_duck",
+      "name": "Nubian Sun Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-duck.png"
+    },
+    {
+      "id": "abs_item_3",
+      "name": "Lapis & Gold Collar Pin",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-pin.png"
+    },
+    {
+      "id": "abs_item_4",
+      "name": "Lake Nasser Postcards",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-postcards.png"
+    }
+  ],
+  "alexandria": [
+    {
+      "id": "alx_item_1",
+      "name": "Qaitbay Citadel Globe",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-globe.png"
+    },
+    {
+      "id": "alx_item_2",
+      "name": "Pharos Lighthouse Lamp",
+      "price": 660,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-lamp.png"
+    },
+    {
+      "id": "alx_item_3",
+      "name": "1899 Scarab Print",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-print.png"
+    },
+    {
+      "id": "alx_duck",
+      "name": "Alexandria Scholar Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-duck.png"
+    },
+    {
+      "id": "alx_item_4",
+      "name": "Library Brass Bookmark",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-bookmark.png"
+    }
+  ],
+  "jamaica": [
+    {
+      "id": "jam_duck",
+      "name": "Kingston Steel-Drum Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-duck.png"
+    },
+    {
+      "id": "jam_item_1",
+      "name": "Blue Mountain Coffee Tin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-coffee.png"
+    },
+    {
+      "id": "jam_item_2",
+      "name": "Mini Silver Steelpan",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-steelpan.png"
+    },
+    {
+      "id": "jam_item_3",
+      "name": "Hummingbird Brooch Pin",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-pin.png"
+    },
+    {
+      "id": "jam_item_4",
+      "name": "Kingston Harbour Postcards",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-postcards.png"
+    }
+  ],
+  "aruba": [
+    {
+      "id": "aru_item_1",
+      "name": "California Lighthouse Model",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-lighthouse.png"
+    },
+    {
+      "id": "aru_item_2",
+      "name": "Divi-Divi Tree Carving",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-tree.png"
+    },
+    {
+      "id": "aru_duck",
+      "name": "Aruba Trade-Wind Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-duck.png"
+    },
+    {
+      "id": "aru_item_3",
+      "name": "Jade Sea-Glass Bottle",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-seaglass.png"
+    },
+    {
+      "id": "aru_item_4",
+      "name": "Brass Horizon Sundial",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-sundial.png"
+    }
+  ],
+  "curacao": [
+    {
+      "id": "cur_item_1",
+      "name": "Willemstad Canal House",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-house.png"
+    },
+    {
+      "id": "cur_item_2",
+      "name": "Delft Blue Windmill Tile",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-tile.png"
+    },
+    {
+      "id": "cur_item_3",
+      "name": "Stroopwafel Bakery Tin",
+      "price": 410,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-tin.png"
+    },
+    {
+      "id": "cur_duck",
+      "name": "Cura\u00e7ao Harbour Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-duck.png"
+    },
+    {
+      "id": "cur_item_4",
+      "name": "Brass Armillary Globe",
+      "price": 660,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-globe.png"
+    }
+  ],
+  "bonaire": [
+    {
+      "id": "bon_duck",
+      "name": "Bonaire Flamingo Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-duck.png"
+    },
+    {
+      "id": "bon_item_1",
+      "name": "Pink Salt Crystal Jar",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-salt.png"
+    },
+    {
+      "id": "bon_item_2",
+      "name": "Coral Reef Snow Globe",
+      "price": 570,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-globe.png"
+    },
+    {
+      "id": "bon_item_3",
+      "name": "Rose Flamingo Figurine",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-flamingo.png"
+    },
+    {
+      "id": "bon_item_4",
+      "name": "Equatorial Constellations Star Map",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-starmap.png"
+    }
+  ],
+  "santarem": [
+    {
+      "id": "san_item_1",
+      "name": "Meeting of Waters Flask",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-flask.png"
+    },
+    {
+      "id": "san_item_2",
+      "name": "Astoria Amazonia Model",
+      "price": 750,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-ship.png"
+    },
+    {
+      "id": "san_duck",
+      "name": "Amazon River Pilot Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-duck.png"
+    },
+    {
+      "id": "san_item_3",
+      "name": "Mini Choro Acoustic Guitar",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-guitar.png"
+    },
+    {
+      "id": "san_item_4",
+      "name": "Woven Mini Hammock",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-hammock.png"
+    }
+  ],
+  "alter_chao": [
+    {
+      "id": "alt_item_1",
+      "name": "Blue Morpho Glass Frame",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-butterfly.png"
+    },
+    {
+      "id": "alt_item_2",
+      "name": "Carved River Canoe",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-canoe.png"
+    },
+    {
+      "id": "alt_item_3",
+      "name": "Amazon Fruit Watercolour",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-painting.png"
+    },
+    {
+      "id": "alt_duck",
+      "name": "Lago Verde Explorer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-duck.png"
+    },
+    {
+      "id": "alt_item_4",
+      "name": "Woven Palm Basket",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-basket.png"
+    }
+  ],
+  "manaus": [
+    {
+      "id": "man_duck",
+      "name": "Manaus Canopy Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-duck.png"
+    },
+    {
+      "id": "man_item_1",
+      "name": "Teatro Amazonas Music Box",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-musicbox.png"
+    },
+    {
+      "id": "man_item_2",
+      "name": "Scarlet Macaw Carving",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-macaw.png"
+    },
+    {
+      "id": "man_item_3",
+      "name": "Amazonian Cacao Tin",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-cacao.png"
+    },
+    {
+      "id": "man_item_4",
+      "name": "Mother-of-Pearl Opera Glasses",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-glasses.png"
+    }
+  ],
+  "machu_picchu": [
+    {
+      "id": "mac_item_1",
+      "name": "Carved Intihuatana Stone",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-stone.png"
+    },
+    {
+      "id": "mac_item_2",
+      "name": "Woven Alpaca Scarf",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-scarf.png"
+    },
+    {
+      "id": "mac_duck",
+      "name": "Andean Sun-Stone Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-duck.png"
+    },
+    {
+      "id": "mac_item_3",
+      "name": "Brass Solis Dial Replica",
+      "price": 740,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-dial.png"
+    },
+    {
+      "id": "mac_item_4",
+      "name": "Andean Llama Figurine",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-llama.png"
+    }
   ]
 }

@@ -770,7 +770,7 @@
         },
         {
           "id": "psa_s4_1",
-          "name": "Canap\u00e9",
+          "name": "Canapé",
           "img": "public/hog/blue/ho/pisa-016.png",
           "x": 331,
           "y": 420,
@@ -797,7 +797,7 @@
         },
         {
           "id": "psa_s4_4",
-          "name": "Carafe",
+          "name": "Sicilian Orange Carafe",
           "img": "public/hog/blue/ho/pisa-019.png",
           "x": 667,
           "y": 229,
@@ -1478,7 +1478,7 @@
         },
         {
           "id": "ven_s2_1",
-          "name": "Bottle",
+          "name": "Elderflower Cordial",
           "img": "public/hog/blue/ho/venice-006.png",
           "x": 705,
           "y": 212,
@@ -1537,7 +1537,7 @@
         },
         {
           "id": "ven_s3_2",
-          "name": "Goblet",
+          "name": "Murano Water Goblet",
           "img": "public/hog/blue/ho/venice-012.png",
           "x": 325,
           "y": 414,
@@ -1798,7 +1798,7 @@
         },
         {
           "id": "oly_s4_3",
-          "name": "Drink Shaker",
+          "name": "Honey-Lemonade Pitcher",
           "img": "public/hog/blue/ho/olympia-018.png",
           "x": 440,
           "y": 286,
@@ -2043,7 +2043,7 @@
         },
         {
           "id": "ath_s1_2",
-          "name": "Panth\u00e9on",
+          "name": "Panthéon",
           "img": "public/hog/blue/ho/athens-002.png",
           "x": 699,
           "y": 236,

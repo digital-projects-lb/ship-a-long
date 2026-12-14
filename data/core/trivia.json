@@ -86,7 +86,7 @@
       "a": "Cliffs of Moher"
     },
     {
-      "q": "Which iconic harbor landmark defines Sydney?",
+      "q": "Which iconic harbour landmark defines Sydney?",
       "c": ["Sydney Opera House", "Pulpit Rock", "Rialto Bridge", "Parthenon"],
       "a": "Sydney Opera House"
     },
@@ -141,7 +141,7 @@
       "a": "The Astoria"
     },
     {
-      "q": "Who are Claire's two traveling companions?",
+      "q": "Who are Claire's two travelling companions?",
       "c": [
         "Meera and Herbert",
         "Evelyn and Arthur",

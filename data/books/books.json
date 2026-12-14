@@ -43,6 +43,18 @@
       "name": "The Amber Chronicle",
       "image": "public/ui/book/cover-amber.png",
       "file": "data/books/book-amber.json"
+    },
+    {
+      "id": "novel_solis",
+      "name": "The Solis Chronicle",
+      "image": "public/ui/book/cover-solis.png",
+      "file": "data/books/book-solis.json"
+    },
+    {
+      "id": "novel_gold",
+      "name": "The Gold Chronicle",
+      "image": "public/ui/book/cover-gold.png",
+      "file": "data/books/book-gold.json"
     }
   ]
 }

@@ -59,6 +59,26 @@
       "parkers": "Arthur and Leonard are hosting a Baltic Deck Shuffleboard match at 15:00 as we sail toward Stockholm!",
       "gentlemen": "Henry explained how seventeenth-century Hanseatic navigators polished Baltic amber into optical lenses; Leonard spotted a sea eagle first.",
       "weather": "Crisp Nordic sunshine, 17\u00b0C, mirror-calm fjords, and long golden Baltic evenings."
+    },
+    "gold": {
+      "title": "The Gold Chronicle",
+      "vessel": "The Astoria & Astoria Gold",
+      "attire": "Desert Linen & Evening Gold",
+      "privilege": "Invitation-Only Terrace High Tea at the Old Cataract overlooking Elephantine Island.",
+      "edward": "Warm cardamom-and-fig mille-feuille paired with rosewater pistachio tarts.",
+      "parkers": "Evelyn and Margaret are hosting Nile felucca watercolour sketching on the sun deck.",
+      "gentlemen": "Arthur and Leonard are comparing 1898 Admiralty soundings with Nile nilometer readings.",
+      "weather": "Clear desert skies, 26°C, gentle northerly Nile trade breeze."
+    },
+    "solis": {
+      "title": "The Solis Chronicle",
+      "vessel": "The Astoria & Astoria Amazonia",
+      "attire": "Tropical Resort Linen",
+      "privilege": "Equatorial Constellation Stargazing with brass deck telescopes on the upper sun deck.",
+      "edward": "Freshly baked pão de queijo with chilled passionfruit-ginger punch.",
+      "parkers": "Margaret and Evelyn are sharing tropical star myths in the Palm Court Lounge.",
+      "gentlemen": "Arthur and Leonard are plotting equatorial noon shadow angles along the Amazon confluence.",
+      "weather": "Warm tropical sunshine, 29°C, light Caribbean and river trade winds."
     }
   },
   "menus": {

@@ -1,0 +1,1668 @@
+{
+  "jamaica": [
+    {
+      "bg": "public/hog/solis/backgrounds/jamaica-a.png",
+      "objects": [
+        {
+          "id": "jam_s1_0",
+          "name": "Solis Compass",
+          "img": "public/hog/solis/ho/jamaica-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "jam_s1_1",
+          "name": "Mahogany Case",
+          "img": "public/hog/solis/ho/jamaica-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "jam_s1_2",
+          "name": "Star Almanac",
+          "img": "public/hog/solis/ho/jamaica-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "jam_s1_3",
+          "name": "Green Desk Lamp",
+          "img": "public/hog/solis/ho/jamaica-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jam_s1_4",
+          "name": "Brass Globe",
+          "img": "public/hog/solis/ho/jamaica-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/jamaica-b.png",
+      "objects": [
+        {
+          "id": "jam_s2_0",
+          "name": "Brass Heliostat",
+          "img": "public/hog/solis/ho/jamaica-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "jam_s2_1",
+          "name": "Field Notebook",
+          "img": "public/hog/solis/ho/jamaica-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "jam_s2_2",
+          "name": "Sky Chart",
+          "img": "public/hog/solis/ho/jamaica-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jam_s2_3",
+          "name": "Tree Fern Pin",
+          "img": "public/hog/solis/ho/jamaica-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "jam_s2_4",
+          "name": "Brass Plumb Bob",
+          "img": "public/hog/solis/ho/jamaica-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/jamaica-c.png",
+      "objects": [
+        {
+          "id": "jam_s3_0",
+          "name": "Coffee Cup",
+          "img": "public/hog/solis/ho/jamaica-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "jam_s3_1",
+          "name": "Hibiscus Flower",
+          "img": "public/hog/solis/ho/jamaica-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jam_s3_2",
+          "name": "Hummingbird Pin",
+          "img": "public/hog/solis/ho/jamaica-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "jam_s3_3",
+          "name": "Route Sketch",
+          "img": "public/hog/solis/ho/jamaica-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "jam_s3_4",
+          "name": "Straw Sun Hat",
+          "img": "public/hog/solis/ho/jamaica-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/jamaica-d.png",
+      "objects": [
+        {
+          "id": "jam_s4_0",
+          "name": "Steel Drum",
+          "img": "public/hog/solis/ho/jamaica-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jam_s4_1",
+          "name": "Pineapple Punch",
+          "img": "public/hog/solis/ho/jamaica-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "jam_s4_2",
+          "name": "Star Chart",
+          "img": "public/hog/solis/ho/jamaica-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "jam_s4_3",
+          "name": "Paper Lantern",
+          "img": "public/hog/solis/ho/jamaica-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "jam_s4_4",
+          "name": "Silk Scarf",
+          "img": "public/hog/solis/ho/jamaica-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "aruba": [
+    {
+      "bg": "public/hog/solis/backgrounds/aruba-a.png",
+      "objects": [
+        {
+          "id": "aru_s1_0",
+          "name": "Bronze Plaque",
+          "img": "public/hog/solis/ho/aruba-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aru_s1_1",
+          "name": "Sun Hat",
+          "img": "public/hog/solis/ho/aruba-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aru_s1_2",
+          "name": "Lighthouse Key",
+          "img": "public/hog/solis/ho/aruba-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aru_s1_3",
+          "name": "Brass Spyglass",
+          "img": "public/hog/solis/ho/aruba-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aru_s1_4",
+          "name": "Aloe Canteen",
+          "img": "public/hog/solis/ho/aruba-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/aruba-b.png",
+      "objects": [
+        {
+          "id": "aru_s2_0",
+          "name": "Signal Mirror",
+          "img": "public/hog/solis/ho/aruba-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aru_s2_1",
+          "name": "Salt Ledger",
+          "img": "public/hog/solis/ho/aruba-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aru_s2_2",
+          "name": "Jade Sea Glass",
+          "img": "public/hog/solis/ho/aruba-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aru_s2_3",
+          "name": "Brass Sundial",
+          "img": "public/hog/solis/ho/aruba-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aru_s2_4",
+          "name": "Canvas Bag",
+          "img": "public/hog/solis/ho/aruba-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/aruba-c.png",
+      "objects": [
+        {
+          "id": "aru_s3_0",
+          "name": "Angle Sketch",
+          "img": "public/hog/solis/ho/aruba-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aru_s3_1",
+          "name": "Conch Shell",
+          "img": "public/hog/solis/ho/aruba-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aru_s3_2",
+          "name": "Brass Protractor",
+          "img": "public/hog/solis/ho/aruba-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aru_s3_3",
+          "name": "Vintage Camera",
+          "img": "public/hog/solis/ho/aruba-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aru_s3_4",
+          "name": "Aruba Postcard",
+          "img": "public/hog/solis/ho/aruba-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/aruba-d.png",
+      "objects": [
+        {
+          "id": "aru_s4_0",
+          "name": "Deck Telescope",
+          "img": "public/hog/solis/ho/aruba-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aru_s4_1",
+          "name": "Plantain Crisps",
+          "img": "public/hog/solis/ho/aruba-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aru_s4_2",
+          "name": "Star Guide",
+          "img": "public/hog/solis/ho/aruba-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aru_s4_3",
+          "name": "Evening Shawl",
+          "img": "public/hog/solis/ho/aruba-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aru_s4_4",
+          "name": "Brass Lantern",
+          "img": "public/hog/solis/ho/aruba-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 58
+        }
+      ]
+    }
+  ],
+  "curacao": [
+    {
+      "bg": "public/hog/solis/backgrounds/curacao-a.png",
+      "objects": [
+        {
+          "id": "cur_s1_0",
+          "name": "Mango Basket",
+          "img": "public/hog/solis/ho/curacao-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "cur_s1_1",
+          "name": "Spice Jar",
+          "img": "public/hog/solis/ho/curacao-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "cur_s1_2",
+          "name": "Bridge Postcard",
+          "img": "public/hog/solis/ho/curacao-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "cur_s1_3",
+          "name": "Woven Tote",
+          "img": "public/hog/solis/ho/curacao-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "cur_s1_4",
+          "name": "Dutch Bell",
+          "img": "public/hog/solis/ho/curacao-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/curacao-b.png",
+      "objects": [
+        {
+          "id": "cur_s2_0",
+          "name": "Armillary Sphere",
+          "img": "public/hog/solis/ho/curacao-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "cur_s2_1",
+          "name": "Telegraph Note",
+          "img": "public/hog/solis/ho/curacao-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "cur_s2_2",
+          "name": "Green Desk Lamp",
+          "img": "public/hog/solis/ho/curacao-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "cur_s2_3",
+          "name": "Inkwell & Quill",
+          "img": "public/hog/solis/ho/curacao-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "cur_s2_4",
+          "name": "Nautical Almanac",
+          "img": "public/hog/solis/ho/curacao-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/curacao-c.png",
+      "objects": [
+        {
+          "id": "cur_s3_0",
+          "name": "Stroopwafels",
+          "img": "public/hog/solis/ho/curacao-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "cur_s3_1",
+          "name": "Tamarind Glass",
+          "img": "public/hog/solis/ho/curacao-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "cur_s3_2",
+          "name": "Delft Tile",
+          "img": "public/hog/solis/ho/curacao-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "cur_s3_3",
+          "name": "Harbour Chart",
+          "img": "public/hog/solis/ho/curacao-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "cur_s3_4",
+          "name": "Brass Magnifier",
+          "img": "public/hog/solis/ho/curacao-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/curacao-d.png",
+      "objects": [
+        {
+          "id": "cur_s4_0",
+          "name": "Blue Citrus Float",
+          "img": "public/hog/solis/ho/curacao-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "cur_s4_1",
+          "name": "Passionfruit Drink",
+          "img": "public/hog/solis/ho/curacao-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "cur_s4_2",
+          "name": "Trivia Cards",
+          "img": "public/hog/solis/ho/curacao-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "cur_s4_3",
+          "name": "Lime Garnish",
+          "img": "public/hog/solis/ho/curacao-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "cur_s4_4",
+          "name": "Pearl Brooch",
+          "img": "public/hog/solis/ho/curacao-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "bonaire": [
+    {
+      "bg": "public/hog/solis/backgrounds/bonaire-a.png",
+      "objects": [
+        {
+          "id": "bon_s1_0",
+          "name": "Flamingo Pin",
+          "img": "public/hog/solis/ho/bonaire-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "bon_s1_1",
+          "name": "Salt Crystal Jar",
+          "img": "public/hog/solis/ho/bonaire-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "bon_s1_2",
+          "name": "Obelisk Sketch",
+          "img": "public/hog/solis/ho/bonaire-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "bon_s1_3",
+          "name": "Sun Hat",
+          "img": "public/hog/solis/ho/bonaire-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bon_s1_4",
+          "name": "Binoculars",
+          "img": "public/hog/solis/ho/bonaire-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/bonaire-b.png",
+      "objects": [
+        {
+          "id": "bon_s2_0",
+          "name": "Marble Sundial",
+          "img": "public/hog/solis/ho/bonaire-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "bon_s2_1",
+          "name": "Brass Transit",
+          "img": "public/hog/solis/ho/bonaire-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "bon_s2_2",
+          "name": "Survey Notebook",
+          "img": "public/hog/solis/ho/bonaire-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bon_s2_3",
+          "name": "Tide Ruler",
+          "img": "public/hog/solis/ho/bonaire-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 76
+        },
+        {
+          "id": "bon_s2_4",
+          "name": "Coral Branch",
+          "img": "public/hog/solis/ho/bonaire-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/bonaire-c.png",
+      "objects": [
+        {
+          "id": "bon_s3_0",
+          "name": "Reef Guide",
+          "img": "public/hog/solis/ho/bonaire-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "bon_s3_1",
+          "name": "Parrotfish Pin",
+          "img": "public/hog/solis/ho/bonaire-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bon_s3_2",
+          "name": "Snorkel Mask",
+          "img": "public/hog/solis/ho/bonaire-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "bon_s3_3",
+          "name": "Sea Fan",
+          "img": "public/hog/solis/ho/bonaire-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "bon_s3_4",
+          "name": "Waterproof Camera",
+          "img": "public/hog/solis/ho/bonaire-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/bonaire-d.png",
+      "objects": [
+        {
+          "id": "bon_s4_0",
+          "name": "Star Painting",
+          "img": "public/hog/solis/ho/bonaire-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bon_s4_1",
+          "name": "Paint Palette",
+          "img": "public/hog/solis/ho/bonaire-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "bon_s4_2",
+          "name": "Silver Teapot",
+          "img": "public/hog/solis/ho/bonaire-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "bon_s4_3",
+          "name": "Navigator Diary",
+          "img": "public/hog/solis/ho/bonaire-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "bon_s4_4",
+          "name": "Deck Lantern",
+          "img": "public/hog/solis/ho/bonaire-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 58
+        }
+      ]
+    }
+  ],
+  "santarem": [
+    {
+      "bg": "public/hog/solis/backgrounds/santarem-a.png",
+      "objects": [
+        {
+          "id": "san_s1_0",
+          "name": "Riverboat Ticket",
+          "img": "public/hog/solis/ho/santarem-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "san_s1_1",
+          "name": "Life Buoy",
+          "img": "public/hog/solis/ho/santarem-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "san_s1_2",
+          "name": "Brass Bell",
+          "img": "public/hog/solis/ho/santarem-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "san_s1_3",
+          "name": "Leather Satchel",
+          "img": "public/hog/solis/ho/santarem-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "san_s1_4",
+          "name": "Sun Hat",
+          "img": "public/hog/solis/ho/santarem-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/santarem-b.png",
+      "objects": [
+        {
+          "id": "san_s2_0",
+          "name": "Solar Mirror",
+          "img": "public/hog/solis/ho/santarem-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "san_s2_1",
+          "name": "Water Sample",
+          "img": "public/hog/solis/ho/santarem-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "san_s2_2",
+          "name": "River Gauge",
+          "img": "public/hog/solis/ho/santarem-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 74
+        },
+        {
+          "id": "san_s2_3",
+          "name": "Steamer Lantern",
+          "img": "public/hog/solis/ho/santarem-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "san_s2_4",
+          "name": "Equator Log",
+          "img": "public/hog/solis/ho/santarem-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/santarem-c.png",
+      "objects": [
+        {
+          "id": "san_s3_0",
+          "name": "Amazon Chart",
+          "img": "public/hog/solis/ho/santarem-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "san_s3_1",
+          "name": "Coconut Drink",
+          "img": "public/hog/solis/ho/santarem-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "san_s3_2",
+          "name": "Brazil Nuts",
+          "img": "public/hog/solis/ho/santarem-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "san_s3_3",
+          "name": "Woven Hammock",
+          "img": "public/hog/solis/ho/santarem-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "san_s3_4",
+          "name": "Brass Dividers",
+          "img": "public/hog/solis/ho/santarem-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/santarem-d.png",
+      "objects": [
+        {
+          "id": "san_s4_0",
+          "name": "Cheese Bread",
+          "img": "public/hog/solis/ho/santarem-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "san_s4_1",
+          "name": "Choro Guitar",
+          "img": "public/hog/solis/ho/santarem-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 66
+        },
+        {
+          "id": "san_s4_2",
+          "name": "Passionfruit Cup",
+          "img": "public/hog/solis/ho/santarem-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "san_s4_3",
+          "name": "Saloon Lantern",
+          "img": "public/hog/solis/ho/santarem-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "san_s4_4",
+          "name": "Menu Card",
+          "img": "public/hog/solis/ho/santarem-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "alter_chao": [
+    {
+      "bg": "public/hog/solis/backgrounds/alter-chao-a.png",
+      "objects": [
+        {
+          "id": "alt_s1_0",
+          "name": "Carved Paddle",
+          "img": "public/hog/solis/ho/alter-chao-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 72,
+          "h": 56
+        },
+        {
+          "id": "alt_s1_1",
+          "name": "Morpho Butterfly",
+          "img": "public/hog/solis/ho/alter-chao-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "alt_s1_2",
+          "name": "Lagoon Map",
+          "img": "public/hog/solis/ho/alter-chao-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "alt_s1_3",
+          "name": "Dry Bag",
+          "img": "public/hog/solis/ho/alter-chao-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alt_s1_4",
+          "name": "Binoculars",
+          "img": "public/hog/solis/ho/alter-chao-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/alter-chao-b.png",
+      "objects": [
+        {
+          "id": "alt_s2_0",
+          "name": "Flood Calendar",
+          "img": "public/hog/solis/ho/alter-chao-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "alt_s2_1",
+          "name": "Brass Sighting",
+          "img": "public/hog/solis/ho/alter-chao-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "alt_s2_2",
+          "name": "Meridian Post",
+          "img": "public/hog/solis/ho/alter-chao-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 72
+        },
+        {
+          "id": "alt_s2_3",
+          "name": "Field Satchel",
+          "img": "public/hog/solis/ho/alter-chao-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "alt_s2_4",
+          "name": "Brass Compass",
+          "img": "public/hog/solis/ho/alter-chao-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/alter-chao-c.png",
+      "objects": [
+        {
+          "id": "alt_s3_0",
+          "name": "Solstice Sketch",
+          "img": "public/hog/solis/ho/alter-chao-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "alt_s3_1",
+          "name": "Fruit Platter",
+          "img": "public/hog/solis/ho/alter-chao-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alt_s3_2",
+          "name": "Riverboat Model",
+          "img": "public/hog/solis/ho/alter-chao-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "alt_s3_3",
+          "name": "Green Notebook",
+          "img": "public/hog/solis/ho/alter-chao-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "alt_s3_4",
+          "name": "Woven Basket",
+          "img": "public/hog/solis/ho/alter-chao-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/alter-chao-d.png",
+      "objects": [
+        {
+          "id": "alt_s4_0",
+          "name": "Painted Map",
+          "img": "public/hog/solis/ho/alter-chao-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "alt_s4_1",
+          "name": "Watercolour Set",
+          "img": "public/hog/solis/ho/alter-chao-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "alt_s4_2",
+          "name": "Starfruit Bowl",
+          "img": "public/hog/solis/ho/alter-chao-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "alt_s4_3",
+          "name": "Compass Stamp",
+          "img": "public/hog/solis/ho/alter-chao-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "alt_s4_4",
+          "name": "Deck Cushion",
+          "img": "public/hog/solis/ho/alter-chao-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "manaus": [
+    {
+      "bg": "public/hog/solis/backgrounds/manaus-a.png",
+      "objects": [
+        {
+          "id": "man_s1_0",
+          "name": "Opera Ticket",
+          "img": "public/hog/solis/ho/manaus-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "man_s1_1",
+          "name": "Opera Glasses",
+          "img": "public/hog/solis/ho/manaus-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "man_s1_2",
+          "name": "Manaus Guide",
+          "img": "public/hog/solis/ho/manaus-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "man_s1_3",
+          "name": "Brass Bell",
+          "img": "public/hog/solis/ho/manaus-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "man_s1_4",
+          "name": "Woven Tote",
+          "img": "public/hog/solis/ho/manaus-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/manaus-b.png",
+      "objects": [
+        {
+          "id": "man_s2_0",
+          "name": "Canopy Map",
+          "img": "public/hog/solis/ho/manaus-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "man_s2_1",
+          "name": "Macaw Feather",
+          "img": "public/hog/solis/ho/manaus-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "man_s2_2",
+          "name": "Binoculars",
+          "img": "public/hog/solis/ho/manaus-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "man_s2_3",
+          "name": "Jungle Canteen",
+          "img": "public/hog/solis/ho/manaus-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "man_s2_4",
+          "name": "Vintage Camera",
+          "img": "public/hog/solis/ho/manaus-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/manaus-c.png",
+      "objects": [
+        {
+          "id": "man_s3_0",
+          "name": "Sighting Tube",
+          "img": "public/hog/solis/ho/manaus-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "man_s3_1",
+          "name": "Andes Ledger",
+          "img": "public/hog/solis/ho/manaus-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "man_s3_2",
+          "name": "Brass Compass",
+          "img": "public/hog/solis/ho/manaus-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "man_s3_3",
+          "name": "Surveying Rope",
+          "img": "public/hog/solis/ho/manaus-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "man_s3_4",
+          "name": "Orchid Sketch",
+          "img": "public/hog/solis/ho/manaus-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/manaus-d.png",
+      "objects": [
+        {
+          "id": "man_s4_0",
+          "name": "Cacao Mousse",
+          "img": "public/hog/solis/ho/manaus-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "man_s4_1",
+          "name": "Brass Lamp",
+          "img": "public/hog/solis/ho/manaus-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "man_s4_2",
+          "name": "Passionfruit Cooler",
+          "img": "public/hog/solis/ho/manaus-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "man_s4_3",
+          "name": "Dinner Menu",
+          "img": "public/hog/solis/ho/manaus-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "man_s4_4",
+          "name": "Emerald Brooch",
+          "img": "public/hog/solis/ho/manaus-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "machu_picchu": [
+    {
+      "bg": "public/hog/solis/backgrounds/machu-picchu-a.png",
+      "objects": [
+        {
+          "id": "mac_s1_0",
+          "name": "Andes Map",
+          "img": "public/hog/solis/ho/machu-picchu-000.png",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "mac_s1_1",
+          "name": "Woven Shawl",
+          "img": "public/hog/solis/ho/machu-picchu-001.png",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "mac_s1_2",
+          "name": "Train Ticket",
+          "img": "public/hog/solis/ho/machu-picchu-002.png",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "mac_s1_3",
+          "name": "Sun Hat",
+          "img": "public/hog/solis/ho/machu-picchu-003.png",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "mac_s1_4",
+          "name": "Llama Pin",
+          "img": "public/hog/solis/ho/machu-picchu-004.png",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/machu-picchu-b.png",
+      "objects": [
+        {
+          "id": "mac_s2_0",
+          "name": "Solis Compass",
+          "img": "public/hog/solis/ho/machu-picchu-005.png",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "mac_s2_1",
+          "name": "Sun-Stone Rubbing",
+          "img": "public/hog/solis/ho/machu-picchu-006.png",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "mac_s2_2",
+          "name": "Field Notebook",
+          "img": "public/hog/solis/ho/machu-picchu-007.png",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "mac_s2_3",
+          "name": "Brass Level",
+          "img": "public/hog/solis/ho/machu-picchu-008.png",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "mac_s2_4",
+          "name": "Andean Bag",
+          "img": "public/hog/solis/ho/machu-picchu-009.png",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/machu-picchu-c.png",
+      "objects": [
+        {
+          "id": "mac_s3_0",
+          "name": "Shadow Dial",
+          "img": "public/hog/solis/ho/machu-picchu-010.png",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "mac_s3_1",
+          "name": "Solstice Chart",
+          "img": "public/hog/solis/ho/machu-picchu-011.png",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "mac_s3_2",
+          "name": "Brass Loupe",
+          "img": "public/hog/solis/ho/machu-picchu-012.png",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "mac_s3_3",
+          "name": "Stone Carving",
+          "img": "public/hog/solis/ho/machu-picchu-013.png",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "mac_s3_4",
+          "name": "Green Compendium",
+          "img": "public/hog/solis/ho/machu-picchu-014.png",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/machu-picchu-d.png",
+      "objects": [
+        {
+          "id": "mac_s4_0",
+          "name": "Society Medallion",
+          "img": "public/hog/solis/ho/machu-picchu-015.png",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "mac_s4_1",
+          "name": "Muña Mint Cup",
+          "img": "public/hog/solis/ho/machu-picchu-016.png",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "mac_s4_2",
+          "name": "Velvet Box",
+          "img": "public/hog/solis/ho/machu-picchu-017.png",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "mac_s4_3",
+          "name": "Andes Postcard",
+          "img": "public/hog/solis/ho/machu-picchu-018.png",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "mac_s4_4",
+          "name": "Sanctuary Lantern",
+          "img": "public/hog/solis/ho/machu-picchu-019.png",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/solis/backgrounds/machu-picchu-e.png",
+      "objects": [
+        {
+          "id": "gre_s5_0",
+          "name": "Voyage Dispatch",
+          "img": "public/hog/solis/ho/machu-picchu-020.png",
+          "x": 292,
+          "y": 426,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "gre_s5_1",
+          "name": "Brass Relic",
+          "img": "public/hog/solis/ho/machu-picchu-021.png",
+          "x": 194,
+          "y": 189,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "gre_s5_2",
+          "name": "Compendium Volume",
+          "img": "public/hog/solis/ho/machu-picchu-022.png",
+          "x": 446,
+          "y": 292,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "gre_s5_3",
+          "name": "Wax Seal",
+          "img": "public/hog/solis/ho/machu-picchu-023.png",
+          "x": 673,
+          "y": 235,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "gre_s5_4",
+          "name": "Route Chart",
+          "img": "public/hog/solis/ho/machu-picchu-024.png",
+          "x": 900,
+          "y": 338,
+          "w": 74,
+          "h": 60
+        }
+      ]
+    }
+  ]
+}

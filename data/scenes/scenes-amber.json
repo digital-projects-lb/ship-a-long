@@ -316,7 +316,7 @@
         },
         {
           "id": "sogn_s3_1",
-          "name": "Fl\u00e5m Railway Ticket",
+          "name": "Flåm Railway Ticket",
           "img": "public/hog/amber/ho/sognefjord-011.png",
           "x": 856,
           "y": 381,
@@ -509,7 +509,7 @@
       "objects": [
         {
           "id": "skag_s3_0",
-          "name": "Shrimp Sm\u00f8rrebr\u00f8d",
+          "name": "Shrimp Smørrebrød",
           "img": "public/hog/amber/ho/skagen-010.png",
           "x": 872,
           "y": 389,
@@ -1183,7 +1183,7 @@
         },
         {
           "id": "tall_s4_2",
-          "name": "Sparkling Cider Flute",
+          "name": "Spiced Apple Cordial",
           "img": "public/hog/amber/ho/tallinn-017.png",
           "x": 901,
           "y": 162,
@@ -1376,7 +1376,7 @@
         },
         {
           "id": "lofo_s3_1",
-          "name": "Henningsv\u00e6r Chart",
+          "name": "Henningsvær Chart",
           "img": "public/hog/amber/ho/lofoten-011.png",
           "x": 340,
           "y": 290,
