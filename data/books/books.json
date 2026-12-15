@@ -5,7 +5,7 @@
       "name": "The Sapphire Chronicle",
       "file": "data/books/book-blue.json",
       "image": "public/ui/book/cover-blue.png",
-      "price": 1200,
+      "price": 2000,
       "type": "points"
     },
     {
@@ -13,7 +13,7 @@
       "name": "The Borealis Chronicle",
       "file": "data/books/book-pearl.json",
       "image": "public/ui/book/cover-pearl.png",
-      "price": 1200,
+      "price": 2000,
       "type": "points"
     },
     {
@@ -21,7 +21,7 @@
       "name": "The Coral Sea Chronicle",
       "file": "data/books/book-coral.json",
       "image": "public/ui/book/cover-coral.png",
-      "price": 1500,
+      "price": 2000,
       "type": "points"
     },
     {
@@ -35,26 +35,34 @@
     {
       "id": "novel_cobalt",
       "name": "The Antarctica Chronicle",
+      "file": "data/books/book-cobalt.json",
       "image": "public/ui/book/cover-cobalt.png",
-      "file": "data/books/book-cobalt.json"
+      "price": 2000,
+      "type": "points"
     },
     {
       "id": "novel_amber",
       "name": "The Amber Chronicle",
+      "file": "data/books/book-amber.json",
       "image": "public/ui/book/cover-amber.png",
-      "file": "data/books/book-amber.json"
+      "price": 2000,
+      "type": "points"
     },
     {
       "id": "novel_solis",
       "name": "The Solis Chronicle",
+      "file": "data/books/book-solis.json",
       "image": "public/ui/book/cover-solis.png",
-      "file": "data/books/book-solis.json"
+      "price": 2000,
+      "type": "points"
     },
     {
       "id": "novel_gold",
       "name": "The Gold Chronicle",
+      "file": "data/books/book-gold.json",
       "image": "public/ui/book/cover-gold.png",
-      "file": "data/books/book-gold.json"
+      "price": 2000,
+      "type": "points"
     }
   ]
 }

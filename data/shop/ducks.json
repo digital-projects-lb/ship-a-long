@@ -148,6 +148,12 @@
       "img": "public/shop/pearl/ducks/award-longyearbyen.png"
     },
     {
+      "id": "svalbard",
+      "name": "Svalbard Polar Explorer Duck",
+      "port": "Svalbard",
+      "img": "public/shop/pearl/ducks/award-svalbard.png"
+    },
+    {
       "id": "amsterdam",
       "route": "emerald",
       "port": "Amsterdam",

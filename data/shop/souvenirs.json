@@ -1641,6 +1641,43 @@
       "image": "public/shop/pearl/souvenirs/lyb-postcards.png"
     }
   ],
+  "svalbard": [
+    {
+      "id": "svb_duck",
+      "name": "Svalbard Aurora Master Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-duck.png"
+    },
+    {
+      "id": "svb_item_1",
+      "name": "Astoria Society Silver-Pearl Emblem",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-emblem.png"
+    },
+    {
+      "id": "svb_item_2",
+      "name": "1919 Solar-Eclipse Sighting Ring",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-ring.png"
+    },
+    {
+      "id": "svb_item_3",
+      "name": "Borealis Expedition Compendium",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-compendium.png"
+    },
+    {
+      "id": "svb_item_4",
+      "name": "Aurora Borealis Keepsake Scarf",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-scarf.png"
+    }
+  ],
   "amsterdam": [
     {
       "id": "em_ams_1",

@@ -5,13 +5,19 @@
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#faf8f5",
-  "theme_color": "#c5a059",
+  "theme_color": "#c26d55",
   "icons": [
+    {
+      "src": "public/ui/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "public/ui/app-icon.png",
       "sizes": "1024x1024",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
