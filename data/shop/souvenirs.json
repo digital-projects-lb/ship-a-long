@@ -1137,7 +1137,7 @@
     },
     {
       "id": "myk_sou_01",
-      "name": "Aegean Blue Evil Eye",
+      "name": "Aegean Blue Mati Charm",
       "price": 280,
       "type": "points",
       "image": "public/shop/blue/souvenirs/mykonos-souvenir-001.png"
@@ -1480,7 +1480,7 @@
     },
     {
       "id": "rey_duck",
-      "name": "Reykjav\u00edk Geyser Duck",
+      "name": "Reykjavík Geyser Duck",
       "price": 600,
       "type": "points",
       "image": "public/shop/pearl/souvenirs/rey-duck.png"
@@ -1496,7 +1496,7 @@
   "akureyri": [
     {
       "id": "aku_duck",
-      "name": "Go\u00f0afoss Explorer Duck",
+      "name": "Goðafoss Explorer Duck",
       "price": 600,
       "type": "points",
       "image": "public/shop/pearl/souvenirs/aku-duck.png"
@@ -1524,7 +1524,7 @@
     },
     {
       "id": "aku_item_4",
-      "name": "M\u00fdvatn Mineral Salt Jar",
+      "name": "Mývatn Mineral Salt Jar",
       "price": 420,
       "type": "points",
       "image": "public/shop/pearl/souvenirs/aku-salt.png"
@@ -1651,7 +1651,7 @@
     },
     {
       "id": "svb_item_1",
-      "name": "Astoria Society Silver-Pearl Emblem",
+      "name": "Astoria Club Silver-Pearl Emblem",
       "price": 720,
       "type": "points",
       "image": "public/shop/pearl/souvenirs/svb-emblem.png"
@@ -1783,7 +1783,7 @@
     },
     {
       "id": "em_dm_4",
-      "name": "Giant's Causeway Basalt Compass",
+      "name": "Mariner's Knotted Rope Frame",
       "price": 590,
       "type": "points",
       "image": "public/shop/emerald/souvenirs/dublin-moher-04.png"
@@ -1799,7 +1799,7 @@
     },
     {
       "id": "em_sea_2",
-      "name": "Optical Sea-Glass Prism",
+      "name": "Tartan Highland Music-Box Keepsake",
       "price": 690,
       "type": "points",
       "image": "public/shop/emerald/souvenirs/north-channel-02.png"
@@ -1931,7 +1931,7 @@
     },
     {
       "id": "em_edi_4",
-      "name": "Forth Bridge Etched Brass Compass",
+      "name": "Scottish Heather Enameled Egg",
       "price": 640,
       "type": "points",
       "image": "public/shop/emerald/souvenirs/edinburgh-04.png"
@@ -1940,7 +1940,7 @@
   "picton": [
     {
       "id": "cb_pic_1",
-      "name": "Queen Charlotte Paua Shell",
+      "name": "Iridescent Blue Pāua Shell",
       "price": 520,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/picton-01.png"
@@ -1954,21 +1954,21 @@
     },
     {
       "id": "cb_pic_2",
-      "name": "Marlborough Brass Spyglass",
+      "name": "Hanmer Springs Mineral Bath Salts",
       "price": 590,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/picton-02.png"
     },
     {
       "id": "cb_pic_3",
-      "name": "Kiwifruit Pavlova Recipe Tin",
+      "name": "Cobalt Ocean Drifter Buoy Model",
       "price": 450,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/picton-03.png"
     },
     {
       "id": "cb_pic_4",
-      "name": "Greenstone Silver Fern Brooch",
+      "name": "Silver-Beech & Cobalt Chess Knight",
       "price": 610,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/picton-04.png"
@@ -1984,7 +1984,7 @@
     },
     {
       "id": "cb_mil_2",
-      "name": "Fiordland Brass Barograph",
+      "name": "Fiordland Alpine Helicopter Model",
       "price": 660,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/milford-02.png"
@@ -2005,7 +2005,7 @@
     },
     {
       "id": "cb_mil_4",
-      "name": "Doubtful Sound Waterfall Print",
+      "name": "Tandem Sea Kayak Keepsake",
       "price": 490,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/milford-04.png"
@@ -2028,67 +2028,67 @@
     },
     {
       "id": "cb_sea_2",
-      "name": "Polar Quadrant Sextant",
+      "name": "Tabular Iceberg Snow Globe",
       "price": 710,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/ocean-02.png"
     },
     {
       "id": "cb_sea_3",
-      "name": "Spiced Cider Pewter Mug",
+      "name": "Spiced Cider Copper Mug",
       "price": 470,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/ocean-03.png"
     },
     {
       "id": "cb_sea_4",
-      "name": "Celestial Star-Wheel Chart",
+      "name": "Ice-Navigation Route Chart",
       "price": 550,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/ocean-04.png"
     }
   ],
-  "deception": [
+  "scott_base": [
     {
-      "id": "cb_dec_1",
-      "name": "Frost-Etched Quartz Prism",
-      "price": 690,
+      "id": "cb_sco_1",
+      "name": "Scott Base & Mount Erebus Snow Globe",
+      "price": 640,
       "type": "points",
-      "image": "public/shop/cobalt/souvenirs/deception-01.png"
+      "image": "public/shop/cobalt/souvenirs/scott-base-01.png"
     },
     {
-      "id": "cb_dec_2",
-      "name": "Miniature Expedition Zodiac",
-      "price": 560,
+      "id": "cb_sco_2",
+      "name": "Antarctic Compass Enamel Pin",
+      "price": 590,
       "type": "points",
-      "image": "public/shop/cobalt/souvenirs/deception-02.png"
+      "image": "public/shop/cobalt/souvenirs/scott-base-02.png"
     },
     {
-      "id": "cb_dec_3",
-      "name": "Gentoo Penguin Enamel Brooch",
-      "price": 510,
+      "id": "cb_sco_3",
+      "name": "Wooden Polar Sledge Keepsake",
+      "price": 520,
       "type": "points",
-      "image": "public/shop/cobalt/souvenirs/deception-03.png"
+      "image": "public/shop/cobalt/souvenirs/scott-base-03.png"
     },
     {
-      "id": "cb_dec_duck",
-      "name": "Caldera Snow-Goggle Duck",
+      "id": "cb_sco_4",
+      "name": "Cobalt Glacier Ceramic Travel Mug",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/scott-base-04.png"
+    },
+    {
+      "id": "cb_sco_duck",
+      "name": "Winter-Over Chef Duck",
       "price": 600,
       "type": "points",
-      "image": "public/shop/cobalt/souvenirs/deception-duck.png"
-    },
-    {
-      "id": "cb_dec_4",
-      "name": "Volcanic Caldera Compass",
-      "price": 630,
-      "type": "points",
-      "image": "public/shop/cobalt/souvenirs/deception-04.png"
+      "image": "public/shop/cobalt/souvenirs/scott-base-duck.png"
     }
   ],
   "lemaire": [
     {
       "id": "cb_lem_1",
-      "name": "Port Lockroy Brass Postbox",
+      "name": "Port Lockroy Red Postbox",
       "price": 620,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/lemaire-01.png"
@@ -2116,16 +2116,53 @@
     },
     {
       "id": "cb_lem_4",
-      "name": "Crimson Wax Seal & Signet",
+      "name": "Cobalt Chess Bishop Keepsake",
       "price": 530,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/lemaire-04.png"
     }
   ],
+  "deception": [
+    {
+      "id": "cb_dec_1",
+      "name": "Volcanic Obsidian Crystal",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-01.png"
+    },
+    {
+      "id": "cb_dec_2",
+      "name": "Miniature Expedition Zodiac",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-02.png"
+    },
+    {
+      "id": "cb_dec_3",
+      "name": "Gentoo Penguin Enamel Brooch",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-03.png"
+    },
+    {
+      "id": "cb_dec_duck",
+      "name": "Caldera Ice-Diver Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-duck.png"
+    },
+    {
+      "id": "cb_dec_4",
+      "name": "Ice-Cavern Diving Mask & Fins",
+      "price": 630,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-04.png"
+    }
+  ],
   "georgia": [
     {
       "id": "cb_sg_1",
-      "name": "1874 Brass Polar Transit",
+      "name": "Silver-Beech & Cobalt Chess Set",
       "price": 780,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/georgia-01.png"
@@ -2139,21 +2176,21 @@
     },
     {
       "id": "cb_sg_3",
-      "name": "Polar Star Leather Logbook",
+      "name": "Winter-Over Gourmet Recipe Book",
       "price": 610,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/georgia-03.png"
     },
     {
       "id": "cb_sg_4",
-      "name": "Grytviken Porcelain Tea Caddy",
+      "name": "Spiced Poached Pears Preserving Jar",
       "price": 670,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/georgia-04.png"
     },
     {
       "id": "cb_sg_duck",
-      "name": "Grytviken Explorer Duck",
+      "name": "Grytviken Grandmaster Duck",
       "price": 600,
       "type": "points",
       "image": "public/shop/cobalt/souvenirs/georgia-duck.png"
@@ -2243,7 +2280,7 @@
     },
     {
       "id": "cr_pin_1",
-      "name": "Mother-of-Pearl Star Disc",
+      "name": "Hibiscus Lagoon Crystal Paperweight",
       "price": 680,
       "type": "points",
       "image": "public/shop/coral/souvenirs/pines-01.png"
@@ -2331,7 +2368,7 @@
     },
     {
       "id": "cr_dra_3",
-      "name": "Date-Line Brass Compass",
+      "name": "Coral & Turquoise Fijian Drum",
       "price": 620,
       "type": "points",
       "image": "public/shop/coral/souvenirs/dravuni-03.png"
@@ -2347,7 +2384,7 @@
   "tahiti": [
     {
       "id": "cr_tah_1",
-      "name": "1862 Brass Celestial Astrolabe",
+      "name": "Emerald-Tooled Herbarium Folio",
       "price": 780,
       "type": "points",
       "image": "public/shop/coral/souvenirs/tahiti-01.png"
@@ -2421,21 +2458,21 @@
   "sognefjord": [
     {
       "id": "am_sog_1",
-      "name": "Fl\u00e5m Railway Brass Locomotive",
+      "name": "Flåm Railway Brass Locomotive",
       "price": 640,
       "type": "points",
       "image": "public/shop/amber/souvenirs/sognefjord-01.png"
     },
     {
       "id": "am_sog_2",
-      "name": "Briksdal Glacial Quartz Prism",
+      "name": "Enameled Fjord Longship Music Box",
       "price": 670,
       "type": "points",
       "image": "public/shop/amber/souvenirs/sognefjord-02.png"
     },
     {
       "id": "am_sog_duck",
-      "name": "Fl\u00e5m Mountain Conductor Duck",
+      "name": "Flåm Mountain Conductor Duck",
       "price": 600,
       "type": "points",
       "image": "public/shop/amber/souvenirs/sognefjord-duck.png"
@@ -2472,7 +2509,7 @@
     },
     {
       "id": "am_ska_2",
-      "name": "Grenen Two-Seas Compass",
+      "name": "Skagen Stained-Glass Suncatcher",
       "price": 620,
       "type": "points",
       "image": "public/shop/amber/souvenirs/skagen-02.png"
@@ -2569,7 +2606,7 @@
   "tallinn": [
     {
       "id": "am_tal_1",
-      "name": "1648 Brass Hanseatic Transit",
+      "name": "Honey-Amber Guildhall Lantern",
       "price": 780,
       "type": "points",
       "image": "public/shop/amber/souvenirs/tallinn-01.png"
@@ -2788,43 +2825,6 @@
       "image": "public/shop/gold/souvenirs/aqb-scarf.png"
     }
   ],
-  "karnak": [
-    {
-      "id": "saf_item_1",
-      "name": "Mini Karnak Obelisk",
-      "price": 580,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/saf-obelisk.png"
-    },
-    {
-      "id": "saf_item_2",
-      "name": "Scribe's Reed Pen Set",
-      "price": 450,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/saf-pens.png"
-    },
-    {
-      "id": "saf_duck",
-      "name": "Karnak Scribe Duck",
-      "price": 600,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/saf-duck.png"
-    },
-    {
-      "id": "saf_item_3",
-      "name": "Lapis Scarab Paperweight",
-      "price": 680,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/saf-scarab.png"
-    },
-    {
-      "id": "saf_item_4",
-      "name": "Hibiscus Tea Caddy",
-      "price": 390,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/saf-tea.png"
-    }
-  ],
   "luxor": [
     {
       "id": "lux_item_1",
@@ -2860,117 +2860,6 @@
       "price": 520,
       "type": "points",
       "image": "public/shop/gold/souvenirs/lux-papyrus.png"
-    }
-  ],
-  "esna": [
-    {
-      "id": "esn_duck",
-      "name": "River Lock Captain Duck",
-      "price": 600,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/esn-duck.png"
-    },
-    {
-      "id": "esn_item_1",
-      "name": "Turquoise Faience Scarab",
-      "price": 540,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/esn-scarab.png"
-    },
-    {
-      "id": "esn_item_2",
-      "name": "Zodiac Relief Plaque",
-      "price": 580,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/esn-zodiac.png"
-    },
-    {
-      "id": "esn_item_3",
-      "name": "Lotus Oil Lamp",
-      "price": 460,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/esn-lamp.png"
-    },
-    {
-      "id": "esn_item_4",
-      "name": "Woven Palm Basket",
-      "price": 420,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/esn-basket.png"
-    }
-  ],
-  "edfu": [
-    {
-      "id": "edf_item_1",
-      "name": "Horus Falcon Figurine",
-      "price": 620,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/edf-falcon.png"
-    },
-    {
-      "id": "edf_item_2",
-      "name": "Sacred Solar Barque",
-      "price": 680,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/edf-barque.png"
-    },
-    {
-      "id": "edf_duck",
-      "name": "Edfu Falcon Duck",
-      "price": 600,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/edf-duck.png"
-    },
-    {
-      "id": "edf_item_3",
-      "name": "Citrus Semolina Tin",
-      "price": 380,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/edf-tin.png"
-    },
-    {
-      "id": "edf_item_4",
-      "name": "Carriage Brass Bell",
-      "price": 450,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/edf-bell.png"
-    }
-  ],
-  "kom_ombo": [
-    {
-      "id": "kom_item_1",
-      "name": "Twin Temple Medallion",
-      "price": 550,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/kom-medallion.png"
-    },
-    {
-      "id": "kom_item_2",
-      "name": "Sobek Crocodile Carving",
-      "price": 590,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/kom-crocodile.png"
-    },
-    {
-      "id": "kom_item_3",
-      "name": "Nilometer Brass Ruler",
-      "price": 490,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/kom-ruler.png"
-    },
-    {
-      "id": "kom_duck",
-      "name": "Nile Navigator Duck",
-      "price": 600,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/kom-duck.png"
-    },
-    {
-      "id": "kom_item_4",
-      "name": "Nubian Spice Mortar",
-      "price": 440,
-      "type": "points",
-      "image": "public/shop/gold/souvenirs/kom-mortar.png"
     }
   ],
   "aswan": [
@@ -3182,7 +3071,7 @@
     },
     {
       "id": "cur_duck",
-      "name": "Cura\u00e7ao Harbour Duck",
+      "name": "Curaçao Harbour Duck",
       "price": 600,
       "type": "points",
       "image": "public/shop/solis/souvenirs/cur-duck.png"
@@ -3367,7 +3256,7 @@
     },
     {
       "id": "mac_item_3",
-      "name": "Brass Solis Dial Replica",
+      "name": "Lapis & Gold Inca Sun Medallion",
       "price": 740,
       "type": "points",
       "image": "public/shop/solis/souvenirs/mac-dial.png"

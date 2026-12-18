@@ -64,7 +64,7 @@
         },
         {
           "id": "stav_s2_1",
-          "name": "Fjord Boat Ticket",
+          "name": "Cloudberry Waffle Plate",
           "img": "public/hog/amber/ho/stavanger-006.png",
           "x": 520,
           "y": 256,
@@ -105,7 +105,7 @@
       "objects": [
         {
           "id": "stav_s3_0",
-          "name": "First Amber Lens",
+          "name": "Carved Viking Ship Model",
           "img": "public/hog/amber/ho/stavanger-010.png",
           "x": 524,
           "y": 232,
@@ -266,7 +266,7 @@
         },
         {
           "id": "sogn_s2_1",
-          "name": "Briksdal Postcard",
+          "name": "Woven Silk Bookmark",
           "img": "public/hog/amber/ho/sognefjord-006.png",
           "x": 174,
           "y": 399,
@@ -307,7 +307,7 @@
       "objects": [
         {
           "id": "sogn_s3_0",
-          "name": "Second Amber Lens",
+          "name": "Flåm Railway Locomotive",
           "img": "public/hog/amber/ho/sognefjord-010.png",
           "x": 178,
           "y": 411,
@@ -375,7 +375,7 @@
         },
         {
           "id": "sogn_s4_2",
-          "name": "Table Lantern",
+          "name": "Cobalt & Gold Thermos",
           "img": "public/hog/amber/ho/sognefjord-017.png",
           "x": 921,
           "y": 139,
@@ -468,7 +468,7 @@
         },
         {
           "id": "skag_s2_1",
-          "name": "Tide Compass",
+          "name": "Coastal Artist Palette",
           "img": "public/hog/amber/ho/skagen-006.png",
           "x": 868,
           "y": 377,
@@ -509,7 +509,7 @@
       "objects": [
         {
           "id": "skag_s3_0",
-          "name": "Shrimp Smørrebrød",
+          "name": "Skagen Tipping Beacon",
           "img": "public/hog/amber/ho/skagen-010.png",
           "x": 872,
           "y": 389,
@@ -568,7 +568,7 @@
         },
         {
           "id": "skag_s4_1",
-          "name": "Sunset Lantern",
+          "name": "Danish Cardamom Pastries",
           "img": "public/hog/amber/ho/skagen-016.png",
           "x": 882,
           "y": 147,
@@ -661,7 +661,7 @@
       "objects": [
         {
           "id": "cope_s2_0",
-          "name": "1648 Star Table",
+          "name": "Little Mermaid Figurine",
           "img": "public/hog/amber/ho/copenhagen-005.png",
           "x": 884,
           "y": 385,
@@ -670,7 +670,7 @@
         },
         {
           "id": "cope_s2_1",
-          "name": "Rosenborg Key",
+          "name": "Royal Floral Teacup",
           "img": "public/hog/amber/ho/copenhagen-006.png",
           "x": 127,
           "y": 141,
@@ -872,7 +872,7 @@
         },
         {
           "id": "stoc_s2_1",
-          "name": "1628 Archive Seal",
+          "name": "Painted Swedish Dala Horse",
           "img": "public/hog/amber/ho/stockholm-006.png",
           "x": 500,
           "y": 243,
@@ -1165,7 +1165,7 @@
       "objects": [
         {
           "id": "tall_s4_0",
-          "name": "Baltic Amber Medallion",
+          "name": "Golden Silk Trade Chart",
           "img": "public/hog/amber/ho/tallinn-015.png",
           "x": 840,
           "y": 380,
@@ -1201,7 +1201,7 @@
         },
         {
           "id": "tall_s4_4",
-          "name": "Compass",
+          "name": "Antique Brass Guildhall Key",
           "img": "public/hog/amber/ho/tallinn-019.png",
           "x": 172,
           "y": 393,
@@ -1317,7 +1317,7 @@
       "objects": [
         {
           "id": "lofo_s2_0",
-          "name": "Sea Eagle Feather",
+          "name": "Red Lofoten Fishing Cabin",
           "img": "public/hog/amber/ho/lofoten-005.png",
           "x": 160,
           "y": 220,
@@ -1326,7 +1326,7 @@
         },
         {
           "id": "lofo_s2_1",
-          "name": "Trollfjord Ticket",
+          "name": "Knitted Nordic Mittens",
           "img": "public/hog/amber/ho/lofoten-006.png",
           "x": 340,
           "y": 220,

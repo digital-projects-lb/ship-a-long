@@ -14,7 +14,7 @@
         },
         {
           "id": "prl_nuk_s1_1",
-          "name": "Brass Compass",
+          "name": "Carved Polar Bear Charm",
           "img": "public/hog/pearl/ho/nuuk-001.png",
           "x": 427,
           "y": 293,
@@ -91,7 +91,7 @@
         },
         {
           "id": "prl_nuk_s2_4",
-          "name": "Brass Lantern",
+          "name": "Cloudberry Compote Bowl",
           "img": "public/hog/pearl/ho/nuuk-009.png",
           "x": 176,
           "y": 171,
@@ -182,7 +182,7 @@
         },
         {
           "id": "prl_nuk_s4_3",
-          "name": "Plaid Scarf",
+          "name": "Wooden Nuuk Harbour House",
           "img": "public/hog/pearl/ho/nuuk-018.png",
           "x": 440,
           "y": 286,
@@ -234,7 +234,7 @@
         },
         {
           "id": "ilu_s1_3",
-          "name": "Binoculars",
+          "name": "Carved Bone Ulu Knife",
           "img": "public/hog/pearl/ho/ilulissat-003.png",
           "x": 881,
           "y": 339,
@@ -284,7 +284,7 @@
         },
         {
           "id": "ilu_s2_3",
-          "name": "Brass Lantern",
+          "name": "Aurora Glass Paperweight",
           "img": "public/hog/pearl/ho/ilulissat-008.png",
           "x": 319,
           "y": 438,
@@ -409,7 +409,7 @@
       "objects": [
         {
           "id": "qaa_s1_0",
-          "name": "Storm Lantern",
+          "name": "Glowing Snow Igloo Model",
           "img": "public/hog/pearl/ho/qaanaaq-000.png",
           "x": 175,
           "y": 160,
@@ -595,7 +595,7 @@
         },
         {
           "id": "qaa_s4_4",
-          "name": "Pocket Compass",
+          "name": "Soapstone Star Amulet",
           "img": "public/hog/pearl/ho/qaanaaq-019.png",
           "x": 667,
           "y": 229,
@@ -647,7 +647,7 @@
         },
         {
           "id": "pnd_s1_4",
-          "name": "Binoculars",
+          "name": "Yellow Submersible Model",
           "img": "public/hog/pearl/ho/pond-inlet-004.png",
           "x": 313,
           "y": 432,
@@ -840,7 +840,7 @@
         },
         {
           "id": "baf_s1_3",
-          "name": "Brass Binoculars",
+          "name": "Spiralled Narwhal Tusk",
           "img": "public/hog/pearl/ho/baffin-003.png",
           "x": 881,
           "y": 339,
@@ -1015,7 +1015,7 @@
       "objects": [
         {
           "id": "rey_s1_0",
-          "name": "Wool Scarf",
+          "name": "Icelandic Lopapeysa Sweater",
           "img": "public/hog/pearl/ho/reykjavik-000.png",
           "x": 175,
           "y": 160,
@@ -1133,7 +1133,7 @@
         },
         {
           "id": "rey_s3_2",
-          "name": "Knitted Mitten",
+          "name": "Blue Lagoon Silica Jar",
           "img": "public/hog/pearl/ho/reykjavik-012.png",
           "x": 325,
           "y": 414,
@@ -1657,7 +1657,7 @@
         },
         {
           "id": "hon_s1_4",
-          "name": "Brass Lantern",
+          "name": "North Cape Fishing Boat",
           "img": "public/hog/pearl/ho/honningsvag-004.png",
           "x": 313,
           "y": 432,
@@ -1807,7 +1807,7 @@
         },
         {
           "id": "hon_s4_4",
-          "name": "Pearl Earrings",
+          "name": "Norwegian Silver Sølje Brooch",
           "img": "public/hog/pearl/ho/honningsvag-019.png",
           "x": 667,
           "y": 229,
@@ -1859,7 +1859,7 @@
         },
         {
           "id": "lyb_s1_4",
-          "name": "Wool Scarf",
+          "name": "Seed Vault Wheat Vial",
           "img": "public/hog/pearl/ho/longyearbyen-004.png",
           "x": 313,
           "y": 432,
@@ -2143,7 +2143,7 @@
         },
         {
           "id": "svb_s3_2",
-          "name": "Brass Lantern",
+          "name": "Carved Svalbard Reindeer",
           "img": "public/hog/pearl/ho/svalbard-012.png",
           "x": 325,
           "y": 414,

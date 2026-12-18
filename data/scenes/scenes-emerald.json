@@ -64,7 +64,7 @@
         },
         {
           "id": "amst_s2_1",
-          "name": "Gilded Astrolabe",
+          "name": "Dutch Stroopwafel Plate",
           "img": "public/hog/emerald/ho/amsterdam-006.png",
           "x": 520,
           "y": 256,
@@ -266,7 +266,7 @@
         },
         {
           "id": "brug_s2_1",
-          "name": "Gothic Rose Loupe",
+          "name": "Belgian Waffle & Berries",
           "img": "public/hog/emerald/ho/bruges-paris-006.png",
           "x": 174,
           "y": 399,
@@ -307,7 +307,7 @@
       "objects": [
         {
           "id": "brug_s3_0",
-          "name": "Emerald Sea-Glass Prism",
+          "name": "Figure-Eight Rigging Cord",
           "img": "public/hog/emerald/ho/bruges-paris-010.png",
           "x": 178,
           "y": 411,
@@ -468,7 +468,7 @@
         },
         {
           "id": "dubl_s2_1",
-          "name": "Survey Ledger",
+          "name": "Irish Soda Bread & Jam",
           "img": "public/hog/emerald/ho/dublin-moher-006.png",
           "x": 868,
           "y": 377,
@@ -509,7 +509,7 @@
       "objects": [
         {
           "id": "dubl_s3_0",
-          "name": "Second Sea-Glass Prism",
+          "name": "French Knot-Tying Manual",
           "img": "public/hog/emerald/ho/dublin-moher-010.png",
           "x": 872,
           "y": 389,
@@ -577,7 +577,7 @@
         },
         {
           "id": "dubl_s4_2",
-          "name": "Loose-Leaf Teapot",
+          "name": "Trinity Library Lamp",
           "img": "public/hog/emerald/ho/dublin-moher-017.png",
           "x": 515,
           "y": 243,
@@ -670,7 +670,7 @@
         },
         {
           "id": "nort_s2_1",
-          "name": "Clotted Cream Dish",
+          "name": "Deck Shuffleboard Cue",
           "img": "public/hog/emerald/ho/north-channel-sea-006.png",
           "x": 127,
           "y": 141,
@@ -779,7 +779,7 @@
         },
         {
           "id": "nort_s4_2",
-          "name": "Wool Throw",
+          "name": "Tiered Sultana Scones",
           "img": "public/hog/emerald/ho/north-channel-sea-017.png",
           "x": 224,
           "y": 386,
@@ -872,7 +872,7 @@
         },
         {
           "id": "skye_s2_1",
-          "name": "Whale Fluke Sketch",
+          "name": "Tartan Shortbread Tin",
           "img": "public/hog/emerald/ho/skye-hebrides-006.png",
           "x": 906,
           "y": 139,
@@ -913,7 +913,7 @@
       "objects": [
         {
           "id": "skye_s3_0",
-          "name": "Third Sea-Glass Prism",
+          "name": "Highland Steam Carriage",
           "img": "public/hog/emerald/ho/skye-hebrides-010.png",
           "x": 910,
           "y": 151,
@@ -981,7 +981,7 @@
         },
         {
           "id": "skye_s4_2",
-          "name": "Veranda Lantern",
+          "name": "Neist Point Lighthouse",
           "img": "public/hog/emerald/ho/skye-hebrides-017.png",
           "x": 863,
           "y": 400,
@@ -1074,7 +1074,7 @@
         },
         {
           "id": "ness_s2_1",
-          "name": "Neolithic Relic",
+          "name": "Highland Tartan Scarf",
           "img": "public/hog/emerald/ho/ness-orkney-006.png",
           "x": 500,
           "y": 243,
@@ -1115,7 +1115,7 @@
       "objects": [
         {
           "id": "ness_s3_0",
-          "name": "Fourth Sea-Glass Prism",
+          "name": "Orkney Spiral Medallion",
           "img": "public/hog/emerald/ho/ness-orkney-010.png",
           "x": 504,
           "y": 255,
@@ -1183,7 +1183,7 @@
         },
         {
           "id": "ness_s4_2",
-          "name": "Brass Lantern",
+          "name": "Engraved Pewter Quaich",
           "img": "public/hog/emerald/ho/ness-orkney-017.png",
           "x": 122,
           "y": 128,
@@ -1403,7 +1403,7 @@
         },
         {
           "id": "edin_s4_4",
-          "name": "Fiddle Pin",
+          "name": "Royal Mile Brass Key",
           "img": "public/hog/emerald/ho/edinburgh-019.png",
           "x": 172,
           "y": 393,

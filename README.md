@@ -9,7 +9,7 @@ A cozy golden-age ocean liner voyage, story, and hidden-object adventure aboard 
 - **The Emerald Chronicle** — British Isles, Hebrides, and Northern seas
 - **The Amber Chronicle** — Norwegian fjords, Skagen, and Baltic capitals
 - **The Coral Sea Chronicle** — South Pacific lagoons from Sydney to Tahiti
-- **The Antarctica Chronicle** — Southern Ocean expedition to the Antarctic Peninsula and South Georgia
+- **The Cobalt Chronicle** — Southern Ocean expedition to New Zealand, the Antarctic Peninsula, and South Georgia
 - **The Gold Chronicle** — Alexandria, Suez, Petra, and Nile temples to Giza
 - **The Solis Chronicle** — Caribbean islands, Amazon rainforest, and Machu Picchu
 

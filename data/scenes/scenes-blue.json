@@ -5,7 +5,7 @@
       "objects": [
         {
           "id": "bcn_s1_0",
-          "name": "Compass",
+          "name": "Churros & Hot Chocolate",
           "img": "public/hog/blue/ho/barcelona-000.png",
           "x": 175,
           "y": 160,
@@ -82,7 +82,7 @@
         },
         {
           "id": "bcn_s2_3",
-          "name": "Book",
+          "name": "Catalan Ribbon Castanets",
           "img": "public/hog/blue/ho/barcelona-008.png",
           "x": 319,
           "y": 438,
@@ -105,7 +105,7 @@
       "objects": [
         {
           "id": "bcn_s3_0",
-          "name": "Book",
+          "name": "Gaudí Mosaic Lizard",
           "img": "public/hog/blue/ho/barcelona-010.png",
           "x": 666,
           "y": 218,
@@ -257,7 +257,7 @@
       "objects": [
         {
           "id": "pmi_s2_0",
-          "name": "Map",
+          "name": "Mallorcan Orange Basket",
           "img": "public/hog/blue/ho/palma-005.png",
           "x": 433,
           "y": 299,
@@ -293,7 +293,7 @@
         },
         {
           "id": "pmi_s2_4",
-          "name": "Jug",
+          "name": "Balearic Pearl Strand",
           "img": "public/hog/blue/ho/palma-009.png",
           "x": 176,
           "y": 171,
@@ -436,7 +436,7 @@
         },
         {
           "id": "ajc_s1_3",
-          "name": "Compass",
+          "name": "Corsican Wave Amphora",
           "img": "public/hog/blue/ho/ajaccio-003.png",
           "x": 881,
           "y": 339,
@@ -527,7 +527,7 @@
         },
         {
           "id": "ajc_s3_2",
-          "name": "Tile",
+          "name": "Miniature Bicorne Hat",
           "img": "public/hog/blue/ho/ajaccio-012.png",
           "x": 325,
           "y": 414,
@@ -661,7 +661,7 @@
       "objects": [
         {
           "id": "psa_s2_0",
-          "name": "Jug",
+          "name": "Italian Moka Espresso Pot",
           "img": "public/hog/blue/ho/pisa-005.png",
           "x": 433,
           "y": 299,
@@ -849,7 +849,7 @@
         },
         {
           "id": "rom_s1_4",
-          "name": "Scarf",
+          "name": "Pistachio & Berry Gelato",
           "img": "public/hog/blue/ho/rome-004.png",
           "x": 313,
           "y": 432,
@@ -940,7 +940,7 @@
         },
         {
           "id": "rom_s3_3",
-          "name": "Book",
+          "name": "Bronze Roman Chariot",
           "img": "public/hog/blue/ho/rome-013.png",
           "x": 182,
           "y": 177,
@@ -1024,7 +1024,7 @@
         },
         {
           "id": "nap_s1_1",
-          "name": "Terracotta Jug",
+          "name": "Inlaid Neapolitan Mandolin",
           "img": "public/hog/blue/ho/naples-001.png",
           "x": 427,
           "y": 293,
@@ -1133,7 +1133,7 @@
         },
         {
           "id": "nap_s3_2",
-          "name": "Book",
+          "name": "Sorrento Lemon Bowl",
           "img": "public/hog/blue/ho/naples-012.png",
           "x": 325,
           "y": 414,
@@ -1428,7 +1428,7 @@
         },
         {
           "id": "ven_s1_1",
-          "name": "Tile",
+          "name": "Venetian Jester Mask",
           "img": "public/hog/blue/ho/venice-001.png",
           "x": 427,
           "y": 293,
@@ -1950,7 +1950,7 @@
         },
         {
           "id": "myk_s3_3",
-          "name": "Book",
+          "name": "Greek Inlaid Bouzouki",
           "img": "public/hog/blue/ho/mykonos-013.png",
           "x": 182,
           "y": 177,
@@ -2075,7 +2075,7 @@
       "objects": [
         {
           "id": "ath_s2_0",
-          "name": "Compass",
+          "name": "Athenian Owl Silver Coin",
           "img": "public/hog/blue/ho/athens-005.png",
           "x": 433,
           "y": 299,

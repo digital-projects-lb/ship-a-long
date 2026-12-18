@@ -149,6 +149,7 @@
     },
     {
       "id": "svalbard",
+      "route": "pearl",
       "name": "Svalbard Polar Explorer Duck",
       "port": "Svalbard",
       "img": "public/shop/pearl/ducks/award-svalbard.png"
@@ -224,11 +225,11 @@
       "img": "public/shop/cobalt/ducks/award-ocean.png"
     },
     {
-      "id": "deception",
+      "id": "scott_base",
       "route": "cobalt",
-      "port": "Deception Island & Paradise Harbour",
-      "name": "Gentoo Glacier Explorer Duck",
-      "img": "public/shop/cobalt/ducks/award-deception.png"
+      "port": "Scott Base, Antarctica",
+      "name": "Ross Island Glaciologist Duck",
+      "img": "public/shop/cobalt/ducks/award-scott-base.png"
     },
     {
       "id": "lemaire",
@@ -236,6 +237,13 @@
       "port": "Lemaire Channel & Port Lockroy",
       "name": "Port Lockroy Postmaster Duck",
       "img": "public/shop/cobalt/ducks/award-lemaire.png"
+    },
+    {
+      "id": "deception",
+      "route": "cobalt",
+      "port": "Deception Island & Paradise Harbour",
+      "name": "Gentoo Glacier Explorer Duck",
+      "img": "public/shop/cobalt/ducks/award-deception.png"
     },
     {
       "id": "georgia",
@@ -504,9 +512,9 @@
     {
       "id": "trophy_cobalt",
       "route": "cobalt",
-      "name": "The Antarctica Chronicle Grand Trophy",
+      "name": "The Cobalt Chronicle Grand Trophy",
       "awardTitle": "Polar Star Grand Duck",
-      "unlockHint": "Complete The Antarctica Chronicle",
+      "unlockHint": "Complete The Cobalt Chronicle",
       "img": "public/shop/trophies/trophy-cobalt.png"
     },
     {
@@ -534,12 +542,12 @@
       "img": "public/shop/trophies/trophy-solis.png"
     }
   ],
-  "societyRanks": [
+  "clubRanks": [
     {
       "id": "society_blue",
       "route": "blue",
-      "name": "Estantería Circle",
-      "awardTitle": "Astoria Society — Estantería Circle",
+      "name": "Sapphire Astoria",
+      "awardTitle": "Sapphire Astoria Badge",
       "unlockHint": "Complete The Sapphire Chronicle",
       "img": "public/shop/circles/circle-blue.png",
       "dossierId": "memory_claire"
@@ -547,8 +555,8 @@
     {
       "id": "society_emerald",
       "route": "emerald",
-      "name": "The Emerald Isle Circle",
-      "awardTitle": "Emerald Isle Circle Medallion",
+      "name": "Emerald Astoria",
+      "awardTitle": "Emerald Astoria Badge",
       "unlockHint": "Complete The Emerald Chronicle",
       "img": "public/shop/circles/circle-emerald.png",
       "dossierId": "memory_meera"
@@ -556,8 +564,8 @@
     {
       "id": "society_coral",
       "route": "coral",
-      "name": "The Coral Reef Circle",
-      "awardTitle": "Coral Reef Circle Medallion",
+      "name": "Coral Astoria",
+      "awardTitle": "Coral Astoria Badge",
       "unlockHint": "Complete The Coral Sea Chronicle",
       "img": "public/shop/circles/circle-coral.png",
       "dossierId": "memory_herbert"
@@ -565,8 +573,8 @@
     {
       "id": "society_pearl",
       "route": "pearl",
-      "name": "The Borealis Circle",
-      "awardTitle": "Astoria Society — The Borealis Circle",
+      "name": "Pearl Astoria",
+      "awardTitle": "Pearl Astoria Badge",
       "unlockHint": "Complete The Borealis Chronicle",
       "img": "public/shop/circles/circle-pearl.png",
       "memoryIds": ["memory_henry_edward", "memory_parkers"]
@@ -574,46 +582,46 @@
     {
       "id": "circle_promenade",
       "exclusive": true,
-      "name": "The Promenade Circle",
+      "name": "Promenade Astoria",
       "unlockHint": "By Invitation Only",
       "img": "public/shop/circles/circle-promenade.png"
     },
     {
       "id": "circle_astoria",
       "exclusive": true,
-      "name": "The Astoria Circle",
+      "name": "Estantería Astoria",
       "unlockHint": "By Invitation Only",
       "img": "public/shop/circles/circle-astoria.png"
     },
     {
       "id": "circle_cobalt",
       "route": "cobalt",
-      "name": "The Polar Star Circle",
-      "awardTitle": "Polar Star Circle Medallion",
-      "unlockHint": "Complete The Antarctica Chronicle",
+      "name": "Cobalt Astoria",
+      "awardTitle": "Cobalt Astoria Badge",
+      "unlockHint": "Complete The Cobalt Chronicle",
       "img": "public/shop/circles/circle-cobalt.png"
     },
     {
       "id": "circle_amber",
       "route": "amber",
-      "name": "The Baltic Amber Circle",
-      "awardTitle": "Baltic Amber Circle Medallion",
+      "name": "Amber Astoria",
+      "awardTitle": "Amber Astoria Badge",
       "unlockHint": "Complete The North Sea & Amber Chronicle",
       "img": "public/shop/circles/circle-amber.png"
     },
     {
       "id": "society_gold",
       "route": "gold",
-      "name": "Golden Sands Circle",
-      "awardTitle": "Astoria Society — Golden Sands Circle",
+      "name": "Gold Astoria",
+      "awardTitle": "Gold Astoria Badge",
       "unlockHint": "Complete The Gold Chronicle",
       "img": "public/shop/circles/circle-gold.png"
     },
     {
       "id": "society_solis",
       "route": "solis",
-      "name": "The Solis Circle",
-      "awardTitle": "Astoria Society — The Solis Circle",
+      "name": "Solis Astoria",
+      "awardTitle": "Solis Astoria Badge",
       "unlockHint": "Complete The Solis Chronicle",
       "img": "public/shop/circles/circle-solis.png"
     }

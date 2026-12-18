@@ -55,7 +55,7 @@
       "objects": [
         {
           "id": "pict_s2_0",
-          "name": "1874 Survey Map",
+          "name": "Paua Shell",
           "img": "public/hog/cobalt/ho/picton-005.png",
           "x": 887,
           "y": 160,
@@ -64,7 +64,7 @@
         },
         {
           "id": "pict_s2_1",
-          "name": "Polar Magnetic Needle",
+          "name": "Woven Flax Pāua Basket",
           "img": "public/hog/cobalt/ho/picton-006.png",
           "x": 520,
           "y": 256,
@@ -82,7 +82,7 @@
         },
         {
           "id": "pict_s2_3",
-          "name": "Compass Rose Pendant",
+          "name": "Marlborough Olive Oil Bottle",
           "img": "public/hog/cobalt/ho/picton-008.png",
           "x": 836,
           "y": 397,
@@ -105,7 +105,7 @@
       "objects": [
         {
           "id": "pict_s3_0",
-          "name": "Pavlova Tart",
+          "name": "Thermal Water Thermometer",
           "img": "public/hog/cobalt/ho/picton-010.png",
           "x": 524,
           "y": 232,
@@ -114,7 +114,7 @@
         },
         {
           "id": "pict_s3_1",
-          "name": "Greenstone Compass Rose",
+          "name": "Turquoise Picnic Hamper",
           "img": "public/hog/cobalt/ho/picton-011.png",
           "x": 217,
           "y": 403,
@@ -123,7 +123,7 @@
         },
         {
           "id": "pict_s3_2",
-          "name": "Tory Channel Sketch",
+          "name": "Coral & Gold Resort Bathrobe",
           "img": "public/hog/cobalt/ho/picton-012.png",
           "x": 840,
           "y": 409,
@@ -132,7 +132,7 @@
         },
         {
           "id": "pict_s3_3",
-          "name": "Paua Shell",
+          "name": "Petal & Pebble Bowl",
           "img": "public/hog/cobalt/ho/picton-013.png",
           "x": 138,
           "y": 129,
@@ -141,7 +141,7 @@
         },
         {
           "id": "pict_s3_4",
-          "name": "Field Notebook",
+          "name": "Sunglasses & Sun Hat",
           "img": "public/hog/cobalt/ho/picton-014.png",
           "x": 901,
           "y": 155,
@@ -155,44 +155,94 @@
       "objects": [
         {
           "id": "pict_s4_0",
-          "name": "First Quartz Prism",
+          "name": "Scientific Specimen Canister",
           "img": "public/hog/cobalt/ho/picton-015.png",
+          "x": 524,
+          "y": 232,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "pict_s4_1",
+          "name": "Ocean Drifter Buoy",
+          "img": "public/hog/cobalt/ho/picton-016.png",
+          "x": 217,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "pict_s4_2",
+          "name": "Coiled Rope",
+          "img": "public/hog/cobalt/ho/picton-017.png",
+          "x": 840,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "pict_s4_3",
+          "name": "Wooden Oar",
+          "img": "public/hog/cobalt/ho/picton-018.png",
+          "x": 138,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "pict_s4_4",
+          "name": "Brass Marine Barometer",
+          "img": "public/hog/cobalt/ho/picton-019.png",
+          "x": 901,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/cobalt/backgrounds/picton-e.png",
+      "objects": [
+        {
+          "id": "pict_s5_0",
+          "name": "Cobalt Chess Knight",
+          "img": "public/hog/cobalt/ho/picton-020.png",
           "x": 221,
           "y": 415,
           "w": 88,
           "h": 72
         },
         {
-          "id": "pict_s4_1",
-          "name": "Oilskin Packet",
-          "img": "public/hog/cobalt/ho/picton-016.png",
+          "id": "pict_s5_1",
+          "name": "Iridescent Pāua Chess Queen",
+          "img": "public/hog/cobalt/ho/picton-021.png",
           "x": 844,
           "y": 385,
           "w": 88,
           "h": 72
         },
         {
-          "id": "pict_s4_2",
-          "name": "Cook Strait Chart",
-          "img": "public/hog/cobalt/ho/picton-017.png",
+          "id": "pict_s5_2",
+          "name": "Vintage Brass Chess Clock",
+          "img": "public/hog/cobalt/ho/picton-022.png",
           "x": 142,
           "y": 141,
           "w": 82,
           "h": 68
         },
         {
-          "id": "pict_s4_3",
-          "name": "Brass Lantern",
-          "img": "public/hog/cobalt/ho/picton-018.png",
+          "id": "pict_s5_3",
+          "name": "Brass Lounge Table Lamp",
+          "img": "public/hog/cobalt/ho/picton-023.png",
           "x": 905,
           "y": 167,
           "w": 82,
           "h": 68
         },
         {
-          "id": "pict_s4_4",
-          "name": "Teacup",
-          "img": "public/hog/cobalt/ho/picton-019.png",
+          "id": "pict_s5_4",
+          "name": "Porcelain Teacup & Saucer",
+          "img": "public/hog/cobalt/ho/picton-024.png",
           "x": 538,
           "y": 227,
           "w": 86,
@@ -216,7 +266,7 @@
         },
         {
           "id": "milf_s1_1",
-          "name": "Waterfall Sketch",
+          "name": "Miniature Alpine Helicopter",
           "img": "public/hog/cobalt/ho/milford-001.png",
           "x": 532,
           "y": 252,
@@ -257,7 +307,7 @@
       "objects": [
         {
           "id": "milf_s2_0",
-          "name": "1874 Expedition Diary",
+          "name": "Fiordland Field Guide",
           "img": "public/hog/cobalt/ho/milford-005.png",
           "x": 536,
           "y": 228,
@@ -275,7 +325,7 @@
         },
         {
           "id": "milf_s2_2",
-          "name": "Brass Compass",
+          "name": "Kea Parrot Feather",
           "img": "public/hog/cobalt/ho/milford-007.png",
           "x": 852,
           "y": 405,
@@ -284,7 +334,7 @@
         },
         {
           "id": "milf_s2_3",
-          "name": "Tide Table",
+          "name": "Pounamu Koru Pendant",
           "img": "public/hog/cobalt/ho/milford-008.png",
           "x": 150,
           "y": 125,
@@ -293,7 +343,7 @@
         },
         {
           "id": "milf_s2_4",
-          "name": "Magnifier",
+          "name": "Alpine Wind Anemometer",
           "img": "public/hog/cobalt/ho/milford-009.png",
           "x": 913,
           "y": 151,
@@ -307,7 +357,7 @@
       "objects": [
         {
           "id": "milf_s3_0",
-          "name": "Second Quartz Prism",
+          "name": "Glacial Water",
           "img": "public/hog/cobalt/ho/milford-010.png",
           "x": 178,
           "y": 411,
@@ -357,7 +407,7 @@
       "objects": [
         {
           "id": "milf_s4_0",
-          "name": "Two Quartz Prisms",
+          "name": "Wooden Paddle",
           "img": "public/hog/cobalt/ho/milford-015.png",
           "x": 860,
           "y": 393,
@@ -375,7 +425,7 @@
         },
         {
           "id": "milf_s4_2",
-          "name": "Deck Lantern",
+          "name": "Waterproof Dry-Bag Pack",
           "img": "public/hog/cobalt/ho/milford-017.png",
           "x": 921,
           "y": 139,
@@ -393,7 +443,7 @@
         },
         {
           "id": "milf_s4_4",
-          "name": "Pocket Watch",
+          "name": "Plate of ANZAC Biscuits",
           "img": "public/hog/cobalt/ho/milford-019.png",
           "x": 192,
           "y": 406,
@@ -436,7 +486,7 @@
         },
         {
           "id": "sout_s1_3",
-          "name": "Binoculars",
+          "name": "Wandering Albatross Figurine",
           "img": "public/hog/cobalt/ho/ocean-003.png",
           "x": 162,
           "y": 157,
@@ -459,7 +509,7 @@
       "objects": [
         {
           "id": "sout_s2_0",
-          "name": "Polar Trivia Card",
+          "name": "Humpback Whale Sketch",
           "img": "public/hog/cobalt/ho/ocean-005.png",
           "x": 190,
           "y": 407,
@@ -468,7 +518,7 @@
         },
         {
           "id": "sout_s2_1",
-          "name": "Iceberg Sketch",
+          "name": "Sailor's Knot Bracelet",
           "img": "public/hog/cobalt/ho/ocean-006.png",
           "x": 868,
           "y": 377,
@@ -477,7 +527,7 @@
         },
         {
           "id": "sout_s2_2",
-          "name": "Brass Dividers",
+          "name": "Brass Ship's Sextant",
           "img": "public/hog/cobalt/ho/ocean-007.png",
           "x": 166,
           "y": 133,
@@ -527,7 +577,7 @@
         },
         {
           "id": "sout_s3_2",
-          "name": "Geomagnetic Diagram",
+          "name": "Spiced Ginger Biscuit Tin",
           "img": "public/hog/cobalt/ho/ocean-012.png",
           "x": 878,
           "y": 171,
@@ -545,7 +595,7 @@
         },
         {
           "id": "sout_s3_4",
-          "name": "Loupe",
+          "name": "Night-Vision Binoculars",
           "img": "public/hog/cobalt/ho/ocean-014.png",
           "x": 204,
           "y": 402,
@@ -559,7 +609,7 @@
       "objects": [
         {
           "id": "sout_s4_0",
-          "name": "Star Almanac",
+          "name": "Southern Star Atlas",
           "img": "public/hog/cobalt/ho/ocean-015.png",
           "x": 174,
           "y": 157,
@@ -595,7 +645,7 @@
         },
         {
           "id": "sout_s4_4",
-          "name": "Lantern",
+          "name": "Orange Life-Ring Buoy",
           "img": "public/hog/cobalt/ho/ocean-019.png",
           "x": 886,
           "y": 384,
@@ -605,202 +655,202 @@
       ]
     }
   ],
-  "deception": [
+  "scott_base": [
     {
-      "bg": "public/hog/cobalt/backgrounds/deception-a.png",
+      "bg": "public/hog/cobalt/backgrounds/scott-a.png",
       "objects": [
         {
-          "id": "dece_s1_0",
-          "name": "Caldera Map",
-          "img": "public/hog/cobalt/ho/deception-000.png",
-          "x": 202,
-          "y": 403,
-          "w": 88,
-          "h": 72
+          "id": "scot_s1_0",
+          "name": "Timber & Brass Weather-Vane Signpost",
+          "img": "public/hog/cobalt/ho/scott-000.png",
+          "x": 160,
+          "y": 150,
+          "w": 84,
+          "h": 70
         },
         {
-          "id": "dece_s1_1",
-          "name": "Volcanic Pumice",
-          "img": "public/hog/cobalt/ho/deception-001.png",
+          "id": "scot_s1_1",
+          "name": "Wooden Snowshoes",
+          "img": "public/hog/cobalt/ho/scott-001.png",
           "x": 880,
-          "y": 409,
-          "w": 88,
-          "h": 72
-        },
-        {
-          "id": "dece_s1_2",
-          "name": "Brass Spyglass",
-          "img": "public/hog/cobalt/ho/deception-002.png",
-          "x": 123,
-          "y": 129,
-          "w": 82,
-          "h": 68
-        },
-        {
-          "id": "dece_s1_3",
-          "name": "Compass",
-          "img": "public/hog/cobalt/ho/deception-003.png",
-          "x": 886,
           "y": 155,
-          "w": 82,
-          "h": 68
+          "w": 84,
+          "h": 70
         },
         {
-          "id": "dece_s1_4",
-          "name": "Postcard",
-          "img": "public/hog/cobalt/ho/deception-004.png",
-          "x": 519,
-          "y": 251,
+          "id": "scot_s1_2",
+          "name": "Scott Base Expedition Parka",
+          "img": "public/hog/cobalt/ho/scott-002.png",
+          "x": 520,
+          "y": 240,
           "w": 86,
           "h": 70
+        },
+        {
+          "id": "scot_s1_3",
+          "name": "Glacier Ice-Core Tube",
+          "img": "public/hog/cobalt/ho/scott-003.png",
+          "x": 205,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "scot_s1_4",
+          "name": "Polar Two-Way Radio",
+          "img": "public/hog/cobalt/ho/scott-004.png",
+          "x": 865,
+          "y": 395,
+          "w": 88,
+          "h": 72
         }
       ]
     },
     {
-      "bg": "public/hog/cobalt/backgrounds/deception-b.png",
+      "bg": "public/hog/cobalt/backgrounds/scott-b.png",
       "objects": [
         {
-          "id": "dece_s2_0",
-          "name": "Third Quartz Prism",
-          "img": "public/hog/cobalt/ho/deception-005.png",
-          "x": 884,
+          "id": "scot_s2_0",
+          "name": "Polar Snow Goggles",
+          "img": "public/hog/cobalt/ho/scott-005.png",
+          "x": 515,
+          "y": 235,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "scot_s2_1",
+          "name": "Brass Field Binoculars",
+          "img": "public/hog/cobalt/ho/scott-006.png",
+          "x": 195,
+          "y": 395,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "scot_s2_2",
+          "name": "Knitted Wool Beanie",
+          "img": "public/hog/cobalt/ho/scott-007.png",
+          "x": 855,
+          "y": 400,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "scot_s2_3",
+          "name": "Insulated Thermos Flask",
+          "img": "public/hog/cobalt/ho/scott-008.png",
+          "x": 150,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "scot_s2_4",
+          "name": "Cobalt Ocean Drifter Buoy",
+          "img": "public/hog/cobalt/ho/scott-009.png",
+          "x": 895,
+          "y": 160,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/cobalt/backgrounds/scott-c.png",
+      "objects": [
+        {
+          "id": "scot_s3_0",
+          "name": "Brass Expedition Lantern",
+          "img": "public/hog/cobalt/ho/scott-010.png",
+          "x": 525,
+          "y": 245,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "scot_s3_1",
+          "name": "Wooden Polar Sledge",
+          "img": "public/hog/cobalt/ho/scott-011.png",
+          "x": 870,
           "y": 385,
           "w": 88,
           "h": 72
         },
         {
-          "id": "dece_s2_1",
-          "name": "Iron Instrument Box",
-          "img": "public/hog/cobalt/ho/deception-006.png",
-          "x": 127,
-          "y": 141,
+          "id": "scot_s3_2",
+          "name": "Brass Balance Scale",
+          "img": "public/hog/cobalt/ho/scott-012.png",
+          "x": 185,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "scot_s3_3",
+          "name": "1902 Expedition Logbook",
+          "img": "public/hog/cobalt/ho/scott-013.png",
+          "x": 145,
+          "y": 150,
           "w": 82,
           "h": 68
         },
         {
-          "id": "dece_s2_2",
-          "name": "1874 Plaque Rubbing",
-          "img": "public/hog/cobalt/ho/deception-007.png",
+          "id": "scot_s3_4",
+          "name": "Vintage Tin Biscuit Box",
+          "img": "public/hog/cobalt/ho/scott-014.png",
           "x": 890,
-          "y": 167,
-          "w": 82,
-          "h": 68
-        },
-        {
-          "id": "dece_s2_3",
-          "name": "Magnifier",
-          "img": "public/hog/cobalt/ho/deception-008.png",
-          "x": 523,
-          "y": 227,
-          "w": 86,
-          "h": 70
-        },
-        {
-          "id": "dece_s2_4",
-          "name": "Journal",
-          "img": "public/hog/cobalt/ho/deception-009.png",
-          "x": 216,
-          "y": 398,
-          "w": 88,
-          "h": 72
-        }
-      ]
-    },
-    {
-      "bg": "public/hog/cobalt/backgrounds/deception-c.png",
-      "objects": [
-        {
-          "id": "dece_s3_0",
-          "name": "Zodiac Paddle",
-          "img": "public/hog/cobalt/ho/deception-010.png",
-          "x": 131,
-          "y": 153,
-          "w": 82,
-          "h": 68
-        },
-        {
-          "id": "dece_s3_1",
-          "name": "Gentoo Penguin Pin",
-          "img": "public/hog/cobalt/ho/deception-011.png",
-          "x": 894,
-          "y": 143,
-          "w": 82,
-          "h": 68
-        },
-        {
-          "id": "dece_s3_2",
-          "name": "Glacier Sketch",
-          "img": "public/hog/cobalt/ho/deception-012.png",
-          "x": 527,
-          "y": 239,
-          "w": 86,
-          "h": 70
-        },
-        {
-          "id": "dece_s3_3",
-          "name": "Waterproof Bag",
-          "img": "public/hog/cobalt/ho/deception-013.png",
-          "x": 220,
-          "y": 410,
-          "w": 88,
-          "h": 72
-        },
-        {
-          "id": "dece_s3_4",
-          "name": "Loupe",
-          "img": "public/hog/cobalt/ho/deception-014.png",
-          "x": 843,
-          "y": 380,
-          "w": 88,
-          "h": 72
-        }
-      ]
-    },
-    {
-      "bg": "public/hog/cobalt/backgrounds/deception-d.png",
-      "objects": [
-        {
-          "id": "dece_s4_0",
-          "name": "Three Quartz Prisms",
-          "img": "public/hog/cobalt/ho/deception-015.png",
-          "x": 898,
           "y": 155,
           "w": 82,
           "h": 68
-        },
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/cobalt/backgrounds/scott-d.png",
+      "objects": [
         {
-          "id": "dece_s4_1",
-          "name": "South Georgia Chart",
-          "img": "public/hog/cobalt/ho/deception-016.png",
-          "x": 531,
-          "y": 251,
+          "id": "scot_s4_0",
+          "name": "Scientific Specimen Canister",
+          "img": "public/hog/cobalt/ho/scott-015.png",
+          "x": 510,
+          "y": 235,
           "w": 86,
           "h": 70
         },
         {
-          "id": "dece_s4_2",
-          "name": "Brass Lamp",
-          "img": "public/hog/cobalt/ho/deception-017.png",
-          "x": 224,
-          "y": 386,
+          "id": "scot_s4_1",
+          "name": "Brass Vernier Calipers",
+          "img": "public/hog/cobalt/ho/scott-016.png",
+          "x": 200,
+          "y": 400,
           "w": 88,
           "h": 72
         },
         {
-          "id": "dece_s4_3",
-          "name": "Hot Chocolate Pot",
-          "img": "public/hog/cobalt/ho/deception-018.png",
-          "x": 847,
-          "y": 392,
+          "id": "scot_s4_2",
+          "name": "Winter-Over Recipe Binder",
+          "img": "public/hog/cobalt/ho/scott-017.png",
+          "x": 860,
+          "y": 395,
           "w": 88,
           "h": 72
         },
         {
-          "id": "dece_s4_4",
-          "name": "Ruler",
-          "img": "public/hog/cobalt/ho/deception-019.png",
-          "x": 145,
-          "y": 148,
+          "id": "scot_s4_3",
+          "name": "Jar of Spiced Poached Pears",
+          "img": "public/hog/cobalt/ho/scott-018.png",
+          "x": 155,
+          "y": 140,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "scot_s4_4",
+          "name": "Artisan Sourdough Loaf",
+          "img": "public/hog/cobalt/ho/scott-019.png",
+          "x": 885,
+          "y": 150,
           "w": 82,
           "h": 68
         }
@@ -822,7 +872,7 @@
         },
         {
           "id": "lema_s1_1",
-          "name": "Iceberg Sketch",
+          "name": "Carved Gentoo Penguin",
           "img": "public/hog/cobalt/ho/lemaire-001.png",
           "x": 139,
           "y": 137,
@@ -831,7 +881,7 @@
         },
         {
           "id": "lema_s1_2",
-          "name": "Brass Telescope",
+          "name": "Miniature Zodiac Boat",
           "img": "public/hog/cobalt/ho/lemaire-002.png",
           "x": 902,
           "y": 163,
@@ -840,7 +890,7 @@
         },
         {
           "id": "lema_s1_3",
-          "name": "Compass",
+          "name": "Port Lockroy Red Postbox",
           "img": "public/hog/cobalt/ho/lemaire-003.png",
           "x": 535,
           "y": 223,
@@ -940,7 +990,7 @@
         },
         {
           "id": "lema_s3_3",
-          "name": "Magnifier",
+          "name": "Bundled Antarctic Postcards",
           "img": "public/hog/cobalt/ho/lemaire-013.png",
           "x": 859,
           "y": 388,
@@ -949,7 +999,7 @@
         },
         {
           "id": "lema_s3_4",
-          "name": "Pencil",
+          "name": "Iceberg Thermometer Gauge",
           "img": "public/hog/cobalt/ho/lemaire-014.png",
           "x": 157,
           "y": 144,
@@ -981,7 +1031,7 @@
         },
         {
           "id": "lema_s4_2",
-          "name": "Brass Lantern",
+          "name": "Whale-Tail Porcelain Dish",
           "img": "public/hog/cobalt/ho/lemaire-017.png",
           "x": 863,
           "y": 400,
@@ -999,10 +1049,212 @@
         },
         {
           "id": "lema_s4_4",
-          "name": "Teacup",
+          "name": "Painted Souvenir Oar",
           "img": "public/hog/cobalt/ho/lemaire-019.png",
           "x": 924,
           "y": 146,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    }
+  ],
+  "deception": [
+    {
+      "bg": "public/hog/cobalt/backgrounds/deception-a.png",
+      "objects": [
+        {
+          "id": "dece_s1_0",
+          "name": "Vintage Rangefinder Camera",
+          "img": "public/hog/cobalt/ho/deception-000.png",
+          "x": 202,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dece_s1_1",
+          "name": "Volcanic Pumice",
+          "img": "public/hog/cobalt/ho/deception-001.png",
+          "x": 880,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dece_s1_2",
+          "name": "Geothermal Water Vial",
+          "img": "public/hog/cobalt/ho/deception-002.png",
+          "x": 123,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s1_3",
+          "name": "Copper Hot Cocoa Mug",
+          "img": "public/hog/cobalt/ho/deception-003.png",
+          "x": 886,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s1_4",
+          "name": "Neptune's Bellows Postcard",
+          "img": "public/hog/cobalt/ho/deception-004.png",
+          "x": 519,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/cobalt/backgrounds/deception-b.png",
+      "objects": [
+        {
+          "id": "dece_s2_0",
+          "name": "Volcanic Rock",
+          "img": "public/hog/cobalt/ho/deception-005.png",
+          "x": 884,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dece_s2_1",
+          "name": "Iron Instrument Box",
+          "img": "public/hog/cobalt/ho/deception-006.png",
+          "x": 127,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s2_2",
+          "name": "Whalers Bay Brass Plaque",
+          "img": "public/hog/cobalt/ho/deception-007.png",
+          "x": 890,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s2_3",
+          "name": "Weathered Brass Ship Rivet",
+          "img": "public/hog/cobalt/ho/deception-008.png",
+          "x": 523,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "dece_s2_4",
+          "name": "Journal",
+          "img": "public/hog/cobalt/ho/deception-009.png",
+          "x": 216,
+          "y": 398,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/cobalt/backgrounds/deception-c.png",
+      "objects": [
+        {
+          "id": "dece_s3_0",
+          "name": "Zodiac Paddle",
+          "img": "public/hog/cobalt/ho/deception-010.png",
+          "x": 131,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s3_1",
+          "name": "Gentoo Penguin Pin",
+          "img": "public/hog/cobalt/ho/deception-011.png",
+          "x": 894,
+          "y": 143,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s3_2",
+          "name": "Glacier Sketch",
+          "img": "public/hog/cobalt/ho/deception-012.png",
+          "x": 527,
+          "y": 239,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "dece_s3_3",
+          "name": "Waterproof Bag",
+          "img": "public/hog/cobalt/ho/deception-013.png",
+          "x": 220,
+          "y": 410,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dece_s3_4",
+          "name": "Diver's Underwater Slate",
+          "img": "public/hog/cobalt/ho/deception-014.png",
+          "x": 843,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/cobalt/backgrounds/deception-d.png",
+      "objects": [
+        {
+          "id": "dece_s4_0",
+          "name": "Snorkel Set",
+          "img": "public/hog/cobalt/ho/deception-015.png",
+          "x": 898,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dece_s4_1",
+          "name": "South Georgia Chart",
+          "img": "public/hog/cobalt/ho/deception-016.png",
+          "x": 531,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "dece_s4_2",
+          "name": "Diver's Wrist Depth Gauge",
+          "img": "public/hog/cobalt/ho/deception-017.png",
+          "x": 224,
+          "y": 386,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dece_s4_3",
+          "name": "Hot Chocolate Pot",
+          "img": "public/hog/cobalt/ho/deception-018.png",
+          "x": 847,
+          "y": 392,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dece_s4_4",
+          "name": "Tagged Pumice Specimen",
+          "img": "public/hog/cobalt/ho/deception-019.png",
+          "x": 145,
+          "y": 148,
           "w": 82,
           "h": 68
         }
@@ -1015,7 +1267,7 @@
       "objects": [
         {
           "id": "sout_s1_0",
-          "name": "Grytviken Postcard",
+          "name": "Bronze Endurance Ship Model",
           "img": "public/hog/cobalt/ho/georgia-000.png",
           "x": 155,
           "y": 145,
@@ -1042,7 +1294,7 @@
         },
         {
           "id": "sout_s1_3",
-          "name": "Spyglass",
+          "name": "Polar Surveying Transit",
           "img": "public/hog/cobalt/ho/georgia-003.png",
           "x": 189,
           "y": 402,
@@ -1051,7 +1303,7 @@
         },
         {
           "id": "sout_s1_4",
-          "name": "Journal",
+          "name": "Basket of Sourdough Rolls",
           "img": "public/hog/cobalt/ho/georgia-004.png",
           "x": 867,
           "y": 408,
@@ -1074,7 +1326,7 @@
         },
         {
           "id": "sout_s2_1",
-          "name": "1874 Polar Transit",
+          "name": "Brass Expedition Transit",
           "img": "public/hog/cobalt/ho/georgia-006.png",
           "x": 500,
           "y": 243,
@@ -1115,7 +1367,7 @@
       "objects": [
         {
           "id": "sout_s3_0",
-          "name": "Polar Star-Beam Lens",
+          "name": "Cobalt Ice-Core Lens",
           "img": "public/hog/cobalt/ho/georgia-010.png",
           "x": 504,
           "y": 255,
@@ -1124,7 +1376,7 @@
         },
         {
           "id": "sout_s3_1",
-          "name": "Sanctuary Chart",
+          "name": "Jar of Marinated Winter Fruits",
           "img": "public/hog/cobalt/ho/georgia-011.png",
           "x": 197,
           "y": 390,
@@ -1201,7 +1453,7 @@
         },
         {
           "id": "sout_s4_4",
-          "name": "Compass",
+          "name": "Chess King",
           "img": "public/hog/cobalt/ho/georgia-019.png",
           "x": 518,
           "y": 250,
@@ -1224,7 +1476,7 @@
         },
         {
           "id": "sout_s5_1",
-          "name": "Brass Compass",
+          "name": "Spiced Pears",
           "img": "public/hog/cobalt/ho/georgia-021.png",
           "x": 126,
           "y": 140,
@@ -1233,7 +1485,7 @@
         },
         {
           "id": "sout_s5_2",
-          "name": "Velvet Transit Case",
+          "name": "Silk Map Ribbon",
           "img": "public/hog/cobalt/ho/georgia-022.png",
           "x": 889,
           "y": 166,

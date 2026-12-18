@@ -23,7 +23,7 @@
         },
         {
           "id": "alx_s1_2",
-          "name": "Brass Spyglass",
+          "name": "Marble Pharos Lighthouse",
           "img": "public/hog/gold/ho/alexandria-002.png",
           "x": 699,
           "y": 236,
@@ -41,7 +41,7 @@
         },
         {
           "id": "alx_s1_4",
-          "name": "Harbour Lantern",
+          "name": "Turquoise Brass Dallah Pot",
           "img": "public/hog/gold/ho/alexandria-004.png",
           "x": 313,
           "y": 432,
@@ -216,7 +216,7 @@
         },
         {
           "id": "psd_s1_1",
-          "name": "Brass Spyglass",
+          "name": "Wooden Red Sea Dhow",
           "img": "public/hog/gold/ho/suez-canal-001.png",
           "x": 427,
           "y": 293,
@@ -234,7 +234,7 @@
         },
         {
           "id": "psd_s1_3",
-          "name": "Harbour Lantern",
+          "name": "Arabian Frankincense Vial",
           "img": "public/hog/gold/ho/suez-canal-003.png",
           "x": 881,
           "y": 339,
@@ -307,7 +307,7 @@
       "objects": [
         {
           "id": "psd_s3_0",
-          "name": "Field Notebook",
+          "name": "Bedouin Woven Saddlebag",
           "img": "public/hog/gold/ho/suez-canal-020.png",
           "x": 666,
           "y": 218,
@@ -638,7 +638,7 @@
         },
         {
           "id": "aqb_s1_3",
-          "name": "Field Notebook",
+          "name": "Desert Sand-Art Bottle",
           "img": "public/hog/gold/ho/petra-003.png",
           "x": 881,
           "y": 339,
@@ -738,7 +738,7 @@
         },
         {
           "id": "aqb_s3_3",
-          "name": "Hanging Lantern",
+          "name": "Rose-Sandstone Treasury Model",
           "img": "public/hog/gold/ho/petra-013.png",
           "x": 182,
           "y": 177,
@@ -822,7 +822,7 @@
         },
         {
           "id": "lux_s1_1",
-          "name": "Brass Lantern",
+          "name": "Lotus-Painted Jewelry Box",
           "img": "public/hog/gold/ho/luxor-001.png",
           "x": 427,
           "y": 293,
@@ -972,7 +972,7 @@
         },
         {
           "id": "lux_s4_1",
-          "name": "Rose Teapot",
+          "name": "Striped Hot-Air Balloon",
           "img": "public/hog/gold/ho/luxor-016.png",
           "x": 331,
           "y": 420,
@@ -1024,7 +1024,7 @@
         },
         {
           "id": "asw_s1_1",
-          "name": "Rose Teapot",
+          "name": "Lapis Horus Falcon Amulet",
           "img": "public/hog/gold/ho/aswan-001.png",
           "x": 427,
           "y": 293,
@@ -1124,7 +1124,7 @@
         },
         {
           "id": "asw_s3_1",
-          "name": "Oil Lantern",
+          "name": "Woven Nubian Reed Platter",
           "img": "public/hog/gold/ho/aswan-011.png",
           "x": 893,
           "y": 351,
@@ -1285,7 +1285,7 @@
         },
         {
           "id": "abs_s2_2",
-          "name": "Field Notebook",
+          "name": "Pink-Granite Temple Relief",
           "img": "public/hog/gold/ho/abu-simbel-007.png",
           "x": 887,
           "y": 345,
@@ -1367,7 +1367,7 @@
       "objects": [
         {
           "id": "abs_s4_0",
-          "name": "Open Compendium",
+          "name": "Gilded Ankh Key Pendant",
           "img": "public/hog/gold/ho/abu-simbel-015.png",
           "x": 899,
           "y": 357,
@@ -1619,7 +1619,7 @@
       "objects": [
         {
           "id": "giz_s5_0",
-          "name": "gold scarab",
+          "name": "Gold-Veined Scarab",
           "img": "public/hog/gold/ho/giza-020.png",
           "x": 220,
           "y": 210,
@@ -1628,7 +1628,7 @@
         },
         {
           "id": "giz_s5_1",
-          "name": "Brass Star-Finder",
+          "name": "Brass & Lapis Astrolabe",
           "img": "public/hog/gold/ho/giza-021.png",
           "x": 450,
           "y": 310,

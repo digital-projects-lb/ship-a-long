@@ -55,7 +55,7 @@
       "objects": [
         {
           "id": "jam_s2_0",
-          "name": "Brass Heliostat",
+          "name": "Blue Mountain Coffee Mug",
           "img": "public/hog/solis/ho/jamaica-005.png",
           "x": 433,
           "y": 299,
@@ -164,7 +164,7 @@
         },
         {
           "id": "jam_s4_1",
-          "name": "Pineapple Punch",
+          "name": "Ginger-Pineapple Punch",
           "img": "public/hog/solis/ho/jamaica-016.png",
           "x": 331,
           "y": 420,
@@ -257,7 +257,7 @@
       "objects": [
         {
           "id": "aru_s2_0",
-          "name": "Signal Mirror",
+          "name": "California Lighthouse Model",
           "img": "public/hog/solis/ho/aruba-005.png",
           "x": 433,
           "y": 299,
@@ -366,7 +366,7 @@
         },
         {
           "id": "aru_s4_1",
-          "name": "Plantain Crisps",
+          "name": "Spiced Plantain Crisps",
           "img": "public/hog/solis/ho/aruba-016.png",
           "x": 331,
           "y": 420,
@@ -459,7 +459,7 @@
       "objects": [
         {
           "id": "cur_s2_0",
-          "name": "Armillary Sphere",
+          "name": "Pastel Willemstad Gable",
           "img": "public/hog/solis/ho/curacao-005.png",
           "x": 433,
           "y": 299,
@@ -568,7 +568,7 @@
         },
         {
           "id": "cur_s4_1",
-          "name": "Passionfruit Drink",
+          "name": "Passionfruit-Lime Mocktail",
           "img": "public/hog/solis/ho/curacao-016.png",
           "x": 331,
           "y": 420,
@@ -661,7 +661,7 @@
       "objects": [
         {
           "id": "bon_s2_0",
-          "name": "Marble Sundial",
+          "name": "Pink Flamingo & Salt",
           "img": "public/hog/solis/ho/bonaire-005.png",
           "x": 433,
           "y": 299,
@@ -770,7 +770,7 @@
         },
         {
           "id": "bon_s4_1",
-          "name": "Paint Palette",
+          "name": "Star-Chart Sketchpad",
           "img": "public/hog/solis/ho/bonaire-016.png",
           "x": 331,
           "y": 420,
@@ -863,7 +863,7 @@
       "objects": [
         {
           "id": "san_s2_0",
-          "name": "Solar Mirror",
+          "name": "Warm Pão de Queijo",
           "img": "public/hog/solis/ho/santarem-005.png",
           "x": 433,
           "y": 299,
@@ -1065,7 +1065,7 @@
       "objects": [
         {
           "id": "alt_s2_0",
-          "name": "Flood Calendar",
+          "name": "Carved Amazon Paddle",
           "img": "public/hog/solis/ho/alter-chao-005.png",
           "x": 433,
           "y": 299,
@@ -1174,7 +1174,7 @@
         },
         {
           "id": "alt_s4_1",
-          "name": "Watercolour Set",
+          "name": "Blue Morpho Specimen",
           "img": "public/hog/solis/ho/alter-chao-016.png",
           "x": 331,
           "y": 420,
@@ -1267,7 +1267,7 @@
       "objects": [
         {
           "id": "man_s2_0",
-          "name": "Canopy Map",
+          "name": "Amazonian Cacao Truffles",
           "img": "public/hog/solis/ho/manaus-005.png",
           "x": 433,
           "y": 299,
@@ -1376,7 +1376,7 @@
         },
         {
           "id": "man_s4_1",
-          "name": "Brass Lamp",
+          "name": "Scarlet Macaw Feather",
           "img": "public/hog/solis/ho/manaus-016.png",
           "x": 331,
           "y": 420,
@@ -1569,7 +1569,7 @@
       "objects": [
         {
           "id": "mac_s4_0",
-          "name": "Society Medallion",
+          "name": "Intihuatana Sun-Stone",
           "img": "public/hog/solis/ho/machu-picchu-015.png",
           "x": 899,
           "y": 357,
@@ -1605,7 +1605,7 @@
         },
         {
           "id": "mac_s4_4",
-          "name": "Sanctuary Lantern",
+          "name": "Woven Andean Textile Pouch",
           "img": "public/hog/solis/ho/machu-picchu-019.png",
           "x": 667,
           "y": 229,

@@ -32,7 +32,7 @@
         },
         {
           "id": "sydn_s1_3",
-          "name": "Coral Compass Pin",
+          "name": "Australian Lamington Plate",
           "img": "public/hog/coral/ho/sydney-003.png",
           "x": 209,
           "y": 415,
@@ -234,7 +234,7 @@
         },
         {
           "id": "cora_s1_3",
-          "name": "Brass Whistle",
+          "name": "Pacific Star-Chart Cards",
           "img": "public/hog/coral/ho/sea-003.png",
           "x": 848,
           "y": 393,
@@ -384,7 +384,7 @@
         },
         {
           "id": "cora_s4_3",
-          "name": "Tide Table",
+          "name": "Hibiscus-Ginger Punch",
           "img": "public/hog/coral/ho/sea-018.png",
           "x": 499,
           "y": 235,
@@ -436,7 +436,7 @@
         },
         {
           "id": "isle_s1_3",
-          "name": "Lagoon Map",
+          "name": "Carved Outrigger Paddle",
           "img": "public/hog/coral/ho/pines-003.png",
           "x": 162,
           "y": 157,
@@ -459,7 +459,7 @@
       "objects": [
         {
           "id": "isle_s2_0",
-          "name": "First Pearl Star-Disc",
+          "name": "Pressed Araucaria Fern",
           "img": "public/hog/coral/ho/pines-005.png",
           "x": 190,
           "y": 407,
@@ -568,7 +568,7 @@
         },
         {
           "id": "isle_s4_1",
-          "name": "Sunset Lantern",
+          "name": "Turquoise Snorkel Set",
           "img": "public/hog/coral/ho/pines-016.png",
           "x": 882,
           "y": 147,
@@ -638,7 +638,7 @@
         },
         {
           "id": "myst_s1_3",
-          "name": "Compass",
+          "name": "Woven Palm Sun Hat",
           "img": "public/hog/coral/ho/mystery-003.png",
           "x": 886,
           "y": 155,
@@ -661,7 +661,7 @@
       "objects": [
         {
           "id": "myst_s2_0",
-          "name": "Second Pearl Star-Disc",
+          "name": "Pressed Sea-Hibiscus",
           "img": "public/hog/coral/ho/mystery-005.png",
           "x": 884,
           "y": 385,
@@ -770,7 +770,7 @@
         },
         {
           "id": "myst_s4_1",
-          "name": "Iced Tea Pitcher",
+          "name": "Fresh Golden Pineapple",
           "img": "public/hog/coral/ho/mystery-016.png",
           "x": 531,
           "y": 251,
@@ -840,7 +840,7 @@
         },
         {
           "id": "drav_s1_3",
-          "name": "Hibiscus Blossom",
+          "name": "Woven Pandanus Fan",
           "img": "public/hog/coral/ho/dravuni-003.png",
           "x": 535,
           "y": 223,
@@ -863,7 +863,7 @@
       "objects": [
         {
           "id": "drav_s2_0",
-          "name": "Third Pearl Star-Disc",
+          "name": "Pressed Pandanus Blossom",
           "img": "public/hog/coral/ho/dravuni-005.png",
           "x": 143,
           "y": 149,
@@ -972,7 +972,7 @@
         },
         {
           "id": "drav_s4_1",
-          "name": "Date-Line Certificate",
+          "name": "Tropical Fruit Bowl",
           "img": "public/hog/coral/ho/dravuni-016.png",
           "x": 185,
           "y": 394,
@@ -1042,7 +1042,7 @@
         },
         {
           "id": "tahi_s1_3",
-          "name": "Harbour Chart",
+          "name": "Tahitian Tiare Lei",
           "img": "public/hog/coral/ho/tahiti-003.png",
           "x": 189,
           "y": 402,
@@ -1165,7 +1165,7 @@
       "objects": [
         {
           "id": "tahi_s4_0",
-          "name": "Coral Circle Medallion",
+          "name": "Leather Herbarium Album",
           "img": "public/hog/coral/ho/tahiti-015.png",
           "x": 201,
           "y": 402,
@@ -1201,7 +1201,7 @@
         },
         {
           "id": "tahi_s4_4",
-          "name": "Star Pin",
+          "name": "Coral-Ribbon Brass Key",
           "img": "public/hog/coral/ho/tahiti-019.png",
           "x": 518,
           "y": 250,

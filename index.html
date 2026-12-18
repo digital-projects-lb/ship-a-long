@@ -25,10 +25,16 @@
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#c26d55" />
+    <meta name="theme-color" content="#faf8f5" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Ship-A-Long" />
+    <meta property="og:title" content="The Astoria Chronicles — Ship•A•Long" />
+    <meta
+      property="og:description"
+      content="Step aboard The Astoria for a cosy ocean liner voyage, story, and hidden-object adventure across the world's oceans."
+    />
+    <meta property="og:type" content="website" />
 
     <title>The Astoria Chronicles — Ship•A•Long</title>
 
@@ -77,7 +83,7 @@
             onchange="Engine.launchPromenadeActivity(this.value)"
           >
             <option value="" selected disabled hidden>
-              PROMENADE ACTIVITIES
+              Promenade Activities
             </option>
             <option value="ttt">High Tea Tic-Tac-Toe</option>
             <option value="memory">Palm Court Memory Match</option>
@@ -93,7 +99,7 @@
             class="btn btn-secondary nav-select"
             onchange="Engine.handleUtilityMenu(this.value)"
           >
-            <option value="" selected disabled hidden>MENU</option>
+            <option value="" selected disabled hidden>Menu</option>
             <option value="about">About</option>
             <option value="howto">How to Play</option>
             <option value="reset">Reset</option>
@@ -163,8 +169,8 @@
           <div class="embark-sub">
             <span class="embark-kicker">VIP Embarkation</span>
             <span
-              >Enter your first name to board or nickname to board (saved only
-              on this device).</span
+              >Enter your first name or nickname to board (saved only on this
+              device).</span
             >
           </div>
 
@@ -355,15 +361,15 @@
             <h4 class="shop-sidebar-heading">My Collections</h4>
             <button
               class="btn btn-secondary btn-block"
-              onclick="Shop.renderCollection('circles')"
+              onclick="Shop.renderCollection('club')"
             >
-              Astoria Society
+              Astoria Club Rank
             </button>
             <button
               class="btn btn-secondary btn-block"
               onclick="Shop.renderCollection('badges')"
             >
-              Loyalty Badges
+              Astoria Club Pin
             </button>
             <button
               class="btn btn-secondary btn-block"
@@ -424,7 +430,7 @@
               class="btn btn-secondary btn-block"
               onclick="Shop.renderBoutique('cobalt')"
             >
-              The Antarctica Boutique
+              The Cobalt Boutique
             </button>
 
             <button
@@ -519,7 +525,7 @@
       <section id="scr-jigsaw" class="panel panel-sunset">
         <div class="jigsaw-parlor-wrap">
           <div class="jigsaw-header-bar">
-            <h3 class="jigsaw-title">PROMENADE JIGSAW PARLOR</h3>
+            <h3 class="jigsaw-title">Promenade Jigsaw Parlor</h3>
             <div class="jigsaw-controls">
               <select
                 id="jigsaw-scene-select"
@@ -532,8 +538,8 @@
                 <option value="public/hog/blue/backgrounds/venice-b.png">
                   Venice Rialto Gondola (Sapphire)
                 </option>
-                <option value="public/hog/blue/backgrounds/santorini-c.png">
-                  Santorini Caldera Sunset (Sapphire)
+                <option value="public/hog/blue/backgrounds/mykonos-d.png">
+                  Movies Under Mykonos Starlight (Sapphire)
                 </option>
                 <option value="public/hog/pearl/backgrounds/reykjavik-b.png">
                   Iceland Blue Lagoon (Borealis)
@@ -567,13 +573,13 @@
                   Moorea Starlit Pier (Coral)
                 </option>
                 <option value="public/hog/cobalt/backgrounds/milford-c.png">
-                  Fiordland Glacier Helicopter (Antarctica)
+                  Fiordland Glacier Helicopter (Cobalt)
                 </option>
                 <option value="public/hog/cobalt/backgrounds/deception-c.png">
-                  Antarctic Ice Diving (Antarctica)
+                  Antarctic Ice Diving (Cobalt)
                 </option>
                 <option value="public/hog/cobalt/backgrounds/lemaire-c.png">
-                  Lemaire Whale &amp; Ice Arch (Antarctica)
+                  Lemaire Whale &amp; Ice Arch (Cobalt)
                 </option>
                 <option value="public/hog/amber/backgrounds/stavanger-b.png">
                   Lysefjord Pulpit Rock (Amber)
@@ -637,92 +643,6 @@
         </div>
       </section>
 
-      <section id="scr-chronicles" class="panel panel-sunset">
-        <div class="shop-wrapper">
-          <aside class="shop-sidebar">
-            <h4 class="shop-sidebar-heading">Daily Programmes</h4>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('blue')"
-            >
-              The Sapphire Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('pearl')"
-            >
-              The Borealis Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('coral')"
-            >
-              The Coral Sea Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('emerald')"
-            >
-              The Emerald Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('cobalt')"
-            >
-              The Antarctica Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('amber')"
-            >
-              The Amber Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('solis')"
-            >
-              The Solis Chronicle
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderVoyage('gold')"
-            >
-              The Gold Chronicle
-            </button>
-
-            <h4 class="shop-sidebar-heading">Onboard Menus</h4>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderMenu('dining')"
-            >
-              Grand Saloon Dining
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
-              onclick="ChroniclesPanel.renderMenu('spa')"
-            >
-              Thermal Spa Sanctuary
-            </button>
-          </aside>
-          <main class="shop-content">
-            <header class="shop-content-header">
-              <h2 id="txt-chronicles-heading" class="shop-content-title">
-                The Astoria Chronicles
-              </h2>
-              <select
-                id="chronicles-day-select"
-                class="btn btn-secondary day-select"
-                onchange="ChroniclesPanel.renderDay(this.value)"
-              ></select>
-            </header>
-            <div
-              id="chronicles-reader-box"
-              class="story-pane chronicles-pane"
-            ></div>
-          </main>
-        </div>
-      </section>
-
       <section id="scr-library" class="panel panel-sunset">
         <div class="shop-wrapper">
           <aside class="shop-sidebar">
@@ -731,7 +651,7 @@
               class="btn btn-secondary btn-block"
               onclick="LibrarySystem.switchTab('shop')"
             >
-              Chronicle Novels
+              The Astoria Novels
             </button>
             <button
               class="btn btn-secondary btn-block"
@@ -745,65 +665,65 @@
             >
               Character Memories
             </button>
-            <h4 class="shop-sidebar-heading">Daily Programmes</h4>
+            <h4 class="shop-sidebar-heading">The Astoria Gazette</h4>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('blue')"
+              onclick="LibrarySystem.showGazetteVoyage('blue')"
             >
-              The Sapphire Chronicle
+              The Sapphire Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('pearl')"
+              onclick="LibrarySystem.showGazetteVoyage('pearl')"
             >
-              The Borealis Chronicle
+              The Borealis Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('coral')"
+              onclick="LibrarySystem.showGazetteVoyage('coral')"
             >
-              The Coral Sea Chronicle
+              The Coral Sea Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('emerald')"
+              onclick="LibrarySystem.showGazetteVoyage('emerald')"
             >
-              The Emerald Chronicle
+              The Emerald Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('cobalt')"
+              onclick="LibrarySystem.showGazetteVoyage('cobalt')"
             >
-              The Antarctica Chronicle
+              The Cobalt Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('amber')"
+              onclick="LibrarySystem.showGazetteVoyage('amber')"
             >
-              The Amber Chronicle
+              The Amber Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('solis')"
+              onclick="LibrarySystem.showGazetteVoyage('solis')"
             >
-              The Solis Chronicle
+              The Solis Gazette
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleVoyage('gold')"
+              onclick="LibrarySystem.showGazetteVoyage('gold')"
             >
-              The Gold Chronicle
+              The Gold Gazette
             </button>
             <h4 class="shop-sidebar-heading">Onboard Menus</h4>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleMenu('dining')"
+              onclick="LibrarySystem.showGazetteMenu('dining')"
             >
               Grand Saloon Dining
             </button>
             <button
               class="btn btn-secondary btn-block"
-              onclick="LibrarySystem.showChronicleMenu('spa')"
+              onclick="LibrarySystem.showGazetteMenu('spa')"
             >
               Thermal Spa Sanctuary
             </button>
@@ -817,7 +737,7 @@
                 id="library-day-select"
                 class="btn btn-secondary"
                 hidden
-                onchange="LibrarySystem.renderChronicleDay(this.value)"
+                onchange="LibrarySystem.renderGazetteDay(this.value)"
               ></select>
             </header>
             <div id="library-items-grid" class="shop-content-grid"></div>

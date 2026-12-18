@@ -280,7 +280,7 @@
     ]
   },
   "cobalt": {
-    "name": "The Antarctica Chronicle",
+    "name": "The Cobalt Chronicle",
     "world_lon": 162,
     "world_lat": -51.5,
     "ports": [
@@ -307,6 +307,12 @@
         "name": "Sea Day: Polar Sea Passage",
         "lon": 178,
         "lat": -58.5
+      },
+      {
+        "id": "scott_base",
+        "name": "Scott Base Antarctica",
+        "lon": 166.76,
+        "lat": -77.85
       },
       {
         "id": "lemaire",
